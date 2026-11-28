@@ -1,7 +1,43 @@
 {
- "updated": "2026-11-28T06:42:39+07:00",
+ "updated": "2026-11-29T06:50:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261128-gia-lai-hcb-doi-nu-co-nhanh-dai-hoi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-28",
+   "title": "Gia Lai giành HCB đôi nữ cờ nhanh môn cờ tướng Đại hội Thể thao toàn quốc 2026",
+   "body": "Ngày 28/11, ở ngày thi đấu cuối cùng môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 tại phường Vũng Tàu (TP.HCM), đội tuyển Gia Lai giành thêm tấm HCB nội dung đôi nữ cờ nhanh. Các kỳ thủ được Báo Gia Lai nêu tên gồm Hồ Thị Thanh Hồng, Trần Thị Bích Hằng và Trương Ái Tuyết Nhi.\n\nỞ trận chung kết, đối thủ của Gia Lai là cặp TP.HCM với Nguyễn Hoàng Yến và Đàm Thị Thùy Dung. Trước đó, ngày 26/11, Hồ Thị Thanh Hồng – Trần Thị Bích Hằng đã mang về HCĐ đôi nữ cờ tiêu chuẩn.\n\nNhư vậy, sau 7 ngày thi đấu, đoàn cờ tướng Gia Lai gồm 7 kỳ thủ, tham gia 6 nội dung, khép lại Đại hội với 1 HCB và 1 HCĐ. Môn cờ tướng năm nay quy tụ 152 kỳ thủ từ 12 tỉnh, thành, tranh 10 bộ huy chương.\n\nSau cờ tướng, môn cờ vua của Đại hội sẽ khởi tranh từ đầu tháng 12, cũng tại phường Vũng Tàu.",
+   "src": [
+    {
+     "n": "Báo Gia Lai",
+     "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261128-manh-phon-due-vo-dich-co-tuong-trung-quoc",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-28",
+   "title": "Mạnh Phồn Duệ, “khắc tinh” của Lại Lý Huynh, vô địch cờ tướng cá nhân Trung Quốc lần thứ 58",
+   "body": "Ngày 28/11, kỳ thủ 18 tuổi Mạnh Phồn Duệ (Hà Bắc) lên ngôi vô địch Giải vô địch cờ tướng cá nhân Trung Quốc lần thứ 58 tại Trường Xuân (Cát Lâm), sau khi vượt qua đương kim vô địch Vương Vũ Bác trong trận chung kết. Giải có 126 kỳ thủ nam tham dự.\n\nTheo Tuổi Trẻ, Vương Vũ Bác thắng ván đầu, Mạnh Phồn Duệ gỡ hòa 1–1 ở ván cờ tiêu chuẩn thứ hai rồi giành phần thắng ở loạt cờ nhanh phân định (thắng 1, hòa 1). Hạt giống số 1 toàn thắng 6 ván vòng bảng, sau đó lần lượt vượt Lục Vĩ Thao, Tào Nham Lỗi và Trình Vũ Đông.\n\nMạnh Phồn Duệ nhiều lần gây khó cho Lại Lý Huynh: thắng anh ở nội dung cờ nhanh Đại hội Thể thao trí tuệ châu Á 2025 và đánh bại anh ở ván cờ chớp chung kết Giải vô địch cờ tướng nhanh thế giới 2026 tại Singapore ngày 15/11, khiến Lại Lý Huynh giành ngôi á quân.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/khac-tinh-cua-lai-ly-huynh-len-ngoi-ky-vuong-co-tuong-trung-quoc-100261128161427573.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261129-ha-thu-bat-hoan",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-11-29",
+   "title": "Câu nói về cờ: “Hạ thủ bất hoàn”",
+   "body": "Đã đặt quân xuống thì không được đi lại – lời nhắc mỗi kỳ thủ nghĩ kỹ trước khi đi và tôn trọng nước cờ của mình, cũng là phép lịch sự cơ bản trên bàn cờ."
+  },
   {
    "id": "n-20261128-live-ban-ket-co-nhanh-dai-hoi",
    "t": "news",
