@@ -1,7 +1,60 @@
 {
- "updated": "2026-11-29T06:50:00+07:00",
+ "updated": "2026-11-30T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261129-co-tuong-dai-hoi-chung-cuoc-tphcm-nhat-toan-doan",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-29",
+   "title": "Khép lại cờ tướng Đại hội Thể thao toàn quốc 2026: TP.HCM nhất toàn đoàn với 4 HCV, Gia Lai có 1 HCB, 1 HCĐ",
+   "body": "Môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 đã khép lại tại phường Vũng Tàu (TP.HCM) sau các trận bán kết, chung kết cờ nhanh ngày 28/11. Giải quy tụ 152 kỳ thủ từ 12 tỉnh, thành, tranh 10 bộ huy chương. TP.HCM dẫn đầu toàn đoàn với 4 HCV, 3 HCB, 3 HCĐ; xếp sau là Bắc Ninh (2 HCV), Quảng Ninh (2 HCV), Đồng Nai và Hà Nội (mỗi đơn vị 1 HCV).\n\nỞ nội dung cờ nhanh đôi nam, cặp Nguyễn Thành Bảo – Hà Văn Tiến của Đồng Nai thắng TP.HCM 1,5–0,5 trong trận chung kết để giành HCV, trong đó ván thắng của kỳ thủ kỳ cựu Nguyễn Thành Bảo trước Lại Lý Huynh mang tính quyết định. Đôi nữ cờ nhanh thuộc về Đàm Thị Thùy Dung – Nguyễn Hoàng Yến (TP.HCM), còn HCV đôi nam nữ cờ nhanh thuộc về Đặng Hữu Trang – Lê Thị Kim Loan (Hà Nội).\n\nĐội cờ tướng Gia Lai (7 kỳ thủ, dự 6 nội dung) khép lại Đại hội với 1 HCB cờ nhanh đôi nữ và 1 HCĐ cờ tiêu chuẩn đôi nữ, đều do Hồ Thị Thanh Hồng và Trần Thị Bích Hằng mang về. Sau cờ tướng, môn cờ vua của Đại hội sẽ khởi tranh từ đầu tháng 12.",
+   "src": [
+    {
+     "n": "Báo Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/lai-ly-huynh-va-dong-doi-gianh-ngoi-nhat-co-tuong-cho-tphcm-post884259.html"
+    },
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/huyen-thoai-co-tuong-viet-nam-chien-thang-o-chung-ket-gianh-hcv-o-tuoi-48-20261129143250127.htm"
+    },
+    {
+     "n": "Báo Gia Lai",
+     "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261129-sindarov-thang-gukesh-van-5-dan-3-2",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-29",
+   "title": "Tranh ngôi vua cờ vua 2026: Sindarov thắng Gukesh ở ván 5, vượt lên dẫn 3–2",
+   "body": "Sau bốn ván hòa liên tiếp, trận tranh ngôi vua cờ vua thế giới 2026 tại Geneva (Thụy Sĩ) đã có kết quả phân thắng bại đầu tiên. Ở ván 5 ngày 29/11 (giờ Thụy Sĩ, kết thúc rạng sáng 30/11 giờ Việt Nam), người thách đấu Javokhir Sindarov (Uzbekistan) cầm quân trắng thắng đương kim vua cờ Gukesh Dommaraju (Ấn Độ) sau 47 nước, qua đó dẫn 3–2.\n\nTheo các bài tường thuật, Sindarov nắm thế chủ động ngay từ khai cuộc, trong khi Gukesh tiêu tốn nhiều thời gian suy nghĩ từ rất sớm. Bước ngoặt đến quanh nước 31, khi Gukesh lựa chọn đổi Hậu để đơn giản hóa thế cờ nhưng lại tạo lợi thế cho đối thủ. Rơi vào cảnh thiếu thời gian, Gukesh không thể cứu vãn ở giai đoạn cuối ván.\n\nTrận đấu gồm 14 ván cờ tiêu chuẩn, ai đạt 7,5 điểm trước sẽ đăng quang. Với 9 ván còn lại, Gukesh sẽ cầm quân trắng ở ván 6 và cần sớm gỡ hòa để giữ ngôi.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/buoc-ngoat-tai-tran-tranh-ngoi-vua-co-2026-100261130054756454.htm"
+    },
+    {
+     "n": "ESPN",
+     "u": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"
+    },
+    {
+     "n": "World Chess",
+     "u": "https://worldchess.com/news/sindarov-beats-gukesh-world-championship-game-5"
+    }
+   ]
+  },
+  {
+   "id": "v-20261130-het-nuoc-di-co-tuong",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-11-30",
+   "title": "Đố vui cờ tướng: Một bên không bị chiếu nhưng hết sạch nước đi hợp lệ thì ván cờ hòa hay thua?",
+   "body": "Cờ vua gọi tình huống này là “hết nước” và xử hòa. Còn cờ tướng thì sao nhỉ? Bạn thử đoán trước khi xem đáp án nhé!",
+   "ans": "Thua! Theo luật cờ tướng, bên đến lượt đi mà không còn nước đi hợp lệ nào (bị “vây khốn”) thì bị xử thua, dù Tướng không bị chiếu. Đây là điểm khác biệt thú vị so với cờ vua, nơi tình huống hết nước (stalemate) được tính là hòa."
+  },
   {
    "id": "n-20261128-gia-lai-hcb-doi-nu-co-nhanh-dai-hoi",
    "t": "news",
