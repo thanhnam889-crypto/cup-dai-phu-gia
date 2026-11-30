@@ -1,7 +1,59 @@
 {
- "updated": "2026-11-30T07:00:00+07:00",
+ "updated": "2026-12-01T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261201-sindarov-thang-van-6-dan-4-2",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-30",
+   "title": "Tranh ngôi vua cờ vua 2026: Sindarov thắng tiếp ván 6 chỉ sau 25 nước, dẫn Gukesh 4–2",
+   "body": "Kỳ thủ thách đấu Javokhir Sindarov (Uzbekistan) tiếp tục gây sức ép lên đương kim vua cờ Gukesh Dommaraju (Ấn Độ) khi thắng ván 6 trận tranh ngôi vua cờ vua thế giới 2026 tại Geneva (Thụy Sĩ) tối 30/11 (giờ Việt Nam). Sau hai ván thắng liên tiếp, Sindarov dẫn 4–2 khi trận đấu 14 ván còn 8 ván.\n\nỞ ván 6, Gukesh cầm quân Trắng, Sindarov chọn phòng thủ Sicilian biến Rồng siêu tốc (Hyperaccelerated Dragon). Kỳ thủ Uzbekistan chủ động thí đổi chất, bỏ Xe lấy Mã ở nước 13, rồi từ chối khả năng hòa do lặp nước để tiếp tục tấn công. Bị ép thời gian, Gukesh mắc thêm sai lầm và xin thua ở nước 25. Đây là lần thứ hai Gukesh thua với hệ khai cuộc này, sau thất bại trước Nakamura năm ngoái.\n\nTheo thể thức, kỳ thủ nào đạt 7,5 điểm trước sẽ giành ngôi vua cờ; nếu hòa 7–7 sẽ đấu cờ nhanh phân định. Tổng giải thưởng 2,5 triệu USD. Ở ván 7, Gukesh sẽ cầm quân Đen và phải tìm cách rút ngắn khoảng cách.",
+   "src": [
+    {
+     "n": "The News Mill (ANI)",
+     "u": "https://thenewsmill.com/2026/12/sindarov-takes-4-2-lead-over-gukesh-after-game-6-victory/"
+    },
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
+    },
+    {
+     "n": "VnExpress",
+     "u": "https://vnexpress.net/sindarov-dan-truoc-gukesh-o-chung-ket-co-vua-the-gioi-5150392.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261201-co-vua-dai-hoi-khoi-tranh-vung-tau",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-30",
+   "title": "Môn cờ vua Đại hội Thể thao toàn quốc lần X tranh 20 bộ huy chương tại phường Vũng Tàu",
+   "body": "Sau khi môn cờ tướng khép lại, môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026 bước vào thi đấu tại Khách sạn Palace, phường Vũng Tàu, TP.HCM. Theo Liên đoàn Cờ Việt Nam, môn cờ vua diễn ra từ ngày 30/11 đến 11/12/2026, với 20 nội dung tranh huy chương.\n\nCác nội dung gồm cá nhân nam, nữ ở cờ tiêu chuẩn, cờ nhanh, cờ chớp; đôi nam, đôi nữ ở bốn thể loại tiêu chuẩn, nhanh, chớp, siêu chớp; đôi nam nữ phối hợp cờ nhanh, cờ chớp, cờ siêu chớp; cùng ba nội dung đồng đội theo thể thức ASEAN. Nội dung cá nhân, đồng đội đấu hệ Thụy Sĩ 7 hoặc 9 ván tùy số kỳ thủ; nội dung đôi chọn 4 cặp mạnh nhất vào bán kết và chung kết.\n\nCác đoàn mạnh như Hà Nội, TP.HCM, Quân đội đều có lực lượng hùng hậu. Hà Nội, đội vừa nhất toàn đoàn Giải vô địch cờ vua xuất sắc quốc gia 2026 tại Cần Thơ, đặt mục tiêu 5 HCV tại Đại hội. Kết quả và lịch thi đấu từng ngày được cập nhật trên trang của Liên đoàn Cờ Việt Nam.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/dhtttq10-ch"
+    },
+    {
+     "n": "Báo Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/ky-thu-co-vua-se-thi-dau-20-noi-dung-tai-dai-hoi-the-thao-toan-quoc-2026-post852361.html"
+    },
+    {
+     "n": "Hànộimới",
+     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-nam-2026-co-vua-ha-noi-tim-loi-giai-cho-bai-toan-kho-1763982.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261201-chieu-tuong-bang-loi-noi",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-01",
+   "title": "Chuyện vui: Chiếu bằng… miệng",
+   "body": "Ông Ba ngồi đánh cờ với cậu cháu ở hiên nhà, vừa đi Pháo vừa hô to: “Chiếu Tướng!”\n\nCậu cháu nhìn bàn cờ một lúc rồi cười: “Ông ơi, Pháo của ông đâu có ngòi, sao chiếu được?”\n\nÔng Ba gãi đầu: “Ờ… thì ông chiếu trước cho cháu quen, lát nữa có ngòi ông chiếu thật!”\n\nBà Ba ngồi gần đó nói vọng vào: “Ông chiếu suốt từ sáng, còn nồi cơm thì chưa ai chiếu tới!”\n\nCả nhà cười rộ, ván cờ tạm hoãn để… đi nấu cơm."
+  },
   {
    "id": "n-20261129-co-tuong-dai-hoi-chung-cuoc-tphcm-nhat-toan-doan",
    "t": "news",
