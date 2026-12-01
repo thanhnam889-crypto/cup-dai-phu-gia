@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-01T07:00:00+07:00",
+ "updated": "2026-12-02T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "v-20261202-nhat-chieu-bat-than",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-02",
+   "title": "Câu nói về cờ: “Nhất chiêu bất thận, mãn bàn giai thâu”",
+   "body": "Câu cờ quen thuộc gốc Hán (一着不慎，满盘皆输), nghĩa là chỉ một nước đi thiếu cẩn trọng cũng đủ thua cả ván — lời nhắc kỳ thủ dù đang ưu thế vẫn phải tính kỹ từng nước, và cũng hay được dùng để nói về những quyết định quan trọng trong cuộc sống."
+  },
+  {
+   "id": "n-20261130-pham-tran-gia-phuc-olympiad-dai-hoi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-30",
+   "title": "Kỳ thủ 17 tuổi Phạm Trần Gia Phúc mang dư âm HCV Olympiad vào môn cờ vua Đại hội Thể thao toàn quốc",
+   "body": "Phạm Trần Gia Phúc (sinh năm 2009), thành viên đội tuyển Việt Nam giành HCV bảng B Olympiad cờ vua 2026, sẽ thi đấu cho đội TP.HCM tại môn cờ vua Đại hội Thể thao toàn quốc lần thứ X. Môn cờ vua diễn ra từ 30/11 đến 11/12/2026 tại phường Vũng Tàu, TP.HCM, tranh 20 bộ huy chương.\n\nChia sẻ với báo Tuổi Trẻ, Gia Phúc cho biết toàn đội từng khá căng thẳng ở Olympiad vì hầu hết lần đầu dự sự kiện lớn. Anh xem ván cầm hòa trước Iran là ván hay nhất, khi phải giữ một thế cờ khó để giúp đội hòa trận. Ván thua Israel là ván đáng tiếc nhất, nhưng Bành Gia Huy đã thắng để gỡ lại cho đội.\n\nỞ vòng cuối, dù đang ưu thế về thế cờ và thời gian, Gia Phúc tự quyết định hòa vì đánh giá thế trận còn nhiều rủi ro. Kết quả hòa đó giúp Việt Nam chắc chắn giành HCV bảng B.\n\nTại Đại hội, 20 nội dung cờ vua gồm cờ tiêu chuẩn, cờ nhanh, cờ chớp, cờ siêu chớp và cờ ASEAN; các nội dung cờ tiêu chuẩn thi đấu trước, từ 1/12.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/ngoi-sao-co-vua-olympiad-huong-den-dai-hoi-the-thao-toan-quoc-100261125102605186.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261125-co-vua-can-tho-dai-hoi-3-hcv",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-25",
+   "title": "Cờ vua Cần Thơ cử 12 kỳ thủ dự Đại hội Thể thao toàn quốc, đặt mục tiêu 3 HCV",
+   "body": "Đội tuyển cờ vua TP Cần Thơ tham dự Đại hội Thể thao toàn quốc lần thứ X – 2026 với 12 kỳ thủ, do HLV Võ Minh Hoàng dẫn dắt, và đặt mục tiêu giành 3 HCV. Môn cờ vua diễn ra từ 30/11 đến 11/12/2026 tại khách sạn Palace, phường Vũng Tàu (TP.HCM), với 20 bộ huy chương.\n\nTheo Báo Cần Thơ, đội đặt nhiều kỳ vọng vào các gương mặt giàu kinh nghiệm như Phạm Lê Thảo Nguyên, Lương Phương Hạnh, Nguyễn Ngọc Trường Sơn và Nguyễn Huỳnh Minh Huy. Thế mạnh của đội nằm ở các nội dung cá nhân và đôi nam nữ, trong đó cặp Thảo Nguyên – Trường Sơn được kỳ vọng tranh HCV đôi nam nữ.\n\nThảo Nguyên dự kiến thi 4 nội dung, chú trọng cờ nhanh và cờ tiêu chuẩn; Minh Huy tập trung cờ nhanh, cờ chớp và cờ siêu chớp. Giải vô địch cờ vua các kỳ thủ xuất sắc quốc gia 2026 tổ chức tại Cần Thơ được ban huấn luyện dùng để rà soát phong độ, kết hợp tập huấn ngắn ngày, tập nội bộ và tập trực tuyến.\n\nCác đối thủ lớn ở môn cờ vua Đại hội năm nay gồm TP.HCM, Hà Nội, Quân đội và Ninh Bình.",
+   "src": [
+    {
+     "n": "Báo Cần Thơ",
+     "u": "https://baocantho.com.vn/co-vua-can-tho-ky-vong-nhung-noi-dung-the-manh-a222276.html"
+    },
+    {
+     "n": "Hànộimới",
+     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-nam-2026-co-vua-ha-noi-tim-loi-giai-cho-bai-toan-kho-1763982.html"
+    }
+   ]
+  },
   {
    "id": "n-20261201-sindarov-thang-van-6-dan-4-2",
    "t": "news",
