@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-02T06:55:00+07:00",
+ "updated": "2026-12-03T06:50:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261202-sindarov-gukesh-hoa-van-7",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-02",
+   "title": "Tranh ngôi vua cờ vua 2026: Gukesh cầm Đen ép mạnh nhưng chỉ hòa ván 7, Sindarov vẫn dẫn 4,5–2,5",
+   "body": "Ván 7 trận tranh ngôi vô địch cờ vua thế giới 2026 giữa nhà vô địch Gukesh Dommaraju (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) diễn ra ngày 2/12 tại Fondation Martin Bodmer, Cologny, gần Geneva (Thụy Sĩ), kết thúc với kết quả hòa sau 48 nước. Sindarov tiếp tục dẫn 4,5–2,5.\n\nCầm quân Đen, Gukesh chọn phòng thủ Pháp, biến Đổi quân, rồi chủ động phá thế đối xứng và gây nhiều sức ép ở trung cuộc. Sau ván đấu, Sindarov thừa nhận nước 18.f4 là một đánh giá sai và anh đã tiêu tốn 19 trong 33 phút còn lại để tìm cách giữ thế. Kỳ thủ Uzbekistan tìm được các nước phòng thủ chính xác, rồi sau mốc thời gian 40 nước chấp nhận thí Tượng để triệt các Tốt của Đen, đưa ván cờ về thế hòa.\n\nTrận đấu tối đa 14 ván, ai đạt 7,5 điểm trước sẽ đăng quang. Ván 8 diễn ra ngày 3/12, Gukesh cầm quân Trắng và cần thắng để rút ngắn khoảng cách.",
+   "src": [
+    {
+     "n": "FIDE",
+     "u": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
+    },
+    {
+     "n": "ESPN",
+     "u": "https://www.espn.com/chess/story/_/id/50663091/gukesh-sindarov-live-fide-world-chess-championship-2026-game-7-latest-updates"
+    }
+   ]
+  },
+  {
+   "id": "n-20261202-le-quang-liem-top-15-the-gioi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-02",
+   "title": "Lê Quang Liêm trở lại top 15 thế giới với Elo 2.731 trước khi dự cờ vua Đại hội Thể thao toàn quốc",
+   "body": "Trên bảng xếp hạng FIDE có hiệu lực từ ngày 1/12/2026, Đại kiện tướng Lê Quang Liêm đứng thứ 15 thế giới với hệ số Elo 2.731, theo báo Sài Gòn Giải Phóng. Đây cũng là thứ hạng anh từng đạt được vào tháng 12/2024.\n\nLê Quang Liêm được đội cờ vua TP.HCM đăng ký tham dự môn cờ vua Đại hội Thể thao toàn quốc lần thứ X, đang diễn ra tại khách sạn Grand Palace, phường Vũng Tàu, TP.HCM. Theo đăng ký sơ bộ, anh dự kiến thi đấu các nội dung cờ nhanh và cờ chớp cho đội chủ nhà.\n\nMôn cờ vua Đại hội năm nay tranh 20 bộ huy chương ở các nội dung cá nhân, đôi và đồng đội thuộc cờ tiêu chuẩn, cờ nhanh, cờ chớp và siêu chớp, với kỳ thủ của 18 đơn vị. Nội dung cá nhân cờ tiêu chuẩn đã khởi tranh, thi đấu 9 ván hệ Thụy Sĩ, gồm 49 kỳ thủ nam và 44 kỳ thủ nữ, trong đó có Trần Tuấn Minh, Đặng Hoàng Sơn, Võ Thị Kim Phụng, Hoàng Thị Bảo Trâm, Bạch Ngọc Thùy Dương...",
+   "src": [
+    {
+     "n": "Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/le-quang-liem-tro-lai-top-15-the-gioi-post884779.html"
+    },
+    {
+     "n": "HTV",
+     "u": "https://htv.vn/giai-ma-suc-hap-dan-tu-noi-dung-co-vua-dong-doi-222261202133003886.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261203-tot-phong-cap-thanh-vua",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-03",
+   "title": "Đố vui cờ vua: Tốt đi đến hàng cuối cùng có được phong cấp thành… Vua thứ hai không?",
+   "body": "Chú Tốt nhỏ bé lặn lội từng ô một, cuối cùng chạm tới hàng cuối bàn cờ. Lúc này chú được “thăng chức”. Vậy chú có thể chọn làm Vua để bên mình có hai Vua cho chắc ăn không?",
+   "ans": "Không được. Khi phong cấp, Tốt chỉ được đổi thành Hậu, Xe, Tượng hoặc Mã cùng màu, không được thành Vua và cũng không được giữ nguyên là Tốt. Người chơi được chọn quân kể cả khi quân đó vẫn còn đủ trên bàn, nên một bên hoàn toàn có thể có hai, ba Hậu cùng lúc."
+  },
   {
    "id": "v-20261202-nhat-chieu-bat-than",
    "t": "vui",
