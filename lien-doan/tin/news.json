@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-03T06:50:00+07:00",
+ "updated": "2026-12-04T06:42:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261203-sindarov-gukesh-hoa-van-8",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-03",
+   "title": "Tranh ngôi vua cờ vua 2026: Gukesh cầm Trắng vẫn chỉ hòa ván 8, Sindarov dẫn 5–3",
+   "body": "Ván 8 trận tranh ngôi vô địch cờ vua thế giới 2026 giữa nhà vô địch Gukesh Dommaraju (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) diễn ra ngày 3/12 tại Geneva (Thụy Sĩ), kết thúc với kết quả hòa sau 41 nước. Sindarov tiếp tục dẫn 5–3 và Gukesh vẫn chưa thắng ván nào sau tám ván.\n\nCầm quân Trắng, Gukesh khai cuộc kiểu Anh (1.c4 c5 2.b3) với hai Tượng phát triển ở cánh, nhưng thứ tự nước đi này không tạo được nhiều sức ép. Sindarov chủ động đổi Tượng lấy Mã ngay nước thứ 6, khiến cấu trúc Tốt bên Trắng bị tổn hại. Hai bên sớm đổi Hậu, ván cờ đi vào tàn cuộc Xe và Tượng khác màu; Gukesh mất một Tốt nhưng thế hòa gần như không thể thay đổi. Khi kết thúc, Sindarov còn hơn một giờ suy nghĩ.\n\nTrận đấu tối đa 14 ván, chỉ còn sáu ván và Sindarov cần thêm 2,5 điểm để đăng quang. Ván 9 diễn ra thứ Sáu 4/12 với Sindarov cầm quân Trắng, sau đó là một ngày nghỉ. Nếu hòa 7–7 sau 14 ván, hai kỳ thủ sẽ phân định bằng loạt ván phụ.",
+   "src": [
+    {
+     "n": "ThePrint (PTI)",
+     "u": "https://theprint.in/sport/world-chess-championship-sindarov-draws-with-ease-in-game-8-against-gukesh/3117137/"
+    },
+    {
+     "n": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/sports/world-chess-championship-sindarov-draws-with-ease-in-game-8-against-gukesh"
+    }
+   ]
+  },
+  {
+   "id": "n-20261203-co-vua-dai-hoi-231-ky-thu-lich-thi-dau",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-03",
+   "title": "Cờ vua Đại hội Thể thao toàn quốc: 231 kỳ thủ, 18 đoàn; Lê Quang Liêm là hạt giống số 1",
+   "body": "Môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026 tại Khách sạn Palace, phường Vũng Tàu, TP.HCM quy tụ 231 vận động viên của 18 đoàn, tranh 20 bộ huy chương theo hệ Thụy Sĩ. Tổng trọng tài là trọng tài quốc tế Lương Trọng Minh.\n\nTheo Cục Thể dục thể thao Việt Nam, cờ tiêu chuẩn (90 phút, cộng 30 giây mỗi nước) thi đấu từ 1 đến 6/12; cờ nhanh (15 phút, cộng 10 giây) ngày 7–8/12; cờ chớp ngày 9/12 và cờ siêu chớp (1 phút, cộng 2 giây) ngày 10/12. Hà Nội đông nhất với 40 kỳ thủ, kế đến TP.HCM 25, An Giang 19, Vĩnh Long 13, Cần Thơ và Quảng Ninh mỗi đoàn 12.\n\nỞ nội dung nam, Đại kiện tướng Lê Quang Liêm (TP.HCM) là hạt giống số 1, tiếp theo là Lê Tuấn Minh (Hà Nội). Bên nữ, hạt giống số 1 là Đại kiện tướng Võ Thị Kim Phụng (Hà Nội). Báo Tuổi Trẻ nhận định các nội dung đôi hấp dẫn nhất khi Hà Nội (Lê Tuấn Minh – Bành Gia Huy), Cần Thơ (Nguyễn Ngọc Trường Sơn – Nguyễn Huỳnh Minh Huy) và TP.HCM (Nguyễn Quốc Hy – Phạm Trần Gia Phúc) đều tung lực lượng mạnh nhất. Môn cờ vua bế mạc ngày 11/12.",
+   "src": [
+    {
+     "n": "Cục Thể dục thể thao Việt Nam",
+     "u": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/97221/mon-co-vua-dai-hoi-the-thao-toan-quoc-lan-thu-x-thu-hut-231-ky-thu-tham-gia-tranh-tai"
+    },
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/nhieu-cuoc-so-tai-giua-cac-dai-kien-tuong-co-vua-hang-dau-viet-nam-tai-dai-hoi-the-thao-toan-quoc-2026-100261203062834703.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261204-chuyen-xe-tam-di-xa",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-04",
+   "title": "Chuyện vui: Con Xe đi… nghỉ phép",
+   "body": "Hai ông bạn ngồi đánh cờ tướng dưới gốc cây đầu xóm.\n\n– Ông Hai: Ủa, Xe bên trái của tôi đâu rồi?\n– Ông Ba: Ông thí cho tôi từ nước thứ năm rồi còn gì!\n– Ông Hai: Thí hồi nào? Tôi chỉ cho nó đi nghỉ phép vài nước thôi mà.\n– Ông Ba: Vậy để tôi cất vào hộp, khi nào nó hết phép thì ông xin… ván sau!\n\nCả bàn cờ cười vang, ông Hai đành bày quân đánh ván mới cho công bằng."
+  },
   {
    "id": "n-20261202-sindarov-gukesh-hoa-van-7",
    "t": "news",
