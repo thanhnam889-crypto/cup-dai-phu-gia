@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-04T06:42:00+07:00",
+ "updated": "2026-12-05T07:10:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261204-tphcm-doi-nam-co-vua-dai-hoi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-04",
+   "title": "Cờ vua Đại hội Thể thao toàn quốc: cặp Quốc Hy – Gia Phúc giúp TP.HCM bất bại sau 6 vòng đôi nam",
+   "body": "Ở nội dung đôi nam môn cờ vua Đại hội Thể thao toàn quốc lần thứ X tại phường Vũng Tàu, TP.HCM (hạt giống số 3) với cặp Nguyễn Quốc Hy (20 tuổi) và Phạm Trần Gia Phúc (17 tuổi) chưa thua trận nào sau 6 vòng, với 4 thắng và 2 hòa.\n\nTheo Tuổi Trẻ, TP.HCM lần lượt thắng Huế, Đà Nẵng, Đồng Nai và Cần Thơ, trong đó chiến thắng trước Cần Thơ ở vòng 4 được xem là bất ngờ; hai trận hòa là trước Quân đội và Hà Nội. Đáng chú ý, Quốc Hy cầm hòa Nguyễn Ngọc Trường Sơn và thắng Lê Tuấn Minh.\n\nDo đã gặp đủ các đối thủ chính là Cần Thơ, Hà Nội và Quân đội, TP.HCM được đánh giá có lợi thế lớn trong cuộc đua HCV nếu giữ được phong độ. Ở nội dung đồng đội nữ, bộ ba Nguyễn Thiên Ngân, Đặng Lê Xuân Hiền, Nguyễn Thanh Thủy Tiên của TP.HCM cũng tạm dẫn đầu, xếp trên hạt giống số 1 Cần Thơ. Vòng 7 diễn ra lúc 8 giờ sáng 5/12.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/quoc-hy-gia-phuc-toa-sang-giup-co-vua-tphcm-but-pha-tai-dai-hoi-the-thao-toan-quoc-2026-100261204134711859.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261204-sindarov-gukesh-van-9",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-04",
+   "title": "Tranh ngôi vua cờ vua 2026: Sindarov bỏ lỡ ưu thế lớn, hòa Gukesh ván 9 và dẫn 5,5–3,5",
+   "body": "Ván 9 trận tranh ngôi vô địch cờ vua thế giới 2026 tại Geneva (Thụy Sĩ) tối 4/12 kết thúc với kết quả hòa sau 41 nước. Javokhir Sindarov (Uzbekistan) cầm Trắng, nâng tỷ số lên 5,5–3,5 trước đương kim vô địch Gukesh Dommaraju (Ấn Độ).\n\nGukesh chọn phòng thủ Hiện đại (1.e4 g6) để tạo thế cờ phức tạp. Sindarov nhập thành cánh Hậu ở nước 13, hai bên tấn công ở hai cánh ngược nhau. Theo phân tích máy, có lúc Trắng hơn tương đương khoảng 4 Tốt nhưng không tận dụng được, thế cờ dần cân bằng trở lại quanh nước 40 và hai bên thỏa thuận hòa.\n\nSindarov cần thêm 2 điểm để đạt mốc 7,5 điểm và đăng quang; trận đấu còn tối đa 5 ván cờ tiêu chuẩn. Sau ngày nghỉ 5/12, ván 10 diễn ra ngày 6/12, Sindarov cầm Đen.",
+   "src": [
+    {
+     "n": "TAFS (Uzbekistan)",
+     "u": "https://tafs.uz/en/2026/12/04/ninth-game-of-the-world-chess-championship-match-ends-in-a-draw-sindarov-leads-5-5-3-5"
+    },
+    {
+     "n": "UzDaily",
+     "u": "https://www.uzdaily.uz/en/sindarov-and-gukesh-draw-ninth-game-of-world-title-match/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261204-lai-ly-huynh-xuan-khau-dai-diep",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-04",
+   "title": "Siêu giải cờ tướng Cúp Xuân Khâu Đại Diệp dự kiến trở lại tháng 12, mở cơ hội tái xuất cho Lại Lý Huynh",
+   "body": "Theo Tuổi Trẻ, chuỗi siêu giải cờ tướng Cúp Xuân Khâu Đại Diệp (Trung Quốc), ra mắt tháng 3/2026 rồi tạm dừng hơn nửa năm vì khó khăn tài chính của đơn vị tổ chức, dự kiến trở lại trong tháng 12. Đây là tin vui với Lại Lý Huynh, kỳ thủ Việt Nam từng được mời dự giải.\n\nGiải có thể thức lạ: 6 mùa và một vòng chung kết tổng; mỗi mùa 6 kỳ thủ chia hai bảng, đấu theo lối công đài – thủ đài. Mỗi người có 4 \"mạng\", thua một ván mất một mạng, hết mạng bị loại; ván hòa phân định bằng cờ siêu nhanh. Nhà vô địch mỗi mùa nhận 50.000 nhân dân tệ (khoảng 190 triệu đồng), vô địch chung kết tổng nhận 200.000 nhân dân tệ.\n\nỞ mùa 2 cuối tháng 5, Lại Lý Huynh thua cả 4 ván trước Tào Nham Lỗi và Vương Vũ Bác. Nhờ cơ chế hồi sinh và suất đặc cách, anh có thể được mời trở lại các mùa sau, tuy nhiên lịch thi đấu cụ thể vẫn chưa được công bố chính thức.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/lai-ly-huynh-nhan-tin-vui-tu-chuoi-sieu-giai-co-tuong-the-thuc-la-100261204205910458.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261205-duong-cuc-gia-me",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-05",
+   "title": "Câu nói về cờ: “Người trong cuộc thì mê, người ngoài cuộc thì tỉnh”",
+   "body": "Đây là thành ngữ Hán Việt quen thuộc “Đương cục giả mê, bàng quan giả tỉnh”: người đang ngồi đánh cờ dễ rối trí, còn người đứng xem lại thấy rõ nước hay. Vì vậy, lần sau thấy người xem cờ “nhìn ra” nước thắng mà mình bỏ lỡ, bạn cứ cười xòa nhé, nhưng người xem thì nhớ giữ lời, đừng mách nước! 😄"
+  },
   {
    "id": "n-20261203-sindarov-gukesh-hoa-van-8",
    "t": "news",
