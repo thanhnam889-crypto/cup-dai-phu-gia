@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-05T07:10:00+07:00",
+ "updated": "2026-12-06T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261206-gukesh-sindarov-van-10-lich",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-06",
+   "title": "Tranh ngôi vua cờ vua 2026: Ván 10 diễn ra tối 6/12, Gukesh cầm Trắng khi bị Sindarov dẫn 3,5–5,5",
+   "body": "Sau ngày nghỉ 5/12, trận tranh ngôi vua cờ vua thế giới 2026 giữa đương kim vô địch Gukesh Dommaraju (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) bước vào ván 10 lúc 15h (giờ Thụy Sĩ) ngày 6/12, tức 21h tối cùng ngày theo giờ Việt Nam. Trận đấu diễn ra tại Cologny, gần Geneva (Thụy Sĩ).\n\nGukesh được cầm quân Trắng trong bối cảnh đang bị dẫn 3,5–5,5. Ở ván 9 ngày 4/12, Sindarov từng bỏ lỡ cơ hội thắng ở nước 32 trong lúc cả hai cùng thiếu thời gian, trước khi hai bên đồng ý hòa ở nước 41. Theo FIDE, đó là một ván cờ đầy biến động.\n\nTrận đấu gồm 14 ván cờ tiêu chuẩn, ai đạt 7,5 điểm trước sẽ vô địch, nghĩa là Sindarov chỉ cần thêm 2 điểm. Theo lịch, các ván còn lại diễn ra vào 7, 8, 10 và 11/12; nếu hòa 7–7, hai kỳ thủ sẽ đấu loại trực tiếp cờ nhanh và cờ chớp vào ngày 12/12. Với Gukesh, đây gần như là ván phải thắng nếu muốn giữ hy vọng bảo vệ ngôi vương.",
+   "src": [
+    {
+     "n": "FIDE",
+     "u": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"
+    },
+    {
+     "n": "VnExpress",
+     "u": "https://vnexpress.net/sindarov-dan-truoc-gukesh-o-chung-ket-co-vua-the-gioi-5150392.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261127-ninh-binh-gm-open-2027",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-11-27",
+   "title": "Giải cờ vua quốc tế Ninh Bình GM/IM Open lần 2 diễn ra từ 2–10/1/2027, quỹ thưởng hơn 6.000 USD",
+   "body": "Liên đoàn Cờ Việt Nam thông báo Giải cờ vua quốc tế mở rộng Ninh Bình GM/IM Open lần thứ 2 năm 2027 sẽ diễn ra từ ngày 2 đến 10/1/2027 tại Nhà thi đấu thể thao tỉnh Ninh Bình (phường Đông Thành). Giải do Liên đoàn Cờ Việt Nam phối hợp CLB Cờ Ninh Bình và CLB Future Grandmaster tổ chức, Sở Văn hóa và Thể thao Ninh Bình là đơn vị quản lý.\n\nGiải có hai bảng. Bảng Masters dành cho kỳ thủ Elo từ 2100 trở lên, đấu 10 ván hệ Thụy Sĩ có thể đạt chuẩn danh hiệu, thời gian 90 phút cộng 30 giây mỗi nước; ban tổ chức dự kiến có 8–10 Đại kiện tướng tham dự. Bảng Challengers dành cho kỳ thủ dưới 2100 hoặc chưa có Elo, đấu 9 ván, 60 phút cộng 30 giây mỗi nước.\n\nTổng quỹ thưởng gồm 4.250 USD ở bảng Masters và 1.900 USD ở bảng Challengers. Lễ khai mạc và vòng 1 diễn ra ngày 3/1, bế mạc ngày 9/1; ngoài ra có một giải cờ chớp vào ngày 8/1. Đây là cơ hội để các kỳ thủ trẻ Việt Nam cọ xát và săn chuẩn danh hiệu quốc tế ngay trong nước.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/ninhbinh-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "v-20261206-nuoc-di-dau-tien-co-vua",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-06",
+   "title": "Đố vui cờ vua: Ở nước đi đầu tiên của ván cờ, bên Trắng có tất cả bao nhiêu cách đi hợp lệ?",
+   "body": "Bàn cờ vừa xếp xong, Trắng chuẩn bị đi nước đầu tiên. Bạn thử đếm nhẩm xem Trắng có bao nhiêu lựa chọn nhé! Gợi ý: không phải quân nào cũng nhúc nhích được ngay đâu.",
+   "ans": "20 cách. Mỗi Tốt trong 8 Tốt có thể tiến 1 hoặc 2 ô (16 cách), mỗi Mã trong 2 Mã có thể nhảy tới 2 ô (4 cách). Các quân Xe, Tượng, Hậu, Vua đều bị chính quân mình chặn nên chưa đi được."
+  },
   {
    "id": "n-20261204-tphcm-doi-nam-co-vua-dai-hoi",
    "t": "news",
