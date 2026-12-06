@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-06T07:30:00+07:00",
+ "updated": "2026-12-07T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261206-dinh-nho-kiet-bao-tram-hcv-co-tieu-chuan",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-06",
+   "title": "Đinh Nho Kiệt, Hoàng Thị Bảo Trâm giành HCV cờ tiêu chuẩn cá nhân môn cờ vua Đại hội Thể thao toàn quốc",
+   "body": "Ngày 6/12, môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026 tại phường Vũng Tàu (TP.HCM) khép lại các nội dung cờ tiêu chuẩn sau 9 vòng đấu. Ở cá nhân nam, Đinh Nho Kiệt (Hà Nội) giành HCV với 7 điểm, bất bại cả giải (5 thắng, 4 hòa); ván cuối anh hòa Lê Trí Kiên (TP.HCM). Nguyễn Văn Huy (Đà Nẵng) và Nguyễn Lương Vũ cùng đạt 6,5 điểm, lần lượt nhận HCB và HCĐ nhờ chỉ số phụ.\n\nỞ cá nhân nữ, Hoàng Thị Bảo Trâm (TP.HCM) vô địch với 7,5 điểm sau trận hòa hạt giống số 1 Võ Thị Kim Phụng (Hà Nội) ở vòng 9. Kim Phụng giành HCB (7 điểm), Nguyễn Minh Chi (TP.HCM) giành HCĐ (6,5 điểm).\n\nCác nội dung đồng đội cờ tiêu chuẩn cũng đã trao HCV: Hà Nội (Lê Tuấn Minh, Bành Gia Huy, Đầu Khương Duy) ở đồng đội nam, Cần Thơ ở đồng đội nữ. Cờ ASEAN tiêu chuẩn đồng đội thuộc về An Giang (nam) và Hải Phòng (nữ).\n\nTừ ngày 7/12, các kỳ thủ chuyển sang cờ nhanh, cờ chớp và cờ siêu chớp; môn cờ vua dự kiến kết thúc ngày 11/12.",
+   "src": [
+    {
+     "n": "Báo Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/ky-thu-bao-tram-va-nho-kiet-gianh-hcv-co-tieu-chuan-ca-nhan-post885443.html"
+    },
+    {
+     "n": "Bóng Đá Plus",
+     "u": "https://bongdaplus.vn/the-thao/hoang-thi-bao-tram-va-dinh-nho-kiet-vo-dich-co-tieu-chuan-dai-hoi-the-thao-toan-quoc-2026-5310012612.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261206-co-vua-gia-lai-hcd-asean-dong-doi-nu",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-06",
+   "title": "Cờ vua Gia Lai giành HCĐ đồng đội nữ cờ ASEAN tiêu chuẩn tại Đại hội Thể thao toàn quốc 2026",
+   "body": "Đội cờ vua Gia Lai vừa có huy chương đầu tiên ở môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026. Bộ ba Ngô Thị Mỹ Duyên, Nguyễn Phương Nghi và Trần Thị Như Ý giành HCĐ nội dung đồng đội nữ cờ ASEAN tiêu chuẩn, khép lại ngày 6/12. HCV nội dung này thuộc về Hải Phòng.\n\nMôn cờ vua diễn ra tại phường Vũng Tàu (TP.HCM) với 231 vận động viên của 18 đoàn, tranh 20 bộ huy chương ở các thể thức cờ tiêu chuẩn, cờ nhanh, cờ chớp, cờ siêu chớp và cờ ASEAN. Gia Lai cử 7 kỳ thủ tham dự.\n\nTấm HCĐ này nối tiếp thành tích của đội cờ tướng Gia Lai trước đó (HCB đôi nữ cờ nhanh, HCĐ đôi nữ cờ tiêu chuẩn). Từ ngày 7/12, các kỳ thủ cờ vua Gia Lai tiếp tục tranh tài ở cờ nhanh, cờ chớp và cờ siêu chớp; môn thi kết thúc ngày 11/12.",
+   "src": [
+    {
+     "n": "Báo Gia Lai",
+     "u": "https://baogialai.com.vn/co-vua-gia-lai-gianh-huy-chuong-dong-tai-dai-hoi-the-thao-toan-quoc-nam-2026-post607085.html"
+    },
+    {
+     "n": "Báo Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/ky-thu-bao-tram-va-nho-kiet-gianh-hcv-co-tieu-chuan-ca-nhan-post885443.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261206-gukesh-sindarov-hoa-van-10",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-06",
+   "title": "Tranh ngôi vua cờ vua 2026: Gukesh bỏ lỡ cơ hội thắng, hòa ván 10; Sindarov dẫn 6–4",
+   "body": "Ván 10 trận tranh chức vô địch cờ vua thế giới 2026 giữa nhà vô địch D. Gukesh (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) diễn ra ngày 6/12 và kết thúc hòa sau 43 nước. Sindarov tiếp tục dẫn 6–4.\n\nCầm quân Trắng, Gukesh có thế cờ tốt trong khai cuộc Petrov – lặp lại hệ thống từng dùng ở ván 4. Tuy nhiên, theo giới bình luận, anh đã bỏ lỡ nước đi duy nhất giữ được ưu thế ở khoảng nước 25. Sau đó Hậu Đen xâm nhập sâu và Sindarov chủ động ép thắng, nhưng Gukesh đã cầm hòa trong lúc cả hai thiếu thời gian.\n\nTrận đấu có 14 ván cờ tiêu chuẩn, còn 4 ván. Sindarov chỉ cần thêm 1,5 điểm để đăng quang, trong khi Gukesh buộc phải thắng ở các ván còn lại để giữ ngôi.",
+   "src": [
+    {
+     "n": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw"
+    },
+    {
+     "n": "All India Radio News",
+     "u": "https://www.airnews.in/articles/144f1c258e-sindarov-holds-gukesh-to-draw-in-game-10-leads-6-4"
+    }
+   ]
+  },
+  {
+   "id": "v-20261207-chuyen-tot-xin-ve-que",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-07",
+   "title": "Chuyện vui: Tốt xin về quê",
+   "body": "Ông nội đang đánh cờ tướng với cháu, cháu hỏi: “Ông ơi, sao con Tốt cứ đi thẳng mãi, không lùi về được ạ?”\n\nÔng cười: “Vì Tốt là lính xung phong, đã qua sông là không quay đầu.”\n\nCháu ngẫm nghĩ: “Thế lỡ Tốt nhớ nhà thì sao ông?”\n\nÔng gõ nhẹ bàn cờ: “Thì cố đánh thắng cho nhanh, xong ván cả quân ta cùng về hộp!”"
+  },
   {
    "id": "n-20261206-gukesh-sindarov-van-10-lich",
    "t": "news",
