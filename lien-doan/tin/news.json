@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-07T07:30:00+07:00",
+ "updated": "2026-12-08T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261207-gukesh-thang-sindarov-van-11",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-07",
+   "title": "Tranh ngôi vua cờ vua 2026: Gukesh cầm Đen thắng Sindarov ở ván 11, rút ngắn tỷ số còn 5–6",
+   "body": "Nhà đương kim vô địch thế giới D. Gukesh (Ấn Độ) đã có chiến thắng đầu tiên trước người thách đấu Javokhir Sindarov (Uzbekistan) ở ván 11 trận tranh ngôi vua cờ vua 2026, diễn ra ngày 7/12 tại Cologny, Geneva (Thụy Sĩ). Cầm quân Đen trong thế buộc phải thắng, Gukesh giành điểm trọn vẹn sau 68 nước và hơn 5 giờ thi đấu, kéo tỷ số về 5–6.\n\nTheo các trang chuyên môn, Sindarov thí một Tốt ở trung cuộc để tìm thế công. Gukesh hơn một Tốt từ khoảng nước 32 dù khá thiếu thời gian, rồi sau mốc kiểm soát thời gian ở nước 40 đã chơi chính xác trong tàn cuộc Xe để buộc đối thủ đầu hàng.\n\nTrận đấu gồm 14 ván cờ tiêu chuẩn, ai đạt 7,5 điểm trước sẽ vô địch; nếu hòa 7–7 sẽ đấu loại trực tiếp (tie-break) ngày 12/12. Còn 3 ván, ván 12 diễn ra tối 8/12 (giờ Việt Nam), Gukesh cầm quân Trắng.",
+   "src": [
+    {
+     "n": "ChessBase India",
+     "u": "https://chessbase.in/news/world-championship-2026-game-11-report"
+    },
+    {
+     "n": "ETV Bharat",
+     "u": "https://www.etvbharat.com/en/sports/gukesh-beats-sindarov-for-the-first-time-in-world-championship-2026-at-geneva-enn26120800178"
+    }
+   ]
+  },
+  {
+   "id": "n-20261207-le-quang-liem-co-nhanh-co-chop-dai-hoi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-07",
+   "title": "Cờ vua Đại hội Thể thao toàn quốc: Lê Quang Liêm bước vào hai ngày tranh HCV cờ nhanh và cờ chớp",
+   "body": "Sau khi khép lại các nội dung cờ tiêu chuẩn ngày 6/12, môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026 tại Khách sạn Palace, phường Vũng Tàu (TP.HCM) chuyển sang các thể thức cờ nhanh. Đại kiện tướng Lê Quang Liêm (TP.HCM), người vừa trở lại top 15 thế giới trên bảng xếp hạng FIDE tháng 12, là tâm điểm của những ngày thi đấu cuối.\n\nTheo lịch, cờ nhanh (15 phút, cộng 10 giây mỗi nước) thi đấu ngày 7–8/12, các ván quyết định bắt đầu lúc 8 giờ sáng 8/12; Lê Quang Liêm góp mặt ở nội dung đôi nam nữ cờ nhanh. Ngày 9/12 là cờ chớp cá nhân nam khoảng 9 vòng, Liêm là hạt giống số 1 với Elo 2.675. Ngày 10/12 thi đấu cờ siêu chớp (1 phút, cộng 2 giây); chưa rõ Liêm có tham dự nội dung này.\n\nCạnh tranh với Liêm có Lê Tuấn Minh (Hà Nội) – kỳ thủ mạnh về cờ nhanh – cùng Trần Tuấn Minh, Đặng Hoàng Sơn, Đinh Nho Kiệt. Môn cờ vua có 231 kỳ thủ của 18 đoàn, tranh 20 bộ huy chương. Gia Lai đã có 1 HCĐ đồng đội nữ cờ ASEAN tiêu chuẩn.",
+   "src": [
+    {
+     "n": "Thể Thao 247",
+     "u": "https://thethao247.vn/63-le-quang-liem-buoc-vao-hai-ngay-san-vang-tai-dai-hoi-the-thao-toan-quoc-c115-d449832.html"
+    },
+    {
+     "n": "Báo Cần Thơ",
+     "u": "https://baocantho.com.vn/co-vua-can-tho-gianh-hcv-doi-nu-tai-dai-hoi-the-thao-toan-quoc-2026-a223392.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261208-thua-keo-nay-bay-keo-khac",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-08",
+   "title": "Câu nói về tinh thần thể thao: “Thua keo này, ta bày keo khác”",
+   "body": "Câu tục ngữ quen thuộc của người Việt, nhắc rằng thua một ván không có gì đáng buồn – rút kinh nghiệm rồi bày lại thế cờ, ván sau quyết tâm hơn. Như Gukesh vừa bị dẫn 2 điểm vẫn bền bỉ gỡ lại ở ván 11!"
+  },
   {
    "id": "n-20261206-dinh-nho-kiet-bao-tram-hcv-co-tieu-chuan",
    "t": "news",
