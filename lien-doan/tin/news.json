@@ -1,7 +1,62 @@
 {
- "updated": "2026-12-08T07:30:00+07:00",
+ "updated": "2026-12-09T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261208-sindarov-thang-gukesh-van-12",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-08",
+   "title": "Tranh ngôi vua cờ vua 2026: Sindarov thí Hậu hạ Gukesh ở ván 12, dẫn 7–5 và chỉ cần thêm một trận hòa",
+   "body": "Người thách đấu Javokhir Sindarov (Uzbekistan) đã đánh bại nhà đương kim vô địch thế giới D. Gukesh (Ấn Độ) ở ván 12 trận tranh ngôi vua cờ vua 2026, diễn ra ngày 8/12 tại Geneva (Thụy Sĩ). Cầm quân Đen, Sindarov kết thúc ván đấu sau 33 nước bằng một pha thí Hậu, nâng tỷ số lên 7–5. Chiến thắng đến đúng ngày sinh nhật lần thứ 21 của anh.\n\nVán cờ bắt đầu bằng khai cuộc Petroff và thế trận cân bằng trong khoảng 20 nước đầu. Theo trang chuyên môn The Week in Chess, Gukesh mắc liền mấy nước không chính xác từ nước 23 đến nước 26, khiến thế cờ ngang ngửa chuyển thành thua chỉ trong bốn nước. Kết quả này xóa đi hy vọng vừa được thắp lên sau chiến thắng của Gukesh ở ván 11.\n\nTrận đấu còn hai ván cờ tiêu chuẩn. Sindarov chỉ cần nửa điểm, tức một trận hòa, để đăng quang. Ván 13 diễn ra ngày 10/12 (khoảng 21 giờ, giờ Việt Nam), Sindarov cầm quân Trắng; Gukesh buộc phải thắng cả hai ván còn lại để kéo trận đấu vào loạt đấu phụ.",
+   "src": [
+    {
+     "n": "The Week in Chess",
+     "u": "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion"
+    },
+    {
+     "n": "TAFS (Uzbekistan)",
+     "u": "https://tafs.uz/en/2026/12/08/sindarov-defeats-gukesh-in-game-12-of-the-world-chess-championship-match-and-restores-his-two-point-lead"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-le-quang-liem-mai-hung-hcv-co-nhanh-doi-nam-nu",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-08",
+   "title": "Lê Quang Liêm – Nguyễn Thị Mai Hưng giành HCV cờ nhanh đôi nam nữ môn cờ vua Đại hội Thể thao toàn quốc",
+   "body": "Ngay trong ngày ra quân tại môn cờ vua Đại hội Thể thao toàn quốc lần thứ X năm 2026, Đại kiện tướng Lê Quang Liêm cùng Nguyễn Thị Mai Hưng (TP.HCM) đã giành huy chương vàng nội dung cờ nhanh đôi nam nữ vào chiều 8/12, tại phường Vũng Tàu, TP.HCM.\n\nỞ vòng loại, cặp đôi TP.HCM thắng 7 trong 8 ván, chỉ thua 1, đứng đầu bảng và vào thẳng bán kết. Tại bán kết gặp Nghệ An, hai đội hòa nhau và TP.HCM đi tiếp nhờ thứ hạng vòng loại cao hơn. Trận chung kết với Ninh Bình, Lê Quang Liêm cầm hòa ván của mình, còn Mai Hưng thắng ván quyết định, mang về chiến thắng chung cuộc cho TP.HCM.\n\nĐây là HCV đầu tiên của Lê Quang Liêm tại kỳ Đại hội năm nay. Trên bảng xếp hạng FIDE tháng 12/2026, anh tăng một bậc và trở lại nhóm 15 kỳ thủ hàng đầu thế giới ở cờ tiêu chuẩn. Theo lịch, Liêm tiếp tục thi đấu nội dung cờ chớp từ 8 giờ sáng 9/12. Môn cờ vua Đại hội diễn ra đến ngày 10/12.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/xuat-hien-tai-dai-hoi-the-thao-toan-quoc-le-quang-liem-lap-tuc-gianh-hcv-100261208211740885.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261207-cup-ban-giang-co-tuong-the-thuc-hoa-den-thang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-07",
+   "title": "Cờ tướng Trung Quốc thử thể thức “hòa Đen thắng” ở Cúp Bàn Giang lần thứ nhất, 12–13/12",
+   "body": "Giải cờ tướng Cúp Bàn Giang lần thứ nhất sẽ diễn ra ngày 12–13/12 tại huyện Sách Hanh, tỉnh Quý Châu (Trung Quốc), dự kiến quy tụ khoảng 220 kỳ thủ hàng đầu. Điểm đáng chú ý của giải là việc áp dụng lại thể thức phân định thắng thua kiểu “hòa Đen thắng” ở các trận loại trực tiếp.\n\nCác kỳ thủ thi đấu 9 vòng tính điểm, chọn ra 4 người dẫn đầu vào vòng loại trực tiếp. Ở bán kết và chung kết, nếu hai bên hòa sau hai ván đầu sẽ đánh một ván cờ siêu nhanh: bên Đỏ có 6 phút, bên Đen có 4 phút, mỗi nước được cộng 3 giây. Bên Đỏ buộc phải thắng, còn bên Đen chỉ cần hòa là thắng chung cuộc.\n\nTheo Tuổi Trẻ, ý tưởng này xuất phát từ đề xuất cải cách của danh thủ Hồ Vinh Hoa nhằm hạn chế cầu hòa, từng được thử ở giải Giáp cấp Trung Quốc năm 2007 rồi bỏ năm 2008. Với Lại Lý Huynh, người nổi tiếng giỏi cầm quân Đen, thể thức này có thể là lợi thế khi phòng thủ, nhưng cũng đòi hỏi anh chuẩn bị khai cuộc tấn công kỹ hơn khi cầm quân Đỏ. Hiện chưa có dấu hiệu Liên đoàn Cờ tướng thế giới đưa luật này vào hệ thống thi đấu chính thức.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/lang-co-tuong-dinh-cao-thu-the-thuc-moi-lai-ly-huynh-co-bi-anh-huong-100261206223418076.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261209-tuong-co-bao-nhieu-diem-dung",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-09",
+   "title": "Đố vui cờ tướng: Quân Tượng (Tượng/Bồ) của một bên có thể đứng ở tất cả bao nhiêu điểm trên bàn cờ?",
+   "body": "Tượng đi chéo hai ô và không được qua sông, nên chỉ quanh quẩn ở “sân nhà”. Thử đếm xem: tính tất cả các điểm mà một Tượng của một bên có thể đặt chân tới, có bao nhiêu điểm?",
+   "ans": "7 điểm. Tính từ phía mình: 2 điểm ở hàng đáy (vị trí ban đầu của hai Tượng), 3 điểm ở hàng thứ ba (hai cột biên và cột giữa) và 2 điểm ở hàng thứ năm sát bờ sông. Vì luôn đi chéo đúng hai ô và không qua sông, Tượng không thể tới điểm nào khác."
+  },
   {
    "id": "n-20261207-gukesh-thang-sindarov-van-11",
    "t": "news",
