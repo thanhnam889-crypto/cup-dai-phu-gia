@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-09T07:30:00+07:00",
+ "updated": "2026-12-10T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261209-le-quang-liem-hcv-co-chop-ca-nhan",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-09",
+   "title": "Lê Quang Liêm thắng 7 hòa 2, đoạt HCV cờ chớp cá nhân nam, có cú đúp HCV ở Đại hội Thể thao toàn quốc",
+   "body": "Ngày 9/12, tại phường Vũng Tàu (TP.HCM), Đại kiện tướng Lê Quang Liêm (TP.HCM) giành HCV cờ chớp cá nhân nam môn cờ vua Đại hội Thể thao toàn quốc lần thứ X với 8/9 điểm. Đây là HCV thứ hai của anh, sau tấm HCV cờ nhanh đôi nam nữ cùng Nguyễn Thị Mai Hưng một ngày trước đó.\n\nNội dung có 63 kỳ thủ, thi đấu 9 ván theo hệ Thụy Sĩ. Quang Liêm bất bại với 7 trận thắng, 2 trận hòa, thắng Trần Tuấn Minh (Hà Nội) ở ván cuối. HCB thuộc về Ngô Đức Trí (Hà Nội, 7,5 điểm), HCĐ là Lê Phan Hoàng Quân (TP.HCM, 7 điểm).\n\nỞ nội dung cờ chớp cá nhân nữ, Bạch Ngọc Thùy Dương (TP.HCM) giành HCV với 8 điểm (8 thắng, 1 thua). Nguyễn Ngọc Hiền (Ninh Bình) nhận HCB và Tống Thái Hoàng Ân (TP.HCM) nhận HCĐ, cùng 7,5 điểm.\n\nTheo lịch, ngày 10/12 Lê Quang Liêm tiếp tục thi đấu nội dung cờ chớp đôi nam.",
+   "src": [
+    {
+     "n": "Báo Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/quang-liem-thuy-duong-gianh-hcv-cho-the-thao-tphcm-post885972.html"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/63-le-quang-liem-gianh-cu-dup-hcv-tai-dai-hoi-the-thao-toan-quoc-c115-d450264.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-nghe-an-hcv-co-nhanh-doi-nu",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-08",
+   "title": "Hai kỳ thủ tuổi teen Nghệ An giành HCV cờ nhanh đôi nữ, lần đầu dự môn cờ vua Đại hội",
+   "body": "Ngày 8/12, cặp kỳ thủ Nguyễn Anh Bảo Thy (16 tuổi) và Nguyễn Thị Phương Anh (11 tuổi) mang về HCV cờ nhanh đôi nữ cho Nghệ An tại môn cờ vua Đại hội Thể thao toàn quốc lần thứ X ở TP.HCM.\n\nSau 9 vòng loại luôn bám nhóm dẫn đầu, bộ đôi vượt qua bán kết và ở chung kết thắng cặp Lương Phương Hạnh – Phạm Lê Thảo Nguyên (Cần Thơ), những kỳ thủ nữ hàng đầu Việt Nam từng dự Olympiad và có Elo cao hơn nhiều.\n\nĐây là lần đầu Nghệ An cử đội tham dự môn cờ vua tại Đại hội, nên tấm HCV được báo chí đánh giá là cột mốc lịch sử của cờ vua tỉnh nhà. Tính đến hết ngày 8/12, đoàn Nghệ An có 9 HCV, 10 HCB và 22 HCĐ trên bảng tổng sắp.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/hai-ky-thu-tuoi-teen-danh-bai-dai-kien-tuong-giup-nghe-an-gianh-hcv-lich-su-mon-co-vua-dai-hoi-the-thao-toan-quoc-2026120910544209.htm"
+    },
+    {
+     "n": "Báo Nghệ An",
+     "u": "https://baonghean.vn/hai-ky-thu-nghe-an-lam-nen-ky-tich-tai-dai-hoi-the-thao-toan-quoc-10357509.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261209-gukesh-sindarov-van-13-lich",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-09",
+   "title": "Tranh ngôi vua cờ vua 2026: Sindarov chỉ cần hòa ván 13 tối 10/12 để đăng quang, Gukesh buộc phải thắng",
+   "body": "Sau ngày nghỉ 9/12, trận tranh ngôi vô địch cờ vua thế giới 2026 giữa nhà vô địch D. Gukesh (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) bước vào ván 13 lúc 21h00 ngày 10/12 (giờ Việt Nam). Sindarov đang dẫn 7–5 khi trận đấu chỉ còn hai ván.\n\nVới thể thức 14 ván, Sindarov chỉ cần hòa ván 13 để đạt 7,5 điểm và giành ngôi vua. Gukesh buộc phải thắng cả ván 13 lẫn ván 14 (anh cầm Trắng ở ván cuối ngày 11/12) để gỡ hòa 7–7, khi đó hai bên sẽ đấu loạt cờ nhanh 4 ván (15 phút + 10 giây/nước) vào ngày 12/12.\n\nTheo báo Tribune (Ấn Độ), trong lịch sử mới có bốn kỳ thủ lội ngược dòng thành công khi bị dẫn từ hai điểm trở lên trong trận tranh ngôi vua.",
+   "src": [
+    {
+     "n": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/sports/gukesh-must-win-game-13-to-keep-world-championship-hopes-alive/"
+    }
+   ]
+  },
+  {
+   "id": "v-20261210-chuyen-ma-nap-chai",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-10",
+   "title": "Chuyện vui: Con Mã… nắp chai",
+   "body": "Bàn cờ ở quán nước đầu hẻm thiếu mất một con Mã, ông Ba lấy tạm cái nắp chai thay vào.\nÔng Tư: — Nắp chai mà cũng đi chữ nhật được à?\nÔng Ba: — Được chứ, nó đi đúng luật, chỉ có điều… hay lăn.\nVừa dứt lời, gió thổi, nắp chai lăn sang tận bên kia sông.\nÔng Tư cười: — Thôi, Mã của ông tự qua sông rồi, tôi tính là một nước nhé!"
+  },
   {
    "id": "n-20261208-sindarov-thang-gukesh-van-12",
    "t": "news",
