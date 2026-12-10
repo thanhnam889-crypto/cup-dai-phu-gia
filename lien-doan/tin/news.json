@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-10T07:30:00+07:00",
+ "updated": "2026-12-11T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261210-ha-noi-nhat-toan-doan-co-vua-dhtttq",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-10",
+   "title": "Hà Nội nhất toàn đoàn môn cờ vua Đại hội Thể thao toàn quốc 2026 với 7 HCV, TP.HCM xếp nhì",
+   "body": "Ngày 10/12, môn cờ vua Đại hội Thể thao toàn quốc lần thứ X khép lại với nội dung cờ siêu chớp. Đoàn Hà Nội giành ngôi nhất toàn đoàn với 7 HCV, 6 HCB và 7 HCĐ sau bốn nội dung cờ tiêu chuẩn, cờ nhanh, cờ chớp và cờ siêu chớp.\n\nỞ ngày thi đấu cuối, nhóm kỳ thủ Đầu Khương Duy, Trần Đăng Minh Quang và Đinh Nho Kiệt mang về HCV đôi nam cờ siêu chớp cho Hà Nội, vượt qua đội chủ nhà TP.HCM có Lê Quang Liêm. Hà Nội còn có thêm 1 HCB và 1 HCĐ ở nội dung này.\n\nTP.HCM, đơn vị đăng cai, đứng thứ nhì với 5 HCV, 3 HCB và 12 HCĐ; Cần Thơ xếp thứ ba với 3 HCV, 1 HCB, 3 HCĐ. Trước đó, Lê Quang Liêm đã có cú đúp HCV ở cờ nhanh đôi nam nữ và cờ chớp cá nhân nam. Đoàn Gia Lai cũng góp mặt trên bảng huy chương với tấm HCĐ đồng đội nữ cờ ASEAN tiêu chuẩn.",
+   "src": [
+    {
+     "n": "Báo Quân đội Nhân dân",
+     "u": "https://www.qdnd.vn/the-thao/trong-nuoc/dai-hoi-the-thao-toan-quoc-co-vua-ha-noi-nhat-toan-doan-1068396"
+    },
+    {
+     "n": "Hà Nội Mới",
+     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-2026-ha-noi-khang-dinh-the-manh-o-co-vua-va-nhay-cau-1770043.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261210-sindarov-vo-dich-the-gioi-co-vua",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-10",
+   "title": "Hòa ván 13, Sindarov thắng Gukesh 7,5–5,5 và trở thành nhà vô địch cờ vua thế giới thứ 19",
+   "body": "Tối 10/12 (giờ Việt Nam), kỳ thủ Uzbekistan Javokhir Sindarov hòa Gukesh ở ván 13 trận tranh ngôi vua cờ vua 2026 tại Geneva (Thụy Sĩ), qua đó thắng chung cuộc 7,5–5,5 khi trận đấu còn một ván. Anh trở thành nhà vô địch thế giới thứ 19 của làng cờ vua.\n\nCần hai ván thắng để kéo trận đấu sang loạt cờ nhanh, Gukesh cầm quân Đen chọn Phòng thủ Sicilia và chơi quyết liệt. Ván cờ kéo dài 69 nước, hơn 5 giờ 20 phút; cuối trận Gukesh phong Hậu thứ hai nhưng Sindarov thí Mã chiếu để bắt lại, và Gukesh đề nghị hòa.\n\nSindarov vừa tròn 21 tuổi, là nhà vô địch trẻ thứ hai trong lịch sử, chỉ sau chính Gukesh, và là người Uzbekistan đầu tiên giữ danh hiệu vô địch thế giới không tranh cãi. Trong vòng 12 tháng, anh lần lượt vô địch World Cup, giải Ứng viên, giành HCV Olympiad và nay là ngôi vua. Gukesh mất ngôi ngay ở lần bảo vệ đầu tiên.",
+   "src": [
+    {
+     "n": "World Chess (FIDE)",
+     "u": "https://worldchess.com/news/javokhir-sindarov-wins-world-chess-championship-2026"
+    },
+    {
+     "n": "Inquisitr",
+     "u": "https://www.inquisitr.com/javokhir-sindarov-beats-gukesh-world-chess-title/"
+    }
+   ]
+  },
+  {
+   "id": "v-20261211-ky-phung-dich-thu",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-11",
+   "title": "Thành ngữ về cờ: “Kỳ phùng địch thủ”",
+   "body": "“Kỳ phùng địch thủ” nghĩa là chơi cờ gặp được đối thủ ngang tài ngang sức, ví những cuộc so tài cân não mà ai thắng cũng xứng đáng. Ngồi vào bàn cờ mà gặp kỳ phùng địch thủ thì thắng hay thua cũng đều vui!"
+  },
   {
    "id": "n-20261209-le-quang-liem-hcv-co-chop-ca-nhan",
    "t": "news",
