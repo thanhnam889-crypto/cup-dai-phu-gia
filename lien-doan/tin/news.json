@@ -1,7 +1,62 @@
 {
- "updated": "2026-12-11T07:30:00+07:00",
+ "updated": "2026-12-12T07:30:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261211-lai-ly-huynh-giai-co-tuong-quoc-te-da-nang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-11",
+   "title": "Lại Lý Huynh cùng 23 kỳ thủ Việt Nam dự giải cờ tướng quốc tế tại Đà Nẵng 22–28/12, vô địch nhận 25.000 USD",
+   "body": "Theo Thể thao 247 (đăng tối 11/12), một giải cờ tướng quốc tế nội dung cá nhân cờ tiêu chuẩn sẽ diễn ra tại Đà Nẵng từ ngày 22 đến 28/12/2026. Đội hình Việt Nam có 24 kỳ thủ, dẫn đầu là nhà vô địch thế giới Lại Lý Huynh cùng Nguyễn Thành Bảo, Nguyễn Minh Nhật Quang, Hà Văn Tiến, Tôn Thất Nhật Tân, Đặng Hữu Trang, Vũ Quốc Đạt.\n\nGiải có 32 kỳ thủ, gồm 8 khách mời quốc tế, trong đó có các cao thủ Trung Quốc Mạnh Phồn Duệ, Trình Vũ Đông và Doãn Thăng. Các kỳ thủ đấu 7 vòng hệ Thụy Sĩ, bốn người có thành tích tốt nhất vào bán kết. Về phía Việt Nam, TP.HCM đông nhất với 12 kỳ thủ, tiếp theo là Quảng Ninh 5, Đồng Nai 3, Đà Nẵng 2, Hà Nội và Bắc Ninh mỗi nơi 1.\n\nTổng giải thưởng hơn 56.000 USD; nhà vô địch nhận 25.000 USD, á quân 11.000 USD. Đây là dịp hiếm hoi người hâm mộ miền Trung được xem trực tiếp các kỳ thủ hàng đầu Việt Nam và Trung Quốc so tài ngay trong nước. Bài báo chưa nêu đầy đủ danh sách khách mời quốc tế và tên chính thức của giải.",
+   "src": [
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/63-lai-ly-huynh-cung-23-danh-thu-viet-nam-doi-dau-dan-cao-thu-trung-quoc-tai-giai-co-tuong-quoc-te-c115-d450708.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-le-quang-liem-uy-ban-huan-luyen-fide",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-10",
+   "title": "Lê Quang Liêm được bổ nhiệm vào Ủy ban Huấn luyện FIDE, là đại diện Đông Nam Á duy nhất",
+   "body": "Ngày 8/12/2026, Liên đoàn Cờ vua Thế giới (FIDE) công bố danh sách thành viên các ủy ban mới, trong đó Đại kiện tướng Lê Quang Liêm được chọn làm ủy viên Ủy ban Huấn luyện (TRG). Ủy ban có 24 thành viên do Ivan Sokolov (Hà Lan) làm chủ tịch; Quang Liêm là đại diện duy nhất của Việt Nam và Đông Nam Á.\n\nFIDE nhận hơn 800 hồ sơ đề cử từ tháng 10/2026 và lựa chọn dựa trên chuyên môn, kinh nghiệm, tính đại diện khu vực và cân bằng giới. Ủy ban Huấn luyện phụ trách tiêu chuẩn và danh hiệu huấn luyện viên FIDE, nội dung khóa học, chương trình đào tạo, cấp chứng nhận.\n\nQuang Liêm từng dẫn dắt đội cờ vua Đại học Webster (Mỹ) giai đoạn 2021–2026, đạt danh hiệu FIDE Senior Trainer năm 2023 và năm nay làm HLV đội tuyển nữ Mỹ tại Olympiad. Anh đang xếp hạng 15 thế giới cờ tiêu chuẩn. Cùng đợt này, TS Nguyễn Trà Giang (Phó Chủ tịch Liên đoàn Cờ Việt Nam) vào Ủy ban Xã hội và bà Trần Thị Bích Thủy vào Ủy ban Cờ cho người khuyết tật của FIDE.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/vuot-nhieu-ung-vien-le-quang-liem-duoc-lien-doan-co-vua-the-gioi-bo-nhiem-vi-tri-quan-trong-100261209220709401.htm"
+    },
+    {
+     "n": "Báo Hà Tĩnh",
+     "u": "https://baohatinh.vn/le-quang-liem-nhan-nhiem-vu-moi-tai-lien-doan-co-vua-the-gioi-post321628.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261211-co-vua-da-nang-4-huy-chuong-dai-hoi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-11",
+   "title": "Cờ vua Đà Nẵng giành 2 HCB, 2 HCĐ tại Đại hội Thể thao toàn quốc 2026 với đội hình phần lớn là kỳ thủ trẻ",
+   "body": "Báo Đà Nẵng ngày 11/12 cho biết đội cờ vua Đà Nẵng kết thúc môn cờ vua Đại hội Thể thao toàn quốc lần thứ X với 4 huy chương gồm 2 HCB và 2 HCĐ. Môn cờ vua có hơn 230 kỳ thủ của 18 đoàn tranh 20 bộ huy chương ở các nội dung cờ tiêu chuẩn, cờ nhanh, cờ chớp và cờ siêu chớp.\n\nHai HCB đến từ đồng đội nam cờ nhanh (Nguyễn Lương Vũ, Nguyễn Hạ Thi Hải) và đôi nam nữ cờ chớp (Hoàng Cảnh Huấn, Trần Lê Vy). Hai HCĐ thuộc về Nguyễn Lương Vũ ở cá nhân nam cờ tiêu chuẩn và cặp Hoàng Cảnh Huấn – Trần Lê Vy ở đôi nam nữ cờ siêu chớp. Ngoài ra, kỳ thủ Phan Trần Khôi Nguyên (sinh năm 2014) đạt đẳng cấp Kiện tướng quốc gia.\n\nBan huấn luyện đánh giá cao thành tích vì ngoài Hoàng Cảnh Huấn, các tuyển thủ còn lại đều trẻ và lần đầu dự Đại hội. Đóng góp của cờ vua giúp đoàn Đà Nẵng vượt chỉ tiêu, xếp thứ 6 toàn đoàn tính đến trưa 11/12.",
+   "src": [
+    {
+     "n": "Báo Đà Nẵng",
+     "u": "https://baodanang.vn/co-vua-gianh-4-huy-chuong-da-nang-vuot-chi-tieu-tai-dai-hoi-the-thao-toan-quoc-3361283.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261212-nhap-thanh-khi-bi-chieu",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-12",
+   "title": "Đố vui cờ vua: Vua đang bị chiếu, có được nhập thành để “chạy” khỏi nước chiếu không?",
+   "body": "Bên Trắng chưa hề di chuyển Vua và Xe, giữa hai quân cũng trống trơn. Đúng lúc đó Đen chiếu Vua. Bạn Trắng hớn hở: “Nhập thành luôn cho nhanh!”. Bạn có đồng ý không?",
+   "ans": "Không được. Theo luật cờ vua FIDE, không được nhập thành khi Vua đang bị chiếu. Ngoài ra Vua cũng không được đi qua hoặc dừng ở ô đang bị quân đối phương khống chế khi nhập thành. Muốn thoát chiếu, Trắng phải di chuyển Vua sang ô an toàn, ăn quân chiếu hoặc chặn đường chiếu; nhập thành tạm gác lại (nếu Vua và Xe chưa đi thì sau này vẫn còn quyền nhập thành)."
+  },
   {
    "id": "n-20261210-ha-noi-nhat-toan-doan-co-vua-dhtttq",
    "t": "news",
