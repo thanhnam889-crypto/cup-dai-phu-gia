@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-12T07:30:00+07:00",
+ "updated": "2026-12-13T07:10:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261210-viet-nam-vo-dich-giao-huu-co-tuong-quang-tay",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-10",
+   "title": "Đội cờ tướng Việt Nam ngược dòng thắng Quảng Tây 65–63, Nguyễn Thành Bảo dẫn đầu cá nhân",
+   "body": "Ngày 10/12/2026, đội cờ tướng Việt Nam giành chức vô địch giải giao hữu giữa các danh thủ Quảng Tây (Trung Quốc) và ba tỉnh, thành Việt Nam, diễn ra từ 8 đến 10/12 tại huyện Ninh Minh, Quảng Tây (báo Thể thao 247 gọi là Cúp Bát Hùng 2026). Chung cuộc, Việt Nam hơn chủ nhà 65–63.\n\nMỗi đội có 8 kỳ thủ, thi đấu 8 vòng, mỗi người lần lượt gặp toàn bộ thành viên đội bạn. Việt Nam thua 7–9 ở vòng đầu, từng dẫn ở nửa đầu giải nhưng bị Quảng Tây vượt lên và dẫn 57–55 trước vòng cuối. Ở vòng 8, Nguyễn Minh Nhật Quang, Phan Nguyễn Công Minh và Đào Cao Khoa cùng thắng, bốn kỳ thủ khác hòa, giúp Việt Nam thắng vòng này 10–6 để lội ngược dòng.\n\nNguyễn Thành Bảo (48 tuổi) thắng cả ba ván đầu, trong đó có ván thắng Thạch Tài Quán, và kết thúc giải với 12/16 điểm, cao nhất trong 16 kỳ thủ. Thạch Tài Quán dẫn đầu phía Quảng Tây với 11 điểm. Đội Việt Nam gồm các kỳ thủ TP.HCM, Đồng Nai và Bắc Ninh; ngoài những người kể trên còn có Nguyễn Trường Phúc, Đinh Tú, Đặng Cửu Tùng Lân và Chu Tuấn Hải.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/cac-ky-thu-viet-nam-bung-no-ngay-cuoi-nguoc-dong-thang-ngoan-muc-doi-co-tuong-cua-trung-quoc-100261210123344543.htm"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/63-nguyen-thanh-bao-dan-dau-viet-nam-nguoc-dong-vo-dich-tren-dat-trung-quoc-c115-d450464.html"
+    },
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/tin-nong-the-thao-sang-11-12-ky-thu-nguyen-thanh-bao-giup-doi-co-tuong-viet-nam-gianh-chuc-vo-dich-20261211062922486.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-cup-phuong-trang-lan-viii-da-nang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-21",
+   "title": "Cúp Phương Trang lần VIII tại Đà Nẵng 21–29/12: Mạnh Phồn Duệ dẫn đầu 8 khách mời quốc tế",
+   "body": "Theo Liên đoàn Cờ Việt Nam, giải cờ tướng quốc tế tại Đà Nẵng cuối tháng 12 có tên chính thức là Giải Các danh thủ Cờ tướng quốc tế – Cúp Phương Trang lần VIII. Giải do Liên đoàn Cờ TP Đà Nẵng, Liên đoàn Cờ TP.HCM và FUTA Land tổ chức, diễn ra từ 21 đến 29/12/2026 tại FUTA Residence – Da Nang Times Square (phường An Hải), thi đấu chính thức từ 22 đến 28/12.\n\nGiải có 32 kỳ thủ, gồm 24 kỳ thủ Việt Nam (6 suất U20, 4 suất 20–25 tuổi, 12 suất chủ lực, 2 suất trên 40 tuổi) và 8 khách mời: Mạnh Phồn Duệ, Trình Vũ Đông, Doãn Thăng, Phùng Gia Tuấn, Hoàng Học Khiêm, Triệu Dịch Phàm, Ngô Tông Hàn, Lê Đức Chí.\n\nVòng đầu đấu 7 ván hệ Thụy Sĩ, mỗi bên 60 phút cộng 30 giây mỗi nước; bốn người dẫn đầu vào bán kết loại trực tiếp. Nếu hòa ở ván quyết định sẽ đấu cờ nhanh, cờ chớp và cuối cùng là ván chớp sinh tử theo luật “hòa Đen thắng”. Tổng thưởng 56.700 USD, vô địch 25.000 USD, á quân 11.000 USD, hạng ba 7.000 USD. Đây là cơ hội để Lại Lý Huynh tái đấu Mạnh Phồn Duệ, tân vô địch cá nhân Trung Quốc.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/futa8-cup"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/63-lai-ly-huynh-cung-23-danh-thu-viet-nam-doi-dau-dan-cao-thu-trung-quoc-tai-giai-co-tuong-quoc-te-c115-d450708.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261213-ong-noi-va-nuoc-co-hoa",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-13",
+   "title": "Chuyện vui: Ván cờ “hòa” của ông nội",
+   "body": "Cháu: Ông ơi, ván này mình hòa nhé! Cháu còn mỗi con Tướng thôi.\n\nÔng: Hòa sao được, ông còn hai Xe một Pháo cơ mà.\n\nCháu: Nhưng ông ơi, đến giờ cơm rồi. Bà bảo ai không vào ăn ngay thì… nhịn.\n\nÔng (đứng bật dậy): Thôi, hòa! Hòa! Cờ thì mai đánh tiếp được, cơm nguội thì bà không hâm lại đâu!"
+  },
   {
    "id": "n-20261211-lai-ly-huynh-giai-co-tuong-quoc-te-da-nang",
    "t": "news",
