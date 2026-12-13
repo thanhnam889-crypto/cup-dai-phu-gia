@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-13T07:10:00+07:00",
+ "updated": "2026-12-14T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261213-aug-co-vua-cu-dup-hcv-nu",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-13",
+   "title": "Tôn Nữ Quỳnh Dương thắng 7/7, cờ vua Việt Nam giành cú đúp HCV cờ chớp nữ tại Đại hội Thể thao sinh viên ĐNA",
+   "body": "Ngày 13/12, đội cờ vua Việt Nam giành 2 HCV, 1 HCB và 1 HCĐ ở nội dung cờ chớp tại Đại hội Thể thao sinh viên Đông Nam Á lần thứ 22 (AUG 2026), diễn ra từ 10 đến 19/12 tại Kuala Lumpur và các khu vực lân cận, Malaysia.\n\nNội dung cờ chớp thi đấu 7 vòng hệ Thụy Sĩ, mỗi bên 3 phút cộng 2 giây mỗi nước. Tôn Nữ Quỳnh Dương thắng trọn 7 ván, giành HCV cá nhân nữ; Nguyễn Mỹ Hạnh An đạt 5,5 điểm, đoạt HCB. Với thành tích của Quỳnh Dương, Hạnh An, Lưu Hà Bích Ngọc (4,5 điểm) và Nguyễn Ngọc Yến Vy (2 điểm), đội nữ có tổng 19 điểm, giành HCV đồng đội, hơn Indonesia 2 điểm và Malaysia 5 điểm. Ở nội dung nam, Trần Võ Quốc Bảo giành HCĐ cá nhân.\n\nTheo bảng tổng sắp tối 13/12, đoàn Việt Nam (41 VĐV, dự 7 môn) xếp thứ tư với 2 HCV, 2 HCB, 3 HCĐ, sau Malaysia, Indonesia và Thái Lan. Cờ vua Việt Nam còn cơ hội có thêm huy chương ở các nội dung tiếp theo.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/co-vua-viet-nam-lap-cu-dup-hcv-tai-dai-hoi-the-thao-sinh-vien-dong-nam-a-2026-20261213191744009.htm"
+    },
+    {
+     "n": "Thể Thao 247",
+     "u": "https://thethao247.vn/63-viet-nam-lap-cu-dup-hcv-gianh-6-huy-chuong-o-hai-mon-tai-aug-2026-c5-d450989.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261213-kon-tum-vo-dich-co-tuong-dong-doi-mo-rong",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-13",
+   "title": "Đội Kon Tum vô địch Giải Cờ tướng đồng đội mở rộng 2026 do CLB Cờ tướng Gia Lai tổ chức",
+   "body": "Chiều 13/12, tại phường Diên Hồng, Câu lạc bộ Cờ tướng Gia Lai bế mạc Giải Cờ tướng đồng đội mở rộng năm 2026. Giải thu hút hơn 50 kỳ thủ đến từ các câu lạc bộ cờ tướng của Gia Lai, Đắk Lắk và Quảng Ngãi.\n\nVòng loại thi đấu 9 ván theo hệ Thụy Sĩ, thời gian mỗi bên 15 phút cộng 5 giây mỗi nước. Thành tích của 4 kỳ thủ xếp hạng cao nhất mỗi đội được dùng để chọn 4 đội vào vòng đấu loại trực tiếp.\n\nChung cuộc, đội Kon Tum giành chức vô địch đồng đội; Gia Lai 1 xếp nhì, Hòa Hiệp hạng ba và Lucky hạng tư. Ở bảng cá nhân, Kon Tum tiếp tục nổi bật khi Trần Văn Duy đứng đầu, đồng đội Nguyễn Văn Thuận xếp thứ hai; Nguyễn Đại Kỳ (Lucky) hạng ba.\n\nGiải đồng đội là sân chơi giao lưu bổ ích cho phong trào cờ tướng khu vực Tây Nguyên – miền Trung.",
+   "src": [
+    {
+     "n": "Báo Gia Lai",
+     "u": "https://baogialai.com.vn/doi-kon-tum-vo-dich-giai-co-tuong-dong-doi-mo-rong-nam-2026-post607717.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261214-that-bai-la-me-thanh-cong",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-14",
+   "title": "Câu nói về tinh thần thể thao: “Thất bại là mẹ thành công”",
+   "body": "Tục ngữ quen thuộc của người Việt: mỗi ván thua là một bài học, chịu khó xem lại nước hỏng thì ván sau sẽ đánh chắc tay hơn."
+  },
   {
    "id": "n-20261210-viet-nam-vo-dich-giao-huu-co-tuong-quang-tay",
    "t": "news",
