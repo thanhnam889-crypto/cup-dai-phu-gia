@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-14T07:00:00+07:00",
+ "updated": "2026-12-15T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261214-sindarov-ve-nuoc-tashkent",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-14",
+   "title": "Tân vua cờ Sindarov được Thủ tướng Uzbekistan ra sân bay đón, khoảng 10.000 người chào mừng tại Tashkent",
+   "body": "Ngày 14/12, Javokhir Sindarov trở về Uzbekistan sau khi thắng Gukesh để trở thành nhà vô địch cờ vua thế giới thứ 19 tại Geneva (Thụy Sĩ). Vừa bước xuống máy bay, kỳ thủ 21 tuổi giương cao quốc kỳ và được Thủ tướng Abdulla Aripov trực tiếp ra đón.\n\nTheo Tuổi Trẻ, Sindarov mặc trang phục truyền thống, được đưa tới một hội trường lớn ở thủ đô Tashkent, nơi khoảng 10.000 người tập trung trong và ngoài khán phòng. Một tấm áp phích lớn ghi dòng chữ “Yurt Javohiri”, nghĩa là “báu vật quốc gia”, chơi chữ theo tên của anh. Buổi lễ mở đầu bằng thư chúc mừng của Tổng thống Shavkat Mirziyoyev do Thủ tướng đọc.\n\nSindarov cho biết sau khi vô địch giải Ứng viên, anh đã hứa với Tổng thống sẽ mang ngôi vua về nước trước khi hết năm và nay đã giữ lời. Anh đặt mục tiêu đưa Uzbekistan trở thành cường quốc cờ vua hàng đầu thế giới.\n\nCùng thời điểm, VnExpress dẫn The Guardian cho biết giới cờ mong mỏi một trận đấu giữa Sindarov và Magnus Carlsen, người giữ ngôi số một thế giới suốt 16 năm. Tuy nhiên, theo luật FIDE, Carlsen phải vượt qua giải Ứng viên mới được thách đấu ở trận tranh ngôi năm 2028; một trận đấu tư nhân hiện mới chỉ là ý tưởng.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/vua-co-sindarov-duoc-chao-don-dac-biet-tai-que-nha-100261214221902892.htm"
+    },
+    {
+     "n": "VnExpress",
+     "u": "https://vnexpress.net/lang-co-mong-moi-tran-dau-giua-carlsen-va-sindarov-5155710.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261214-aug2026-co-vua-tieu-chuan",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-14",
+   "title": "Cờ vua sinh viên Việt Nam bước vào nội dung cờ tiêu chuẩn AUG 2026 tại Shah Alam, kết thúc ngày 16/12",
+   "body": "Sau cú đúp HCV cờ chớp nữ ngày 13/12, năm kỳ thủ sinh viên Việt Nam tiếp tục thi đấu nội dung cờ tiêu chuẩn tại Đại hội Thể thao sinh viên Đông Nam Á lần thứ 22 (AUG 2026). Theo Liên đoàn Cờ Việt Nam, nội dung này diễn ra từ 13 đến 16/12 tại Hội trường Annex, Đại học UiTM Shah Alam (Malaysia).\n\nCờ tiêu chuẩn thi đấu 7 ván theo hệ Thụy Sĩ, mỗi bên 90 phút cộng 30 giây cho mỗi nước đi. Đội Việt Nam đến từ Đại học Văn Lang, gồm CM Trần Võ Quốc Bảo, WIM Tôn Nữ Quỳnh Dương, WIM Nguyễn Mỹ Hạnh An, WCM Lưu Hà Bích Ngọc và Nguyễn Ngọc Yến Vy. Môn cờ vua có 37 kỳ thủ dự tranh (20 nam, 17 nữ).\n\nỞ cờ chớp, Quỳnh Dương thắng trọn 7/7 ván, Hạnh An giành HCB với 5,5 điểm, đội nữ đoạt HCV đồng đội với 19 điểm. Quốc Bảo đạt 5 điểm, xếp thứ tư theo điểm nhưng được ghi nhận HCĐ theo kết quả trao huy chương của Ban tổ chức. Theo báo SGGP, đến chiều 14/12 đoàn Việt Nam có 3 HCV, trong đó 2 HCV đến từ cờ vua. AUG 2026 kéo dài đến hết ngày 19/12.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/aug2026"
+    },
+    {
+     "n": "SGGP",
+     "u": "https://thethao.sggp.org.vn/tran-hung-nguyen-gianh-hcv-dai-hoi-the-thao-sinh-vien-dong-nam-a-post886744.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261215-ma-o-goc-ban-co",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-15",
+   "title": "Đố vui cờ tướng: Quân Mã đứng ở đúng góc bàn cờ, không bị quân nào cản, thì có tối đa bao nhiêu nước đi?",
+   "body": "Ở giữa bàn cờ, một con Mã “thoáng chân” có thể nhảy tới 8 điểm. Vậy nếu chú Mã lỡ đi vào tận góc bàn cờ thì còn lại bao nhiêu đường để thoát? Bạn thử đếm xem nhé!",
+   "ans": "Chỉ có 2 nước. Mã đi theo hình chữ “nhật” (tiến 1 điểm thẳng rồi 1 điểm chéo). Ở góc, Mã chỉ còn hai hướng vào trong bàn: nhảy lên 2 hàng sang 1 cột, hoặc sang 2 cột lên 1 hàng; các hướng còn lại đều ra ngoài bàn cờ. Vì thế người chơi hay nói “Mã ở biên, ở góc là Mã yếu”."
+  },
   {
    "id": "n-20261213-aug-co-vua-cu-dup-hcv-nu",
    "t": "news",
