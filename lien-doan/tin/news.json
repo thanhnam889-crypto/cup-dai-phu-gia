@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-15T07:00:00+07:00",
+ "updated": "2026-12-16T06:47:18+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261214-nguyen-thanh-bao-vua-ghi-diem",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-14",
+   "title": "Nguyễn Thành Bảo được Hiệp hội Cờ tướng Quảng Tây vinh danh “Vua ghi điểm”, Elo lên mức cao nhất sự nghiệp",
+   "body": "Sau khi cùng đội Việt Nam thắng Quảng Tây 65–63 ở giải giao hữu Cúp Bát Hùng (8–10/12, Quảng Tây, Trung Quốc), kỳ thủ Nguyễn Thành Bảo được Hiệp hội Cờ tướng Quảng Tây trao danh hiệu cá nhân ghi nhiều điểm nhất. Anh đạt 12 điểm sau 8 vòng, hơn người xếp thứ hai là Thạch Tài Quán đúng 1 điểm.\n\nTheo Thể thao 247, danh hiệu “Vua ghi điểm” kèm phần thưởng 2.000 nhân dân tệ, còn đội vô địch nhận 20.000 nhân dân tệ. Dấu ấn lớn nhất của anh là ba ván thắng liền trong ngày đầu, trong đó có ván cầm quân đi hậu hạ chính Thạch Tài Quán ở vòng 2.\n\nBongdaplus dẫn chuyên trang cờ tướng Quảng Tượng Võng cho biết hệ số Elo của Nguyễn Thành Bảo trên bảng xếp hạng của trang này đã tăng từ 2.457 hồi đầu năm lên 2.518, mức cao nhất sự nghiệp. Ở bảng tháng 11, anh đứng thứ 96 trong số các kỳ thủ còn thi đấu và là một trong hai người Việt Nam thuộc tốp 100, cùng Lại Lý Huynh.\n\nỞ tuổi 48, Nguyễn Thành Bảo vẫn giữ phong độ cao gần 30 năm sau ngày nổi lên ở đấu trường trẻ châu Á. Thử thách kế tiếp là Cúp Phương Trang lần VIII tại Đà Nẵng, thi đấu từ 22 đến 28/12.",
+   "src": [
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/nguyen-thanh-bao-duoc-vinh-danh-vua-ghi-diem-tai-giai-co-tuong-o-trung-quoc-5318082612.html"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/461-danh-bai-ca-ky-vuong-trung-quoc-ky-thu-viet-nam-duoc-goi-la-vua-tai-cup-bat-hung-c5-d451166.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261215-co-nhanh-chop-the-gioi-istanbul",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-15",
+   "title": "Cờ nhanh, cờ chớp thế giới 2026 tại Istanbul 26–30/12: Carlsen bảo vệ hai ngôi, Sindarov và Gukesh vắng mặt",
+   "body": "Giải vô địch cờ nhanh và cờ chớp cá nhân thế giới 2026 diễn ra từ 26 đến 30/12 tại Istanbul (Thổ Nhĩ Kỳ). Magnus Carlsen là hạt giống số một và bảo vệ cả hai danh hiệu ở bảng mở. Tân vua cờ Javokhir Sindarov cùng cựu vô địch Gukesh không dự giải sau trận tranh ngôi kéo dài 13 ván ở Geneva.\n\nCờ nhanh đấu từ 26 đến 28/12, mỗi bên 15 phút cộng 10 giây mỗi nước; bảng mở có 13 vòng hệ Thụy Sĩ. Cờ chớp diễn ra ngày 29 và 30/12 với nhịp độ 3 phút cộng 2 giây; bảng mở đấu 19 vòng, sau đó bốn người dẫn đầu vào bán kết và chung kết.\n\nTheo Chess.com, tổng quỹ thưởng của bốn nội dung là 1,05 triệu euro. Điều lệ của FIDE ghi nhà vô địch mỗi nội dung bảng mở nhận 70.000 euro. Danh sách dự giải cờ nhanh bảng mở có 220 kỳ thủ, gồm Arjun Erigaisi, Ian Nepomniachtchi, Fabiano Caruana, Nodirbek Abdusattorov và Anish Giri.\n\nĐiểm đáng chú ý trong điều lệ: nếu phải phân định bằng ván quyết định cuối cùng, hai bên đấu giá thời gian để cầm Đen và hòa thì Đen thắng, tương tự cách làm đang được áp dụng ở một số giải cờ tướng.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+    },
+    {
+     "n": "FIDE",
+     "u": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+    },
+    {
+     "n": "Điều lệ FIDE",
+     "u": "https://handbook.fide.com/files/handbook/wrbc_regulations_2026_open.pdf"
+    }
+   ]
+  },
+  {
+   "id": "n-20261211-giai-co-vua-hoc-sinh-bao-tntp-nd",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-11",
+   "title": "Giải Cờ vua học sinh Báo Thiếu niên Tiền phong và Nhi đồng nhận đăng ký đến 20/1/2027, thi đấu ngày 24/1",
+   "body": "Báo Thiếu niên Tiền phong và Nhi đồng phối hợp Liên đoàn Cờ Việt Nam khởi động Giải Cờ vua học sinh năm học 2026–2027. Giải thi đấu từ 7h30 Chủ nhật, 24/1/2027 tại Cung Điền kinh trong nhà Mỹ Đình, Hà Nội. Thời gian nhận đăng ký từ 12/12/2026 đến 20/1/2027.\n\nCác em thi đấu cờ nhanh cá nhân, chia bảng nam và nữ theo độ tuổi. Có 16 nhóm, từ mầm non đến lớp 9; mỗi nhóm tối đa 9 giải, tổng cộng tối đa 144 giải. Tùy số lượng đăng ký, ban tổ chức xếp cặp theo hệ Thụy Sĩ hoặc vòng tròn. Lệ phí là 450.000 đồng mỗi kỳ thủ.\n\nĐây là sân chơi phong trào: những em từng đoạt huy chương cá nhân hoặc đồng đội ở các giải quốc gia, quốc tế nêu trong điều lệ từ năm 2024 đến nay không thuộc diện dự giải. Lễ bốc thăm diễn ra trực tuyến lúc 15h ngày 23/1/2027, các em không cần có mặt; kết quả được đăng trên chess-results.com.\n\nPhụ huynh, câu lạc bộ ở Gia Lai quan tâm nên đọc kỹ điều lệ và đăng ký theo mẫu trực tuyến trong bài gốc, đồng thời tính trước việc đi lại ra Hà Nội.",
+   "src": [
+    {
+     "n": "Báo Thiếu niên Tiền phong và Nhi đồng",
+     "u": "https://nhidong.thieunien.vn/chinh-thuc-khoi-dong-giai-co-vua-hoc-sinh-bao-tntpnd-nam-hoc-2026-2027/"
+    }
+   ]
+  },
+  {
+   "id": "v-20261216-co-up-mo-quan",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-16",
+   "title": "Chuyện vui: Cờ úp và… hộp cơm trưa",
+   "body": "Giờ nghỉ trưa, anh Sáu rủ chú Bảy làm ván cờ úp.\n\nAnh Sáu lật một quân, thở dài: “Trời, lại Tốt! Sao tôi lật đâu cũng ra Tốt vậy?”\n\nChú Bảy cười: “Cờ úp là phải biết chấp nhận bất ngờ chứ.”\n\nAnh Sáu gật gù, với tay mở hộp cơm, rồi ngẩn người: “Ủa, sườn của tôi sao thành đậu hũ rồi?”\n\nChú Bảy vừa nhai vừa đáp: “Thì tôi lật nhầm hộp… Mà anh vừa gật đầu chuyện chấp nhận bất ngờ rồi đó!”"
+  },
   {
    "id": "n-20261214-sindarov-ve-nuoc-tashkent",
    "t": "news",
@@ -1209,20 +1271,6 @@
    ]
   },
   {
-   "id": "n-20261109-doi-co-gia-lai-dai-hoi-the-thao-toan-quoc",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-09",
-   "title": "Đội cờ Gia Lai cử 14 kỳ thủ dự Đại hội Thể thao toàn quốc 2026, đặt mục tiêu 1 HCV và 1 HCĐ",
-   "body": "Gia Lai cử 7 kỳ thủ cờ tướng và 7 kỳ thủ cờ vua tham dự Đại hội Thể thao toàn quốc lần thứ X năm 2026, thi đấu tại phường Vũng Tàu (TP.HCM). Theo Báo Gia Lai, mục tiêu của đội là giành 1 HCV và 1 HCĐ.\n\nHLV Nguyễn Hoàng Chính cho biết ở kỳ Đại hội trước, đội về tay trắng vì chỉ có nội dung cá nhân. Lần này, cờ tướng có thêm nội dung đồng đội và đôi nam, đôi nữ, mở ra nhiều cơ hội hơn. Lực lượng cờ tướng nữ có Hồ Thị Thanh Hồng (chủ lực), Trần Thị Bích Hằng, Trương Ái Tuyết Nhi, Vương Tiểu Nhi; nam có Kiện tướng Nguyễn Văn Tới và Bùi Thanh Tùng. Ở cờ vua có Nguyễn Thị Thúy Triên, Trần Thị Như Ý, Lê Lã Trà My, Ngô Thị Mỹ Duyên và Nguyễn Phương Nghi, người lần đầu dự Đại hội.\n\nTrước giờ thi đấu, đội tập huấn tại Đà Nẵng rồi vào TP.HCM. Đối thủ mạnh nhất ở cờ tướng được nhận định là TP.HCM với Lại Lý Huynh, Nguyễn Minh Nhật Quang, Đào Quốc Hưng. Cờ tướng có 10 nội dung, cờ vua tranh 20 bộ huy chương.",
-   "src": [
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/doi-tuyen-co-gia-lai-rong-cua-tu-nhung-noi-dung-moi-post604140.html"
-    }
-   ]
-  },
-  {
    "id": "v-20261119-do-bat-tot-qua-duong",
    "t": "vui",
    "cat": "do",
@@ -1465,38 +1513,6 @@
     {
      "n": "Báo Thể thao & Văn hóa",
      "u": "https://thethaovanhoa.vn/nu-dai-kien-tuong-viet-nam-gianh-cu-dup-hcv-tai-giai-vo-dich-co-vua-dong-nam-a-2026-20261111143229611.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261103-co-vua-viet-nam-top-30",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-03",
-   "title": "Cờ vua Việt Nam vào top 30 thế giới trên bảng xếp hạng FIDE tháng 11",
-   "body": "Theo bảng xếp hạng quốc gia của FIDE tháng 11/2026 (bảng hỗn hợp nam – nữ), Việt Nam đứng hạng 29, tăng 3 bậc so với tháng trước, là thứ hạng cao nhất trong 5 năm gần đây. Trước Olympiad 2026 (tháng 9), Việt Nam đứng hạng 36.\n\nĐóng góp vào bước tiến là nhiều kỳ thủ tăng điểm: Bành Gia Huy (2.484 Elo), Nguyễn Quốc Hy (2.474, tăng 46 điểm), Nguyễn Thị Mai Hưng (2.306). Tại Olympiad 2026, đội nam Việt Nam giành HCV nhóm B, đội nữ xếp hạng 9.",
-   "src": [
-    {
-     "n": "Báo Tuổi Trẻ",
-     "u": "https://tuoitre.vn/viet-nam-chinh-thuc-gia-nhap-top-30-nen-co-vua-manh-nhat-vuot-nhieu-cuong-quoc-100261102213705981.htm"
-    },
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/co-vua-viet-nam-lot-top-30-quoc-gia-hang-dau-the-gioi-20261103093400811.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261101-ky-vuong-yen-tu",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-01",
-   "title": "Khai mạc Giải cờ tướng “Kỳ vương Yên Tử” lần thứ nhất",
-   "body": "Tối 31/10, Giải cờ tướng “Kỳ vương Yên Tử” lần thứ nhất năm 2026 khai mạc tại Khu di tích và danh thắng Yên Tử (Quảng Ninh), với chủ đề “Kỳ hội Yên Tử – Tinh hoa trí tuệ Việt”. Giải do UBND phường Yên Tử phối hợp Liên đoàn Cờ tướng Việt Nam và các đơn vị liên quan tổ chức.\n\nGiải diễn ra 2 ngày (31/10–1/11) với 16 kỳ thủ: 8 kỳ thủ hàng đầu Việt Nam tranh tài ở nội dung “Kỳ vương Yên Tử – Bát kiệt” và 8 kỳ thủ nhí 8–12 tuổi. Bên lề giải có giao lưu cờ tướng Việt Nam – Trung Quốc, biểu diễn cờ người và trình diễn văn hóa cờ truyền thống.",
-   "src": [
-    {
-     "n": "Báo Nhân Dân",
-     "u": "https://nhandan.vn/khai-mac-giai-co-tuong-ky-vuong-yen-tu-lan-thu-nhat-nam-2026-post999477.html"
     }
    ]
   }
