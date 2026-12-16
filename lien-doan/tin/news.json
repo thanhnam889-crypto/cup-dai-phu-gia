@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-16T06:47:18+07:00",
+ "updated": "2026-12-17T06:48:17+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261216-20-nam-cup-phuong-trang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-16",
+   "title": "20 năm Cúp Phương Trang: Kỳ thủ Trung Quốc vô địch cả 5 lần gần nhất; lần VIII thi đấu từ 22/12",
+   "body": "Trước ngày khởi tranh Cúp Phương Trang lần VIII (thi đấu 22–28/12 tại FUTA Residence – Da Nang Times Square, Đà Nẵng), các báo ngày 16/12 điểm lại chặng đường 20 năm của giải cờ tướng này. Giải ra đời năm 2006 với tên Giải Cờ tướng các danh thủ TP.HCM mở rộng, quỹ thưởng 57,7 triệu đồng. Trương Á Minh vô địch lần đầu và bảo vệ thành công ngôi cao nhất năm 2008, khi quỹ thưởng tăng lên 100 triệu đồng.\n\nTừ lần III (2009, Đà Nẵng), giải mời kỳ thủ nước ngoài và cả 5 chức vô địch từ đó đến nay đều thuộc về Trung Quốc: Tưởng Xuyên (2009, 2023), Tôn Dũng Chinh (2010), Trịnh Nhất Hoằng (2016) và Hứa Văn Chương (2025). Việt Nam tiến gần ngôi vô địch ở lần VII: Nguyễn Thành Bảo hòa Hứa Văn Chương ván cờ tiêu chuẩn trận chung kết, chỉ chịu thua khi phân định bằng cờ nhanh.\n\nLần VIII có 32 kỳ thủ đến từ Việt Nam, Trung Quốc, Hồng Kông, Singapore, Đài Loan và Malaysia, tăng 2 người so với năm 2025. Tổng giải thưởng dự kiến khoảng 56.700 USD, tương đương gần 1,5 tỷ đồng.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/20-nam-cup-phuong-trang-tu-san-choi-trong-nuoc-den-diem-hen-cua-danh-thu-quoc-te-100261216135333824.htm"
+    },
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/cup-phuong-trang-lan-viii-hai-thap-ky-hoi-tu-tinh-hoa-co-tuong-quoc-te-20261216110052825.htm"
+    },
+    {
+     "n": "Báo Đà Nẵng",
+     "u": "https://baodanang.vn/da-nang-tiep-tuc-la-diem-hen-cua-cac-danh-thu-co-tuong-quoc-te-tai-cup-phuong-trang-lan-viii-3361795.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261214-speed-chess-nihal-niemann",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-14",
+   "title": "Nihal Sarin ngược dòng thắng Hans Niemann 13,5–10,5, vào tứ kết gặp Nakamura ở Speed Chess Championship",
+   "body": "Ngày 14/12, Đại kiện tướng Ấn Độ Nihal Sarin thắng Hans Niemann (Mỹ) 13,5–10,5 ở vòng 16 người giải cờ vua trực tuyến Speed Chess Championship lần XI do Chess.com tổ chức, qua đó giành quyền gặp Hikaru Nakamura tại tứ kết.\n\nMỗi trận của giải gồm ba phần: cờ 5 phút, cờ 3 phút và cờ siêu chớp 1 phút, đều cộng 1 giây mỗi nước. Niemann nhỉnh hơn ở hai phần đầu với cùng tỷ số 4,5–3,5 nên dẫn trước 2 điểm. Đến phần siêu chớp, Nihal bùng nổ với 6,5 điểm, đối thủ chỉ có 1,5 điểm, và lật ngược hoàn toàn thế trận.\n\nGiải có 16 kỳ thủ đấu loại trực tiếp, tổng thưởng 250.000 USD. Vòng 16 người và tứ kết đấu trực tuyến từ 16/11 đến 23/12/2026; bán kết và chung kết đấu trực tiếp tại London (Anh) từ 5 đến 7/2/2027. Theo lịch của Chess.com, trận giữa Fabiano Caruana và tân vua cờ thế giới Javokhir Sindarov diễn ra rạng sáng 17/12 theo giờ Việt Nam; khi tổng hợp tin này chưa có nguồn xác nhận kết quả.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
+    },
+    {
+     "n": "ZappChess",
+     "u": "https://zappchess.com/events/speed-chess-championship"
+    }
+   ]
+  },
+  {
+   "id": "n-20270115-dau-khuong-duy-tata-steel-2027",
+   "t": "news",
+   "cat": "bao",
+   "date": "2027-01-15",
+   "title": "Lịch sắp tới: Đầu Khương Duy dự nhóm Challengers giải cờ vua Tata Steel 2027 tại Hà Lan, 15–31/1",
+   "body": "Kỳ thủ trẻ Việt Nam Đầu Khương Duy có tên trong danh sách 14 người dự nhóm Challengers của giải cờ vua Tata Steel lần thứ 89, diễn ra từ 15 đến 31/1/2027 tại Wijk aan Zee (Hà Lan). Danh sách được ban tổ chức công bố hồi tháng 11/2026. Đây là một trong những giải cờ vua truyền thống nổi tiếng nhất thế giới.\n\nTheo ChessBase, Khương Duy có Elo 2.511, xếp thứ 11 trong nhóm. Hạt giống số 1 là Aravindh Chithambaram (Ấn Độ, 2.673), tiếp theo là Nikolas Theodorou (Hy Lạp, 2.639) và Mukhiddin Madaminov (Uzbekistan, 2.612). Nhóm còn có các nữ kỳ thủ Chu Cẩm Nhĩ (Zhu Jiner, Trung Quốc) và Bibisara Assaubayeva (Kazakhstan). Các kỳ thủ đấu vòng tròn một lượt, mỗi người 13 ván.\n\nỞ nhóm Masters, tân vua cờ thế giới Javokhir Sindarov (Uzbekistan) đối đầu đồng hương Nodirbek Abdusattorov, đương kim vô địch giải, cùng Vincent Keymer, Alireza Firouzja, Anish Giri, Levon Aronian. Thời gian mỗi bên là 120 phút cho 40 nước, sau đó thêm 30 phút, cộng 30 giây mỗi nước từ nước 41.",
+   "src": [
+    {
+     "n": "ChessBase",
+     "u": "https://en.chessbase.com/post/tata-steel-chess-2027-announcement"
+    },
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/abdusattorov-sindarov-top-tata-steel-chess-2027-field"
+    }
+   ]
+  },
+  {
+   "id": "v-20261217-co-bi-di-tot",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-17",
+   "title": "Câu nói về cờ: “Cờ bí dí Tốt”",
+   "body": "Câu nói dân gian của người chơi cờ Việt Nam: khi chưa nghĩ ra nước hay thì đẩy tạm con Tốt, ngoài đời thì ví việc bí quá phải làm đại một cách cho qua. Nhưng coi chừng nhé, Tốt đã tiến thì không lùi lại được đâu!"
+  },
   {
    "id": "n-20261214-nguyen-thanh-bao-vua-ghi-diem",
    "t": "news",
@@ -1441,78 +1507,6 @@
     {
      "n": "VnExpress",
      "u": "https://vnexpress.net/quang-liem-bay-cao-tai-giai-co-vua-toan-nang-the-gioi-5144154.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261115-lai-ly-huynh-a-quan-co-nhanh-the-gioi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-15",
-   "title": "Lại Lý Huynh giành ngôi á quân Giải vô địch cờ tướng nhanh thế giới 2026",
-   "body": "Trưa 15/11 tại Singapore, kỳ thủ Lại Lý Huynh khép lại Giải vô địch cờ tướng nhanh thế giới lần thứ 4 (14–15/11, thể thức 10 phút + 5 giây mỗi nước) với tấm huy chương bạc.\n\nỞ vòng bảng 7 ván, anh thắng 4, hòa 3 và là kỳ thủ Việt Nam duy nhất đi tiếp. Vào vòng loại trực tiếp, Lại Lý Huynh lần lượt vượt qua hai kỳ thủ mạnh của Trung Quốc là Lưu Bách Hoành (tứ kết) và Như Nhất Thuần (bán kết).\n\nTrận chung kết gặp Mạnh Phồn Duệ, kỳ thủ số 1 Trung Quốc mới 18 tuổi. Hai bên hòa ván cờ nhanh, phải phân định bằng ván cờ chớp (5 phút + 3 giây mỗi nước), và Lại Lý Huynh để thua do áp lực thời gian.\n\nSau giải, anh sẽ thi đấu cho đoàn TP.HCM tại Đại hội Thể thao toàn quốc 2026.",
-   "src": [
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/ky-thu-co-tuong-viet-nam-gianh-vi-tri-a-quan-giai-the-gioi-20261115145526856.htm"
-    },
-    {
-     "n": "Báo Thanh Niên",
-     "u": "https://thanhnien.vn/thua-ky-thu-so-1-trung-quoc-lai-ly-huynh-gianh-ngoi-a-quan-co-chop-the-gioi-185261115103509742.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261113-phan-huy-hoang-hcv-the-gioi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-13",
-   "title": "Kỳ thủ 18 tuổi Phan Huy Hoàng giành HCV cá nhân tại giải cờ tướng thế giới",
-   "body": "Tại Giải cờ tướng mở rộng thế giới ở Singapore (10–13/11), kỳ thủ Phan Huy Hoàng (sinh năm 2008, TP.HCM) giành huy chương vàng thành tích cá nhân nội dung đồng đội nam với 13 điểm sau 7 ván: thắng 6, hòa 1, không thua ván nào. Ván hòa duy nhất là trước Lưu Bách Hoành (Trung Quốc).\n\nĐồng đội Nguyễn Minh Nhật Quang có 12 điểm, giành huy chương đồng cá nhân (xếp sau Như Nhất Thuần của Trung Quốc theo hệ số phụ).\n\nỞ nội dung đồng đội, tuyển nam Việt Nam giành HCB với 11 điểm, sau Trung Quốc (13 điểm). Tuyển nữ cũng giành HCB với 12 điểm (Trung Quốc 14 điểm); Đàm Thị Thùy Dung đoạt HCĐ cá nhân, Nguyễn Hoàng Yến xếp thứ 5.",
-   "src": [
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/ky-thu-viet-nam-doat-hc-vang-o-giai-co-tuong-dong-doi-the-gioi-5144502.html"
-    },
-    {
-     "n": "Báo Tuổi Trẻ",
-     "u": "https://tuoitre.vn/dia-chan-mon-co-tuong-ky-thu-viet-nam-18-tuoi-gianh-hcv-ca-nhan-o-giai-the-gioi-100261113172143369.htm"
-    },
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/ky-thu-18-tuoi-phan-huy-hoang-gianh-hcv-the-gioi-co-tuong-viet-nam-thang-lon-post604866.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261113-co-tuong-tre-the-gioi-7-huy-chuong",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-13",
-   "title": "Kỳ thủ nhí Việt Nam mang về 7 huy chương từ Giải cờ tướng trẻ thế giới",
-   "body": "Giải cờ tướng trẻ thế giới lần thứ 6 diễn ra tại Singapore từ 10 đến 13/11, dành cho lứa U12 và U16. Đội tuyển trẻ Việt Nam giành 3 huy chương bạc và 4 huy chương đồng:\n\n• HCB đồng đội U16 nam (Hoàng Nhật Minh Huy, Đỗ Phạm Nhật Minh, Đỗ Mạnh Thắng).\n• HCB đồng đội hỗn hợp U16 (Đỗ Nguyễn Minh Hằng, Hoàng Nhật Minh Huy, Đỗ Phạm Nhật Minh).\n• HCB đồng đội U12 nữ (Thái Thanh Trúc, Phạm Ngọc Minh Ánh, Lê Ngọc Kim).\n• HCĐ đồng đội U16 nữ (Đỗ Nguyễn Minh Hằng, Vũ Nhã Uyên, Đỗ Nguyễn Lan Anh).\n• HCĐ cá nhân U12 nam: Lê Pha (10 điểm).\n• HCĐ đồng đội U12 nam (Lê Pha, Hồ Nhật Nam, Nguyễn Phước Thành).\n• HCĐ đồng đội hỗn hợp U12 (Thái Thanh Trúc, Lê Pha, Hồ Nhật Nam).\n\nĐây là lực lượng kế cận đầy hứa hẹn của cờ tướng Việt Nam.",
-   "src": [
-    {
-     "n": "Bóng Đá+",
-     "u": "https://bongdaplus.vn/the-thao/phan-huy-hoang-gianh-hcv-the-gioi-co-tuong-viet-nam-boi-thu-tai-singapore-5289502611.html"
-    },
-    {
-     "n": "Báo Tuổi Trẻ",
-     "u": "https://tuoitre.vn/cac-nu-ky-thu-viet-nam-danh-dau-thang-do-o-giai-vo-dich-co-tuong-the-gioi-100261111205234814.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261111-bao-tram-cu-dup-hcv-dong-nam-a",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-11",
-   "title": "Hoàng Thị Bảo Trâm giành cú đúp HCV tại Giải vô địch cờ vua Đông Nam Á 2026",
-   "body": "Giải vô địch cờ vua Đông Nam Á 2026 tại Philippines khép lại ngày 10/11. Nữ đại kiện tướng Hoàng Thị Bảo Trâm giành 2 huy chương vàng: cờ nhanh với 6,5/7 điểm (6 thắng, 1 hòa, bất bại) và cờ chớp với 8/9 điểm.\n\nĐoàn Việt Nam có thêm HCB cờ tiêu chuẩn nội dung mở rộng của Nguyễn Đức Hòa và HCĐ cờ tiêu chuẩn nữ của Nguyễn Thị Mai Hưng.",
-   "src": [
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/nu-dai-kien-tuong-viet-nam-gianh-cu-dup-hcv-tai-giai-vo-dich-co-vua-dong-nam-a-2026-20261111143229611.htm"
     }
    ]
   }
