@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-17T06:48:17+07:00",
+ "updated": "2026-12-18T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261217-quoc-hy-hang-4-carla-lopez-pichay",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-17",
+   "title": "Nguyễn Quốc Hy thua ván cuối, xếp hạng 4 giải cờ vua quốc tế Carla Lopez Pichay ở Philippines",
+   "body": "Kiện tướng quốc tế Nguyễn Quốc Hy (sinh năm 2006) kết thúc giải cờ vua quốc tế Carla Lopez Pichay tại Philippines ở vị trí thứ 4 với 6 điểm sau 9 ván (thắng 4, hòa 4, thua 1). Giải khép lại trưa 17/12, chức vô địch thuộc về kỳ thủ chủ nhà Christian Gian Karlo Arca với 7 điểm.\n\nTrước vòng cuối, Quốc Hy và Arca cùng có 6 điểm, Hy xếp sau vì chỉ số phụ. Cần thắng để giữ hy vọng vô địch, Hy chơi mạo hiểm trước Jerish John Velarde và để thua, qua đó lỡ cơ hội hoàn thành chuẩn Đại kiện tướng thứ hai trong năm. Trước đó, tờ BusinessWorld (Philippines) ngày 16/12 cho biết Arca và Quốc Hy cùng dẫn đầu giải.\n\nBốn kỳ thủ Việt Nam sang Philippines dự giải ngay sau khi Đại hội Thể thao toàn quốc lần X khép lại. Ở bảng cờ tiêu chuẩn, ngoài Quốc Hy, Trần Tuấn Minh đạt 5 điểm, Nguyễn Thị Mai Hưng 4,5 điểm và Hoàng Thị Bảo Trâm 4 điểm.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/quoc-hy-gay-tiec-nuoi-tai-giai-co-vua-philippines-100261217101252805.htm"
+    },
+    {
+     "n": "BusinessWorld",
+     "u": "https://bworldonline.com/sports/2026/12/16/801631/im-christian-gian-karlo-arca-im-nguyen-quoc-hy-lead-carla-lopez-pichay-international-chessfest/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261216-aug2026-co-tieu-chuan-hcb-hcd",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-16",
+   "title": "Cờ vua sinh viên Việt Nam thêm HCB cá nhân nữ, HCĐ đồng đội nữ cờ tiêu chuẩn, khép lại AUG 2026 với 6 huy chương",
+   "body": "Nội dung cờ tiêu chuẩn môn cờ vua Đại hội Thể thao sinh viên Đông Nam Á lần thứ 22 (AUG 2026) kết thúc ngày 16/12 tại Đại học UiTM Shah Alam (Malaysia). Theo Liên đoàn Cờ Việt Nam, Nguyễn Mỹ Hạnh An giành HCB cá nhân nữ với 5,5/7 điểm, chỉ kém nửa điểm so với nhà vô địch Laysa Latifah (Indonesia).\n\nĐội nữ Việt Nam (Đại học Văn Lang) giành HCĐ đồng đội với tổng 15,5 điểm, sau Indonesia (17,5) và Malaysia (16,5). Tôn Nữ Quỳnh Dương, người thắng trọn 7 ván ở cờ chớp, lần này đạt 4 điểm, xếp thứ 6; Lưu Hà Bích Ngọc 3,5 điểm, Nguyễn Ngọc Yến Vy 2,5 điểm. Ở bảng nam, Trần Võ Quốc Bảo đạt 4/7 điểm, xếp thứ 7, không có huy chương nhưng được cộng 12,2 điểm Elo quốc tế.\n\nCộng cả cờ chớp, cờ vua Việt Nam kết thúc AUG 2026 với 2 HCV, 2 HCB, 2 HCĐ, xếp thứ hai sau Indonesia (6 HCV, 3 HCB, 2 HCĐ). Indonesia giành cả bốn HCV cờ tiêu chuẩn cá nhân và đồng đội nam, nữ.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/aug2026"
+    }
+   ]
+  },
+  {
+   "id": "v-20261218-vua-ma-chieu-het",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-18",
+   "title": "Đố vui cờ vua: Một bên chỉ còn Vua và một Mã, bên kia chỉ còn Vua trơ trọi. Bên có Mã có chiếu hết được không?",
+   "body": "Ván cờ đã trôi đến cuối: trên bàn chỉ còn ba quân. Bên còn Mã hăm hở “săn” Vua đối phương. Liệu công sức có được đền đáp?",
+   "ans": "Không. Vua và một Mã không thể chiếu hết Vua đơn, dù đối phương có đi kém đến đâu. Theo luật FIDE, khi không còn chuỗi nước đi hợp lệ nào dẫn đến chiếu hết, ván cờ lập tức là hòa. Muốn thắng thì Mã phải có thêm “bạn”, ví dụ Vua + Xe hay Vua + Hậu đều chiếu hết được."
+  },
   {
    "id": "n-20261216-20-nam-cup-phuong-trang",
    "t": "news",
@@ -1457,56 +1498,6 @@
     {
      "n": "Sài Gòn Giải Phóng",
      "u": "https://thethao.sggp.org.vn/lai-ly-huynh-tap-trung-muc-tieu-gianh-hcv-co-tuong-dai-hoi-post882238.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261115-cup-dai-phu-gia-doanh-nhan-toan-quoc",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-15",
-   "title": "Lê Đăng Vũ, Mai Công Nghĩa vô địch Giải cờ tướng, cờ tướng úp doanh nhân toàn quốc Cúp Đại Phú Gia",
-   "body": "Ngày 15/11/2026, Giải vô địch cờ tướng, cờ tướng úp doanh nhân toàn quốc – Cúp Đại Phú Gia năm 2026 đã diễn ra tại khu biệt thự Đại Phú Gia, phường Quy Nhơn Đông, tỉnh Gia Lai. Giải do Liên đoàn Cờ tướng Việt Nam phối hợp với Liên đoàn Cờ tỉnh Gia Lai tổ chức, thu hút 62 kỳ thủ đến từ 12 tỉnh, thành phố.\n\nNgười dự giải là doanh nhân, nhà quản lý doanh nghiệp và lãnh đạo các đơn vị nghiên cứu, công nghệ. Các ván đấu theo thể thức cờ nhanh 15 phút, cộng 5 giây mỗi nước, thi đấu hệ Thụy Sĩ 7 vòng ở hai nội dung cờ tướng và cờ tướng úp.\n\nChung cuộc, HCV nội dung cờ tướng thuộc về kỳ thủ Lê Đăng Vũ (Hội Nông dân phường Điện Bàn, TP Đà Nẵng); HCV cờ tướng úp thuộc về Mai Công Nghĩa (Home Credit Việt Nam). Dự giải có ông Tôn Thất Lương Chính, Phó Chủ tịch Liên đoàn Cờ tướng Việt Nam, Ủy viên Ban Chấp hành Liên đoàn Cờ tướng thế giới.\n\nGiải nhằm tôn vinh giá trị văn hóa truyền thống hướng tới Ngày Văn hóa Việt Nam 24/11, đồng thời tạo sân chơi trí tuệ, giao lưu, kết nối cộng đồng doanh nhân.",
-   "src": [
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/62-ky-thu-tham-gia-giai-vo-dich-co-tuong-co-tuong-up-doanh-nhan-toan-quoc-nam-2026-post605026.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261116-le-quang-liem-elo-cao-nhat-su-nghiep",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-16",
-   "title": "Lê Quang Liêm đạt Elo 2.742,4 – cao nhất sự nghiệp, lên thứ 12 thế giới",
-   "body": "Sau vòng bảng giải cờ vua toàn năng Total Chess 2026 tại Budapest (Hungary), Đại kiện tướng Lê Quang Liêm đã đạt hệ số Elo tạm tính 2.742,4, vượt mốc 2.741 mà anh lập hồi tháng 8/2024. Đây là mức Elo cao nhất trong sự nghiệp của kỳ thủ số 1 Việt Nam, đưa anh lên vị trí thứ 12 thế giới.\n\nTheo Bongdaplus, Quang Liêm được cộng khoảng 10,4 điểm Elo nhờ thành tích bất bại ở vòng bảng với 2 trận thắng, 8 trận hòa, xếp thứ hai bảng B sau Fabiano Caruana. Ở lượt cuối, anh hòa cả hai ván trước Rameshbabu Praggnanandhaa. Đây là hệ số tạm thời và có thể thay đổi trong những ngày tới.\n\nTotal Chess 2026 diễn ra từ 10 đến 20/11 với 24 kỳ thủ, tổng giải thưởng 650.000 USD. Chỉ 4 người nhất bảng tranh ngôi vô địch; Quang Liêm thi đấu ở nhánh xếp hạng dành cho các kỳ thủ nhì bảng, với bán kết nhánh dự kiến ngày 17 và 18/11.",
-   "src": [
-    {
-     "n": "Bongdaplus",
-     "u": "https://bongdaplus.vn/the-thao/le-quang-liem-len-thu-12-the-gioi-thanh-tich-tot-nhat-su-nghiep-5291502611.html"
-    },
-    {
-     "n": "Hà Nội Online",
-     "u": "https://hanoionline.vn/le-quang-liem-co-he-so-cao-nhat-su-nghiep-246261116232331787.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261116-le-quang-liem-total-chess",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-16",
-   "title": "Lê Quang Liêm bất bại ở giải cờ vua toàn năng thế giới, lỡ vé bán kết",
-   "body": "Tại Total Chess World Championship ở Budapest (Hungary, 10–20/11), giải đấu thể thức mới được FIDE công nhận, kết hợp cờ tiêu chuẩn rút gọn, cờ nhanh và cờ chớp, Đại kiện tướng Lê Quang Liêm đã thi đấu 10 ván vòng bảng với 2 thắng, 8 hòa và không thua ván nào.\n\nAnh có 14 điểm, xếp nhì bảng B sau Fabiano Caruana (Mỹ, 17 điểm), nên không vào bán kết. Đáng tiếc nhất là ván cuối gặp Praggnanandhaa (Ấn Độ): Quang Liêm có lợi thế nhưng không chuyển hóa được thành chiến thắng. Trước đó, anh cầm hòa Caruana ở lượt thứ 4.\n\nKỳ thủ số 1 Việt Nam (hạng 16 thế giới, 2.732 Elo) chuyển sang nhánh tranh hạng 5–8, gặp Hans Niemann (Mỹ) ở bán kết phân hạng.",
-   "src": [
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/ky-thu-le-quang-liem-bat-bai-o-budapest-va-lo-tam-ve-ban-ket-20261116075044772.htm"
-    },
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/quang-liem-bay-cao-tai-giai-co-vua-toan-nang-the-gioi-5144154.html"
     }
    ]
   }
