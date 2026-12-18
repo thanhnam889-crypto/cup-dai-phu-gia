@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-18T06:55:00+07:00",
+ "updated": "2026-12-19T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261218-le-tuan-minh-a-quan-titled-tuesday",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-18",
+   "title": "Lê Tuấn Minh thắng Nepomniachtchi, Firouzja, giành á quân giải cờ chớp trực tuyến Titled Tuesday",
+   "body": "Đại kiện tướng Lê Tuấn Minh vừa giành vị trí á quân giải cờ chớp trực tuyến Titled Tuesday trên Chess.com, theo tin của báo Thể thao & Văn hóa và Báo Hải Phòng đăng ngày 18/12/2026. Sau 11 ván, kỳ thủ Việt Nam đạt 9,5 điểm, bằng điểm Parham Maghsoodloo (Iran) nhưng kém hệ số phụ nên xếp thứ hai.\n\nLê Tuấn Minh khởi đầu bùng nổ với 8 trận thắng liên tiếp. Trên đường đi, anh hạ cựu đấu thủ tranh ngôi vua cờ Ian Nepomniachtchi (Nga) ở ván 6, thắng Pranav Venkatesh (Ấn Độ) và cầm quân Đen đánh bại Alireza Firouzja (Pháp) ở ván 8, đúng lúc Firouzja đang có 7 trận toàn thắng.\n\nChuỗi thắng dừng lại ở ván 9 khi anh để thua Renato Terry (Peru). Ở các ván cuối, Tuấn Minh hòa Maghsoodloo và thắng Amin Tabatabaei (Iran). Giải năm nay quy tụ nhiều tên tuổi như Hikaru Nakamura, Fabiano Caruana, Wesley So. Với vị trí á quân, kỳ thủ 30 tuổi nhận 1.500 USD tiền thưởng.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/danh-bai-vua-co-nga-va-ngoi-sao-phap-ky-thu-viet-nam-gianh-a-quan-giai-the-gioi-20261218111553955.htm"
+    },
+    {
+     "n": "Báo Hải Phòng",
+     "u": "https://baohaiphong.vn/ky-thu-viet-nam-gianh-a-quan-giai-co-chop-truc-tuyen-titled-tuesday-561296.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261218-carlsen-bit-mat-thua-mrbeast",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-18",
+   "title": "Carlsen bịt mắt, chấp thời gian đấu với MrBeast và thua vì hết giờ ở nước 23",
+   "body": "Cựu vua cờ Magnus Carlsen vừa có ván cờ biểu diễn với YouTuber Jimmy Donaldson (MrBeast) trong khuôn khổ quảng bá chương trình Beast Games mùa 3. Video ván đấu được Carlsen đăng lên kênh YouTube cá nhân ngày 18/12, theo Tuổi Trẻ.\n\nVán cờ có luật chấp: MrBeast cầm Trắng, được nhìn bàn cờ và có 10 phút; Carlsen cầm Đen, bịt mắt, phải tự dò quân bằng tay và chỉ có 5 phút, không cộng giờ sau mỗi nước. Carlsen chọn Phòng thủ Hiện đại, còn MrBeast mắc sai lầm lớn ở nước 7 và rơi vào thế yếu.\n\nDù ăn được Hậu của đối thủ, Carlsen mất nhiều thời gian dò quân, có lúc nhầm vị trí quân Tượng. Theo trang phân tích Rook Review, anh có thể chiếu hết trong 7 nước nhưng đồng hồ không cho phép, và cuối cùng hết giờ ở nước 23. Ván đấu không có tiền thưởng.\n\nMrBeast bắt đầu chơi cờ từ năm 2020 và từng được Hikaru Nakamura hướng dẫn. Carlsen vốn nhiều lần đấu cờ bịt mắt thành công, như năm 2015 thắng cả 3 ván đồng loạt tại New York.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/vua-co-carlsen-bit-mat-dau-co-vua-voi-mr-beast-ai-thang-100261218104235355.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-ninh-binh-gm-im-open-2027",
+   "t": "news",
+   "cat": "bao",
+   "date": "2027-01-02",
+   "title": "Lịch sắp tới: Giải cờ vua quốc tế Ninh Bình GM/IM Open lần 2 diễn ra 2–10/1/2027, có bảng đạt chuẩn danh hiệu",
+   "body": "Giải cờ vua quốc tế mở rộng 2nd Ninh Binh GM/IM Open 2027 sẽ diễn ra từ ngày 2 đến 10/1/2027 tại Nhà thi đấu Thể dục Thể thao tỉnh Ninh Bình (phường Đông Thành). Giải do Liên đoàn Cờ Vua Việt Nam, Câu lạc bộ Cờ Ninh Bình và CLB Future Grandmaster phối hợp tổ chức, Sở Văn hóa và Thể thao tỉnh Ninh Bình quản lý, theo thông báo trên trang Liên đoàn Cờ Việt Nam.\n\nGiải chia hai bảng thi đấu hệ Thụy Sĩ. Bảng Masters dành cho kỳ thủ Elo từ 2100 trở lên, đấu 10 vòng với thời gian 90 phút + 30 giây/nước, dự kiến có 8–10 Đại kiện tướng, tạo cơ hội đạt chuẩn danh hiệu quốc tế. Bảng Challengers dành cho kỳ thủ dưới 2100, đấu 9 vòng, 60 phút + 30 giây/nước. Khai mạc và vòng 1 ngày 3/1, bế mạc ngày 9/1.\n\nTổng giải thưởng bảng Masters 4.250 USD (giải nhất 1.000 USD), bảng Challengers 1.900 USD (giải nhất 500 USD), kèm giải nữ và giải các nhóm tuổi U6–U14. Hạn đăng ký theo thông báo là 1/12/2026.",
+   "src": [
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/ninhbinh-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "v-20261219-chuyen-quen-bam-dong-ho",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-19",
+   "title": "Chuyện vui: Quên bấm đồng hồ",
+   "body": "Lần đầu dự giải có đồng hồ, chú Hai đi một nước rồi ngồi khoanh tay chờ.\n\n– Anh ơi, tới lượt anh đó! – chú Hai nhắc đối thủ.\n– Dạ, đồng hồ chú vẫn đang chạy mà.\n– Hèn chi nãy giờ tôi thấy nó tích tắc, tưởng nó cổ vũ tôi!\n– Chú bấm nút đi, không thì hết giờ là thua đó chú.\n– Ờ ha, ở quán cà phê tụi tôi đánh cả buổi, có ai bấm gì đâu!\n\nTừ hôm đó, chú Hai đi xong nước nào cũng đập nút đồng hồ to nhất phòng thi đấu."
+  },
   {
    "id": "n-20261217-quoc-hy-hang-4-carla-lopez-pichay",
    "t": "news",
@@ -1426,78 +1480,6 @@
     {
      "n": "Báo Thể thao & Văn hóa",
      "u": "https://thethaovanhoa.vn/dai-kien-tuong-le-quang-liem-co-the-tro-lai-thi-dau-tai-dai-hoi-the-thao-toan-quoc-2026-20261016104040208.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261118-le-quang-liem-tranh-hang-7-giai-co-vua-toan-nang",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-18",
-   "title": "Lê Quang Liêm thua Hans Niemann ở lượt về, tranh hạng 7 giải cờ vua toàn năng thế giới với Nepomniachtchi",
-   "body": "Đại kiện tướng Lê Quang Liêm tiếp tục để thua Hans Moke Niemann (Mỹ) ở lượt về bán kết nhánh phân hạng 5–8 Giải cờ vua toàn năng thế giới 2026 tại Budapest (Hungary). Trận đấu ngày 18/11 (kết thúc rạng sáng 19/11 giờ Việt Nam) khép lại với tỷ số 4,5–15,5 nghiêng về kỳ thủ Mỹ.\n\nTheo Thanh Niên, Quang Liêm có những ván thắng ở phần đầu trận nhưng không duy trì được ưu thế, để thua thêm ván cờ nhanh và đặc biệt là ván cờ tiêu chuẩn có hệ số điểm cao nhất, khiến trận đấu sớm ngã ngũ. Trước đó ở lượt đi ngày 17/11, anh cũng thua 6,5–13,5 dù dẫn điểm trước ván cờ tiêu chuẩn.\n\nKỳ thủ số một Việt Nam sẽ tranh hạng 7 với Ian Nepomniachtchi, nhà vô địch cờ chớp thế giới 2024 thi đấu dưới cờ FIDE. Trận đấu kéo dài 2 ngày, mỗi ngày gồm 4 ván cờ chớp (thắng 1 điểm), 2 ván cờ nhanh (thắng 4 điểm) và 1 ván cờ tiêu chuẩn (thắng 8 điểm). Hạng 7 nhận 34.000 USD, hạng 8 nhận 32.000 USD.\n\nDù không vào nhóm tranh hạng cao, Quang Liêm vẫn là kỳ thủ duy nhất bất bại ở vòng bảng (2 thắng, 8 hòa) và đã nâng Elo trực tuyến lên mức cao. Sau giải, anh dự kiến về nước thi đấu cho TP.HCM tại Đại hội Thể thao toàn quốc 2026.",
-   "src": [
-    {
-     "n": "Thanh Niên",
-     "u": "https://thanhnien.vn/le-quang-liem-tranh-hang-7-chung-cuoc-giai-co-vua-toan-nang-the-gioi-tai-hungary-185261119062634163.htm"
-    },
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/le-quang-liem-thua-tiec-nuoi-o-giai-co-vua-the-gioi-20261118070959362.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261118-lich-co-vua-dai-hoi-the-thao-toan-quoc-2026",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-18",
-   "title": "Cờ vua Đại hội Thể thao toàn quốc 2026 tranh 20 bộ huy chương, Lê Quang Liêm dự kiến khoác áo TP.HCM",
-   "body": "Môn cờ vua tại Đại hội Thể thao toàn quốc lần thứ X năm 2026 dự kiến diễn ra từ ngày 1 đến 10/12 tại TP.HCM, theo lịch Ban tổ chức công bố hồi đầu tháng 11. Đây là môn kết thúc muộn nhất của Đại hội, sau môn cờ tướng (22–28/11) cùng diễn ra tại khu vực phường Vũng Tàu.\n\nTheo điều lệ được SGGP đưa tin, cờ vua có 20 nội dung tranh huy chương: cá nhân nam, nữ ở cờ tiêu chuẩn, cờ nhanh, cờ chớp; đôi nam nữ cờ nhanh, cờ chớp, siêu chớp; đồng đội cờ ASEAN; và các nội dung đôi nam, đôi nữ ở bốn thể loại. Nội dung cá nhân, đồng đội thi đấu hệ Thụy Sĩ 7 hoặc 9 ván; nội dung đôi chọn 4 đôi dẫn đầu vào bán kết và chung kết.\n\nĐiểm nhấn lớn là khả năng Đại kiện tướng Lê Quang Liêm, hiện xếp hạng 12 thế giới trên bảng Elo trực tuyến, trở lại thi đấu cho TP.HCM sau khi kết thúc giải cờ vua toàn năng thế giới ở Hungary. Theo Thanh Niên, đã nhiều năm anh không dự một giải đấu trong nước. Các gương mặt quen thuộc như Lê Tuấn Minh, Nguyễn Ngọc Trường Sơn, Trần Tuấn Minh, Phạm Lê Thảo Nguyên, Võ Thị Kim Phụng cũng nằm trong danh sách dự kiến tham dự.\n\nLưu ý: điều lệ công bố hồi tháng 5 ghi thời gian 30/11–11/12; lịch chính thức có thể còn điều chỉnh.",
-   "src": [
-    {
-     "n": "SGGP",
-     "u": "https://thethao.sggp.org.vn/ban-to-chuc-dai-hoi-the-thao-toan-quoc-cong-bo-thoi-gian-dia-diem-48-mon-thi-dau-post880055.html"
-    },
-    {
-     "n": "SGGP",
-     "u": "https://thethao.sggp.org.vn/ky-thu-co-vua-se-thi-dau-20-noi-dung-tai-dai-hoi-the-thao-toan-quoc-2026-post852361.html"
-    },
-    {
-     "n": "Thanh Niên",
-     "u": "https://thanhnien.vn/ky-thu-le-quang-liem-ap-sat-top-10-the-gioi-185261117221508211.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261118-le-quang-liem-thua-niemann-luot-di",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-18",
-   "title": "Lê Quang Liêm thua ngược Hans Niemann ở lượt đi bán kết phân hạng giải cờ vua toàn năng thế giới",
-   "body": "Rạng sáng 18/11 (giờ Việt Nam), tại giải cờ vua toàn năng thế giới 2026 ở Budapest (Hungary), Đại kiện tướng Lê Quang Liêm để thua Hans Niemann (Mỹ) với tổng điểm 6,5–13,5 ở lượt đi bán kết nhánh phân hạng 5–8.\n\nTheo Thanh Niên, Quang Liêm khởi đầu tốt ở phần cờ chớp (4 ván, thắng 1 điểm, hòa 0,5 điểm) khi thắng 2, hòa 1, thua 1 để dẫn 2,5–1,5. Hai ván cờ nhanh (thắng 4 điểm, hòa 2 điểm) đều hòa, giúp anh vẫn dẫn 6,5–5,5. Bước ngoặt đến ở ván cờ tiêu chuẩn có hệ số 8 điểm: Niemann tận dụng sai lầm của kỳ thủ Việt Nam để thắng sau 46 nước, lật ngược thế trận.\n\nLượt về diễn ra tối 18/11 với thể thức tương tự (4 ván chớp, 2 ván nhanh, 1 ván tiêu chuẩn). Nếu thắng chung cuộc, Quang Liêm sẽ tranh hạng 5; nếu thua, anh đá trận tranh hạng 7. Với thành tích bất bại ở vòng bảng, anh đã chắc chắn nhận ít nhất 32.000 USD tiền thưởng.",
-   "src": [
-    {
-     "n": "Thanh Niên",
-     "u": "https://thanhnien.vn/le-quang-liem-thua-dang-tiec-ky-thu-my-tai-giai-co-vua-toan-nang-the-gioi-185261118060736963.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261117-co-tuong-dai-hoi-the-thao-toan-quoc-2026",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-17",
-   "title": "Cờ tướng Đại hội Thể thao toàn quốc 2026: Lại Lý Huynh lần đầu khoác áo TP.HCM, tranh 10 bộ huy chương",
-   "body": "Môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X năm 2026 diễn ra từ ngày 22 đến 28/11 tại khách sạn Grand Palace, phường Vũng Tàu, TP.HCM, với 10 nội dung tranh huy chương, tăng hai nội dung so với Đại hội 2022.\n\nCác nội dung gồm cá nhân cờ tiêu chuẩn nam, nữ; đồng đội nam, nữ; đôi nam, đôi nữ ở cờ tiêu chuẩn và cờ nhanh; đôi nam nữ phối hợp cờ nhanh. Nội dung cá nhân và đồng đội thi đấu hệ Thụy Sĩ 7 hoặc 9 ván; nội dung đôi đấu loại, bốn đôi dẫn đầu vào bán kết.\n\nĐáng chú ý, Lại Lý Huynh – nhà vô địch cờ tiêu chuẩn thế giới 2025, vừa giành HCB cờ nhanh thế giới 2026 tại Singapore – lần đầu thi đấu cho TP.HCM tại Đại hội. Đội hình chủ nhà còn có Nguyễn Minh Nhật Quang, Nguyễn Hoàng Yến, Đàm Thị Thùy Dung, Đinh Hữu Pháp và Phan Nguyễn Công Minh.\n\nTP.HCM từng nhất toàn đoàn tại Đại hội 2022 và Giải cờ tướng xuất sắc quốc gia tháng 9/2026. Theo SGGP, các đối thủ cạnh tranh mạnh là Đồng Nai, Quảng Ninh, Bắc Ninh và Hà Nội.",
-   "src": [
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/lai-ly-huynh-lan-dau-khoac-ao-doan-tphcm-tranh-tai-tai-dai-hoi-the-thao-toan-quoc-2026-20261117164836989.htm"
-    },
-    {
-     "n": "Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/lai-ly-huynh-tap-trung-muc-tieu-gianh-hcv-co-tuong-dai-hoi-post882238.html"
     }
    ]
   }
