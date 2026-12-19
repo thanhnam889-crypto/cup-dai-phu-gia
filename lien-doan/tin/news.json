@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-19T07:00:00+07:00",
+ "updated": "2026-12-20T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261219-dau-khuong-duy-san-chuan-gm-indonesia",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-19",
+   "title": "Đầu Khương Duy có 3,5 điểm sau 6 ván, săn chuẩn Đại kiện tướng tại giải GM Indonesia lần 3",
+   "body": "Kiện tướng quốc tế Đầu Khương Duy đang tranh tài tại Giải cờ vua Đại kiện tướng Indonesia lần thứ 3 năm 2026 ở Bandung, kết thúc ngày 21/12. Sau 6 ván, kỳ thủ Việt Nam có 3,5 điểm với 2 thắng, 3 hòa, 1 thua, hệ số thi đấu (performance) khoảng 2.503.\n\nGiải có 12 kỳ thủ gồm 5 Đại kiện tướng và 7 Kiện tướng quốc tế, thi đấu vòng tròn. Bốn Đại kiện tướng có Elo trên 2.500, cao nhất là Loek Van Wely (Hà Lan, 2.613), người đã thắng 5/6 ván đầu. Khương Duy là Kiện tướng quốc tế có Elo cao nhất giải; ở ván 5, anh hòa Đại kiện tướng Vitaliy Bernadskiy.\n\nĐể đạt chuẩn Đại kiện tướng, Khương Duy cần tổng cộng 8 điểm, tức phải giành thêm 4,5 điểm ở 5 ván còn lại, trong đó có trận gặp Van Wely và Iniyan. Đây là thử thách rất lớn.\n\nSau giải này, kỳ thủ trẻ dự kiến nghỉ ngắn rồi sang Istanbul (Thổ Nhĩ Kỳ) dự Giải cờ nhanh, cờ chớp thế giới 26–30/12/2026.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/tin-nong-the-thao-sang-19-12-ky-thu-dau-khuong-duy-no-luc-san-chuan-dai-kien-tuong-quoc-te-tai-indonesia-20261219062037205.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261217-sindarov-thang-caruana-speed-chess",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-17",
+   "title": "Tân vua cờ Sindarov thắng Caruana 13,5–8,5 ở Speed Chess Championship; Lazavik vào bán kết",
+   "body": "Chỉ sáu ngày sau khi đăng quang ngôi vô địch cờ vua thế giới, Javokhir Sindarov (Uzbekistan) thắng Fabiano Caruana (Mỹ) với tỷ số 13,5–8,5 ở vòng 1/8 giải cờ chớp trực tuyến Speed Chess Championship 2026 do Chess.com tổ chức. Trận đấu diễn ra ngày 16/12.\n\nCùng ngày, Denis Lazavik (Belarus) thắng Praggnanandhaa (Ấn Độ) 14–7 ở tứ kết để giành vé vào bán kết. Sindarov sẽ gặp Alireza Firouzja ở tứ kết; nếu thắng, anh sẽ chạm trán Lazavik.\n\nGiải có tổng quỹ thưởng 250.000 USD, tiền thưởng mỗi trận chia theo tỷ lệ thắng. Vòng bán kết và chung kết sẽ đấu trực tiếp tại London, kết thúc ngày 7/2/2027. Trước đó, Magnus Carlsen đã loại Nodirbek Abdusattorov.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa"
+    },
+    {
+     "n": "ChessBase India",
+     "u": "https://chessbase.in/news/sindarov-beats-caruana-at-the-speed-chess-championships-2026"
+    }
+   ]
+  },
+  {
+   "id": "v-20261220-si-dung-bao-nhieu-diem",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-20",
+   "title": "Đố vui cờ tướng: Quân Sĩ của một bên có thể đứng ở tất cả bao nhiêu điểm trên bàn cờ?",
+   "body": "Sĩ là “vệ sĩ thân cận” của Tướng, đi chéo từng bước một và không bao giờ được rời cung. Thử đếm xem Sĩ có bao nhiêu “chỗ đứng” nhé!",
+   "ans": "5 điểm. Sĩ chỉ đi chéo một ô và không ra khỏi cung (ô 3×3), nên chỉ đứng được ở 4 góc cung và điểm chính giữa cung."
+  },
   {
    "id": "n-20261218-le-tuan-minh-a-quan-titled-tuesday",
    "t": "news",
@@ -1428,58 +1469,6 @@
     {
      "n": "Báo Chính phủ",
      "u": "https://baochinhphu.vn/dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-quy-tu-36-doan-tranh-tai-o-48-mon-the-thao-102261119125524125.htm"
-    }
-   ]
-  },
-  {
-   "id": "v-20261119-do-bat-tot-qua-duong",
-   "t": "vui",
-   "cat": "do",
-   "date": "2026-11-19",
-   "title": "Đố vui cờ vua: Có nước ăn quân nào mà quân bị ăn lại KHÔNG đứng ở ô quân ăn đi tới không?",
-   "body": "Thông thường, quân ăn sẽ nhảy vào đúng ô của quân bị ăn. Nhưng trong cờ vua có một nước \"ăn hụt chỗ\" rất đặc biệt. Bạn có biết đó là nước gì, và khi nào mới được đi?",
-   "ans": "Có, đó là nước bắt tốt qua đường (en passant). Khi Tốt đối phương đi 2 ô từ vị trí xuất phát và dừng ngay cạnh Tốt của bạn, bạn được ăn nó bằng cách đi chéo vào ô mà nó vừa lướt qua. Quân bị ăn nằm ở ô bên cạnh, không phải ô đích. Lưu ý: phải bắt ngay ở nước kế tiếp, để lỡ là mất quyền."
-  },
-  {
-   "id": "e-20261122-co-tuong-dai-hoi-the-thao-toan-quoc",
-   "t": "event",
-   "date": "2026-11-22",
-   "time": "22–28/11",
-   "place": "KS Grand Palace, phường Vũng Tàu, TP.HCM",
-   "title": "Khởi tranh môn cờ tướng Đại hội Thể thao toàn quốc lần X – 2026",
-   "body": "Môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X diễn ra từ 22 đến 28/11/2026 tại khách sạn Grand Palace, phường Vũng Tàu, TP.HCM, tranh 10 bộ huy chương: cá nhân cờ tiêu chuẩn nam, nữ; đồng đội nam, nữ và đồng đội nam cờ nhanh; đôi nam, đôi nữ cờ tiêu chuẩn và cờ nhanh; đôi nam nữ cờ nhanh.\n\nĐoàn chủ nhà TP.HCM có Lại Lý Huynh lần đầu khoác áo đoàn, cùng Nguyễn Minh Nhật Quang, Đàm Thị Thùy Dung, Nguyễn Hoàng Yến. Các đối thủ mạnh: Đồng Nai, Quảng Ninh, Bắc Ninh, Hà Nội.",
-   "src": [
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/lai-ly-huynh-lan-dau-khoac-ao-doan-tphcm-tranh-tai-tai-dai-hoi-the-thao-toan-quoc-2026-20261117164836989.htm"
-    },
-    {
-     "n": "Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/lai-ly-huynh-tap-trung-muc-tieu-gianh-hcv-co-tuong-dai-hoi-post882238.html"
-    }
-   ],
-   "tour": "seed-dhtt-2026-co-tuong"
-  },
-  {
-   "id": "e-20261201-co-vua-dai-hoi-the-thao-toan-quoc",
-   "t": "event",
-   "date": "2026-12-01",
-   "time": "1–10/12 (dự kiến)",
-   "place": "Phường Vũng Tàu, TP.HCM",
-   "title": "Khởi tranh môn cờ vua Đại hội Thể thao toàn quốc lần X – 2026",
-   "body": "Môn cờ vua Đại hội Thể thao toàn quốc lần thứ X dự kiến diễn ra từ 1 đến 10/12/2026 tại phường Vũng Tàu, TP.HCM (điều lệ tháng 5 ghi 30/11–11/12; lịch có thể còn điều chỉnh), tranh 20 bộ huy chương ở cờ tiêu chuẩn, cờ nhanh, cờ chớp, siêu chớp, gồm cá nhân, đôi và đồng đội.\n\nCuộc đua chính giữa Hà Nội (nhất toàn đoàn Đại hội 2022, chỉ tiêu 5 HCV) và TP.HCM. Đại kiện tướng Lê Quang Liêm có tên trong danh sách đăng ký sơ bộ của TP.HCM.\n\nCùng địa điểm, môn cờ vây lần đầu có mặt ở Đại hội với 4 nội dung từ 3 đến 10/12.",
-   "src": [
-    {
-     "n": "Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/ky-thu-co-vua-se-thi-dau-20-noi-dung-tai-dai-hoi-the-thao-toan-quoc-2026-post852361.html"
-    },
-    {
-     "n": "Báo Hà Nội Mới",
-     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-nam-2026-co-vua-ha-noi-tim-loi-giai-cho-bai-toan-kho-1763982.html"
-    },
-    {
-     "n": "Báo Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/dai-kien-tuong-le-quang-liem-co-the-tro-lai-thi-dau-tai-dai-hoi-the-thao-toan-quoc-2026-20261016104040208.htm"
     }
    ]
   }
