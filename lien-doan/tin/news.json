@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-20T06:55:00+07:00",
+ "updated": "2026-12-21T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261220-co-vay-viet-nam-2-hcv-dong-nam-a",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-20",
+   "title": "Cờ vây Việt Nam giành 2 HCV, 2 HCĐ tại Giải vô địch Đông Nam Á 2026 ở Singapore, Châu Kym đoạt cú đúp",
+   "body": "Đội tuyển cờ vây Việt Nam khép lại Giải vô địch cờ vây Đông Nam Á 2026 (Moutai Cup) với 2 huy chương vàng và 2 huy chương đồng. Giải lần đầu được tổ chức, diễn ra từ 18 đến 20/12 tại Bảo tàng Văn minh châu Á, Singapore, do Hiệp hội Cờ vây Singapore đăng cai.\n\nỞ nội dung cá nhân nữ ngày 19/12, Nguyễn Ngọc Châu Kym giành HCV sau trận thắng quan trọng trước kỳ thủ chủ nhà Lu Zihan, dù có lúc rơi vào thế bất lợi; Phạm Thị Kim Long đoạt HCĐ. Sang ngày 20/12, bộ ba nữ Châu Kym, Nguyễn Thị Hồng Anh và Kim Long tiếp tục giành HCV đồng đội. Đội nam gồm Trần Phước Dinh, Trần Quang Tuệ và Phạm Đức Anh mang về HCĐ đồng đội.\n\nGiải quy tụ 38 kỳ thủ từ 8 quốc gia: Singapore, Việt Nam, Thái Lan, Malaysia, Indonesia, Brunei, Campuchia và Lào. Đoàn Việt Nam có 6 kỳ thủ, 3 nam và 3 nữ. Ngôi vô địch cá nhân nam thuộc về Chen Yihang (Singapore) với 5 trận toàn thắng.",
+   "src": [
+    {
+     "n": "Vietnamchess",
+     "u": "https://vietnamchess.vn/news/awc2026"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-dau-khuong-duy-4-diem-sau-8-van-indonesia",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-20",
+   "title": "Đầu Khương Duy có 4 điểm sau 8 ván, tạm xếp hạng 4 giải GM Indonesia lần 3, vẫn nuôi hy vọng chuẩn Đại kiện tướng",
+   "body": "Kỳ thủ trẻ Đầu Khương Duy đạt 4 điểm sau 8 ván tại giải cờ vua quốc tế The 3rd Indonesian GM Tournament 2026 và tạm đứng thứ 4, theo Báo Sài Gòn Giải Phóng ngày 20/12. Giải diễn ra tại Indonesia và kéo dài đến hết ngày 23/12.\n\nSo với thời điểm sau 6 ván (3,5 điểm), Khương Duy có thêm nửa điểm sau hai vòng đấu tiếp theo. Kỳ thủ Việt Nam hiện đã sở hữu 2 chuẩn Đại kiện tướng (GM) và đang tìm chuẩn thứ ba tại giải đấu này. Theo quy định của FIDE, ngoài đủ chuẩn, kỳ thủ còn phải đạt hệ số Elo 2.500 để được phong danh hiệu Đại kiện tướng.\n\nCác ván còn lại sẽ quyết định khả năng Khương Duy hoàn tất chuẩn GM thứ ba. Sau giải ở Indonesia, kỳ thủ trẻ này dự kiến góp mặt ở nhóm Challengers giải Tata Steel 2027 tại Hà Lan vào tháng 1 tới.",
+   "src": [
+    {
+     "n": "SGGP",
+     "u": "https://thethao.sggp.org.vn/dau-khuong-duy-tien-gan-giac-mo-dai-kien-tuong-co-vua-post887702.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261221-lac-nuoc-hai-xe",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-21",
+   "title": "Câu nói về cờ: “Lạc nước hai Xe đành bỏ phí, gặp thời một Tốt cũng thành công”",
+   "body": "Câu này mượn hình ảnh bàn cờ tướng để nói rằng thời cơ quan trọng không kém sức mạnh: đi lạc nước thì có cả hai Xe mạnh nhất cũng vô dụng, còn gặp đúng thời thì chỉ một con Tốt nhỏ cũng làm nên chuyện. Lời nhắc vui cho kỳ thủ: đừng coi thường quân Tốt, và đừng cậy quân nhiều mà đi ẩu!"
+  },
   {
    "id": "n-20261219-dau-khuong-duy-san-chuan-gm-indonesia",
    "t": "news",
@@ -1429,46 +1465,6 @@
     {
      "n": "Thể thao & Văn hóa",
      "u": "https://thethaovanhoa.vn/le-quang-liem-that-the-truoc-cao-thu-co-nga-quyet-dau-tranh-hang-7-the-gioi-20261120075731842.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261120-carlsen-bo-hai-van-co-nhanh",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-20",
-   "title": "Carlsen bỏ hai ván cờ nhanh nhưng vẫn thắng Artemiev ở giải cờ vua toàn năng thế giới",
-   "body": "Số 1 thế giới Magnus Carlsen tiếp tục gây tranh cãi tại Giải cờ vua toàn năng thế giới 2026 ở Budapest (Hungary) khi bỏ hai ván cờ nhanh trong ngày đầu trận tranh hạng 17 gặp Vladislav Artemiev (19/11), nhưng vẫn thắng chung cuộc ngày đấu 11-9.\n\nTheo VnExpress và Tuổi Trẻ, Carlsen thắng 3 và hòa 1 trong 4 ván cờ chớp để dẫn 3-1. Sau đó anh không thi đấu hai ván cờ nhanh và bị xử thua cả hai, giúp Artemiev nhận 8 điểm, vượt lên 9-3. Ở ván tiêu chuẩn nhanh có giá trị 8 điểm, Carlsen giành chiến thắng khi Artemiev đầu hàng sau 49 nước.\n\nCách thi đấu này bị một số kỳ thủ và bình luận viên như Fabiano Caruana, Levy Rozman, Max Warmerdam lên tiếng phản đối. Giải thử nghiệm thể thức mới, mỗi ngày gồm 4 ván cờ chớp (1 điểm/ván), 2 ván cờ nhanh (4 điểm) và 1 ván tiêu chuẩn nhanh (8 điểm), hướng tới hệ thống cờ vua toàn năng dự kiến áp dụng từ năm 2027.",
-   "src": [
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/carlsen-thang-tran-du-bo-hai-van-dau-5146862.html"
-    },
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/carlsen-lai-gay-chu-y-voi-kich-ban-bo-cuoc-moi-100261120075635888.htm"
-    }
-   ]
-  },
-  {
-   "id": "v-20261121-chuyen-nuoc-di-suy-nghi-lau",
-   "t": "vui",
-   "cat": "chuyen",
-   "date": "2026-11-21",
-   "title": "Chuyện vui: Nước đi nghĩ suốt buổi chiều",
-   "body": "Ông Ba ngồi trước bàn cờ, tay chống cằm suốt nửa tiếng không đi.\n\nÔng Tư sốt ruột: \"Ông tính gì mà lâu thế? Trà nguội hết rồi!\"\n\nÔng Ba: \"Tôi đang tính mười nước tới đấy.\"\n\nÔng Tư: \"Thế tính ra chưa?\"\n\nÔng Ba thở dài: \"Tính ra rồi. Mười nước nữa là tôi thua. Giờ tôi đang tính cách xin ông cho đi lại nước vừa rồi!\""
-  },
-  {
-   "id": "n-20261119-khai-mac-dai-hoi-the-thao-toan-quoc-x",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-19",
-   "title": "Đại hội Thể thao toàn quốc lần X khai mạc ngày 21/11 tại TP.HCM, môn Cờ góp mặt cùng 47 môn khác",
-   "body": "Đại hội Thể thao toàn quốc lần thứ X năm 2026 sẽ chính thức khai mạc tối 21/11 tại Công viên Bờ sông Sài Gòn, TP.HCM. Theo Báo Chính phủ, Đại hội diễn ra từ 14/11 đến 12/12/2026 với 36 đoàn, 48 môn và 973 nội dung thi đấu; lễ bế mạc dự kiến ngày 12/12 tại Rạp Xiếc và Biểu diễn đa năng Phú Thọ.\n\nQuy mô Đại hội lần này rất lớn: khoảng 12.000 cán bộ, huấn luyện viên, vận động viên cùng 2.000 trọng tài tham gia. Một số môn như bóng bàn, muay, karate và marathon đã thi đấu trước lễ khai mạc.\n\nMôn Cờ, gồm cờ vua, cờ tướng và cờ vây, nằm trong nhóm các môn SEA Games và thể thao dân tộc. Cờ tướng sẽ khởi tranh vào cuối tháng 11, tiếp đó là cờ vua và cờ vây từ đầu tháng 12, tất cả tại phường Vũng Tàu. Người hâm mộ cờ Gia Lai có thể theo dõi lịch và kết quả cập nhật trên app Liên đoàn.",
-   "src": [
-    {
-     "n": "Báo Chính phủ",
-     "u": "https://baochinhphu.vn/dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-quy-tu-36-doan-tranh-tai-o-48-mon-the-thao-102261119125524125.htm"
     }
    ]
   }
