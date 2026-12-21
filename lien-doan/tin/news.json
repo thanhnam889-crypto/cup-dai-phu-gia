@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-21T06:55:00+07:00",
+ "updated": "2026-12-22T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261222-cup-phuong-trang-viii-khoi-tranh-vong-1",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-22",
+   "title": "Cúp Phương Trang VIII khởi tranh sáng 22/12: Lại Lý Huynh lại săn ngôi vô địch còn thiếu trong sự nghiệp",
+   "body": "Sáng 22/12, Giải các danh thủ cờ tướng quốc tế – Cúp Phương Trang lần VIII chính thức khởi tranh tại FUTA Residence – Đà Nẵng Times Square, quy tụ 32 kỳ thủ đến từ 6 quốc gia và vùng lãnh thổ. Nhà vô địch nhận 25.000 USD trong tổng quỹ thưởng khoảng 56.700 USD.\n\nGiải đấu 7 ván hệ Thụy Sĩ, mỗi bên 60 phút cộng 30 giây mỗi nước; 4 kỳ thủ dẫn đầu vào bán kết. Theo kết quả bốc thăm vòng 1, Lại Lý Huynh gặp một kỳ thủ Việt Nam, Phan Nguyễn Công Minh đụng ứng viên số 1 Mạnh Phồn Duệ (Trung Quốc), Doãn Thăng gặp Đặng Hữu Trang, còn Trình Vũ Đông gặp Trần Huỳnh Si La.\n\nTừ năm 2009 đến nay, ngôi vô địch giải liên tục thuộc về kỳ thủ Trung Quốc. Dù là nhà vô địch thế giới 2025, Lại Lý Huynh chưa từng đăng quang Cúp Phương Trang, thành tích tốt nhất là á quân năm 2016, hạng ba năm 2023 và hạng năm năm 2025. Giải thi đấu đến ngày 28/12.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/lai-ly-huynh-doi-mat-nhiem-vu-kho-khan-nhat-trong-su-nghiep-co-tuong-dinh-cao-100261221222551504.htm"
+    },
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/cup-phuong-trang-viii-lai-ly-huynh-tai-ngo-hai-cao-thu-trung-quoc-quyet-pha-the-thong-tri-18-nam-5324202612.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-dau-khuong-duy-hang-4-gm-indonesia",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-21",
+   "title": "Đầu Khương Duy thắng 2 ván cuối, xếp hạng 4 giải GM Indonesia lần 3 với 6/11 điểm, chưa có chuẩn GM thứ ba",
+   "body": "Tối 21/12, Đầu Khương Duy khép lại giải The 3rd Indonesian GM Tournament 2026 bằng chiến thắng cầm quân Đen trước kỳ thủ chủ nhà Arif Abdul Hafiz sau 33 nước. Kết thúc giải vòng tròn 12 kỳ thủ, anh có 6 điểm sau 11 ván (4 thắng, 4 hòa, 3 thua), xếp hạng 4 chung cuộc và nhận 1.000 USD.\n\nĐiểm nhấn của Khương Duy là ván thắng ở vòng 10 trước hạt giống số 1, Đại kiện tướng Loek Van Wely (Hà Lan, Elo 2.613) sau 42 nước. Đây là chiến thắng thứ hai liên tiếp giúp anh kết thúc giải tích cực.\n\nTuy nhiên, giải yêu cầu 8 điểm để đạt chuẩn Đại kiện tướng, nên Khương Duy chưa có chuẩn GM thứ ba. Kỳ thủ trẻ đã có Elo trên 2.500 và hai chuẩn GM. Lịch tiếp theo của anh là nhóm Challengers giải Tata Steel 2027 tại Hà Lan.",
+   "src": [
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/dau-khuong-duy-khep-lai-giai-dau-o-indonesia-trong-top-4-lo-hen-chuan-gm-thu-ba-5324452612.html"
+    },
+    {
+     "n": "Thethao247",
+     "u": "https://thethao247.vn/395-ha-hat-giong-so-1-than-dong-viet-nam-van-lo-co-hoi-lon-tai-indonesia-c5-d452594.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261222-nuoc-di-dau-tien",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-22",
+   "title": "Chuyện vui: Nước đi đầu tiên… mất 20 phút",
+   "body": "Ông Ba ngồi trước bàn cờ, tay chống cằm suốt 20 phút chưa đi nước nào.\n\nCháu nội sốt ruột: “Ông ơi, mới nước đầu mà, Pháo đầu là xong chứ ông!”\n\nÔng Ba thủng thẳng: “Cháu không hiểu rồi. Ông đang tính xem nếu thắng thì tối nay đãi bạn chè gì.”\n\nĐối thủ bên kia bật cười: “Vậy ông tính luôn nếu thua thì ai rửa ấm trà nhé!”\n\nÔng Ba lập tức đẩy Pháo vào giữa: “Thôi, đánh nhanh cho chắc!”"
+  },
   {
    "id": "n-20261220-co-vay-viet-nam-2-hcv-dong-nam-a",
    "t": "news",
@@ -1425,46 +1469,6 @@
     {
      "n": "Báo Văn Hóa",
      "u": "https://baovanhoa.vn/co-tuong-hoi-tu-nhung-ky-thu-hang-dau-tai-dai-hoi-the-thao-toan-quoc-2026.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261122-gia-lai-192-vdv-dai-hoi-the-thao-toan-quoc",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-22",
-   "title": "Gia Lai có 192 VĐV dự Đại hội Thể thao toàn quốc lần X, cờ tướng vào cuộc từ 22/11",
-   "body": "Đoàn thể thao Gia Lai tham dự Đại hội Thể thao toàn quốc lần thứ X năm 2026 với 192 vận động viên, tranh tài ở 16 môn, trong đó có môn cờ. Theo Báo Gia Lai, lễ khai mạc Đại hội diễn ra tối 21/11 tại Công viên Bờ sông Sài Gòn (TP.HCM) với chủ đề \"Khát vọng vinh quang\".\n\nĐại hội kéo dài từ 14/11 đến 12/12/2026, có 36 đoàn (34 tỉnh, thành và 2 ngành Công an, Quân đội) tranh 973 bộ huy chương ở 48 môn. Tính đến ngày 21/11, các môn thi đấu sớm đã mang về cho Gia Lai 3 HCV, 1 HCB, 7 HCĐ từ điền kinh, kickboxing, karate, muay và vovinam; đoàn xếp thứ 14/36 và thứ 3 trong 14 đoàn thể thao miền núi.\n\nTừ ngày 22/11, các kỳ thủ cờ tướng Gia Lai bắt đầu thi đấu cùng nhiều môn khác như bơi, boxing, võ cổ truyền, bóng ném, billiards & snooker. Môn cờ vua dự kiến diễn ra sau đó, cũng tại phường Vũng Tàu.",
-   "src": [
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/gia-lai-co-192-vdv-tham-gia-dai-hoi-the-thao-toan-quoc-lan-thu-x-2026-post605659.html"
-    }
-   ]
-  },
-  {
-   "id": "v-20261122-tuc-xem-co-khong-noi",
-   "t": "vui",
-   "cat": "tuc",
-   "date": "2026-11-22",
-   "title": "Câu nói về cờ: “Xem cờ không nói mới là người quân tử”",
-   "body": "Câu quen thuộc của giới cờ (gốc Hán \"Quan kỳ bất ngữ chân quân tử\") nhắc người đứng xem đừng mách nước, để hai kỳ thủ tự quyết định ván cờ của mình. Mùa Đại hội này, ai ra sân xem cờ tướng nhớ giữ \"quân tử\" nhé!"
-  },
-  {
-   "id": "n-20261121-le-quang-liem-hang-8-co-vua-toan-nang",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-21",
-   "title": "Lê Quang Liêm xếp hạng 8 giải cờ vua toàn năng thế giới 2026, nhận 32.000 USD tiền thưởng",
-   "body": "Đại kiện tướng Lê Quang Liêm khép lại Giải cờ vua toàn năng thế giới 2026 tại Budapest (Hungary) ở vị trí thứ 8 chung cuộc, sau khi thua Ian Nepomniachtchi (Nga) trong ván Armageddon của trận tranh hạng 7. Anh nhận 32.000 USD, khoảng 800 triệu đồng.\n\nNgày đầu trận tranh hạng 7 (19/11), hai kỳ thủ hòa 6-6 sau cờ chớp và cờ nhanh, rồi Liêm thua ván tiêu chuẩn nhanh, để thua 6-14. Sang ngày thứ hai, kỳ thủ Việt Nam lội ngược dòng: vẫn hòa 6-6 trước ván quyết định, rồi thắng ván tiêu chuẩn nhanh để thắng ngày 14-6, đưa trận đấu về thế cân bằng 1-1. Ở ván Armageddon, Liêm cầm quân Đen, chỉ cần hòa, nhưng Nepomniachtchi thắng sau 55 nước.\n\nGiải quy tụ 24 kỳ thủ, tổng quỹ thưởng 650.000 USD. Ở vòng bảng, Liêm bất bại với 2 thắng, 8 hòa, xếp nhì bảng B sau Fabiano Caruana, trước khi thua Hans Moke Niemann ở nhánh phân hạng 5-8. Ngôi vô địch thuộc về Alireza Firouzja (Pháp) sau khi thắng Anish Giri (Hà Lan) ở chung kết, nhận 80.000 USD.\n\nTheo Thanh Niên, sau giải Elo của Liêm là 2.731, xếp hạng 15 thế giới.",
-   "src": [
-    {
-     "n": "Thanh Niên",
-     "u": "https://thanhnien.vn/le-quang-liem-nhan-800-trieu-dong-tien-thuong-tu-giai-co-vua-toan-nang-the-gioi-185261121053950974.htm"
-    },
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/le-quang-liem-that-the-truoc-cao-thu-co-nga-quyet-dau-tranh-hang-7-the-gioi-20261120075731842.htm"
     }
    ]
   }
