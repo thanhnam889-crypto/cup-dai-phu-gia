@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T06:55:00+07:00",
+ "updated": "2026-12-23T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261222-ton-that-nhat-tan-thang-phung-gia-tuan",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-22",
+   "title": "Tôn Thất Nhật Tân đánh bại nhà vô địch châu Á Phùng Gia Tuấn, toàn thắng 2 vòng đầu Cúp Phương Trang VIII",
+   "body": "Chiều 22/12, ở vòng 2 Giải các danh thủ cờ tướng quốc tế – Cúp Phương Trang lần VIII tại Đà Nẵng, kỳ thủ chủ nhà Tôn Thất Nhật Tân tạo bất ngờ lớn khi cầm quân hậu đánh bại Phùng Gia Tuấn, nhà vô địch châu Á 2026. Trước đó, ở vòng 1, Nhật Tân đã thắng Chu Đức Huy.\n\nSau hai vòng, Tôn Thất Nhật Tân cùng ba khách mời Trung Quốc là Mạnh Phồn Duệ, Trình Vũ Đông và Doãn Thăng là những kỳ thủ còn toàn thắng với 2 điểm. Nguyễn Thành Bảo cũng có trận thắng Đoàn Đức Hiển để bám đuổi nhóm đầu.\n\nVòng 3 diễn ra lúc 9h00 ngày 23/12 với các cặp đáng chú ý: Tôn Thất Nhật Tân gặp Mạnh Phồn Duệ, Trình Vũ Đông gặp Doãn Thăng, Lại Lý Huynh gặp Hoàng Nhật Minh Huy, Nguyễn Thành Bảo gặp Vũ Quốc Đạt và Phùng Gia Tuấn gặp Phan Huy Hoàng. Giải thi đấu đến ngày 28/12.",
+   "src": [
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/cup-phuong-trang-2026-ton-that-nhat-tan-gay-dia-chan-danh-bai-nha-vo-dich-chau-a-phung-gia-tuan-5335232612.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261222-lai-ly-huynh-hoa-2-van-dau-cup-phuong-trang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-22",
+   "title": "Lại Lý Huynh hòa cả hai ván đầu Cúp Phương Trang VIII, Mạnh Phồn Duệ và Doãn Thăng khởi đầu thuận lợi",
+   "body": "Ngày thi đấu đầu tiên 22/12 của Cúp Phương Trang lần VIII tại FUTA Residence – Đà Nẵng Times Square chưa thuận lợi với nhà vô địch thế giới 2025 Lại Lý Huynh. Anh hòa Nguyễn Quang Nhật ở vòng 1, rồi tiếp tục hòa Phan Trọng Tín ở vòng 2, hiện có 1 điểm.\n\nỞ vòng 1, Nguyễn Thành Bảo hòa Phan Trọng Tín; các khách mời Doãn Thăng, Mạnh Phồn Duệ, Phùng Gia Tuấn, Trình Vũ Đông, Hoàng Học Khiêm, Ngô Tông Hàn đều thắng. Các kỳ thủ Việt Nam Vũ Quốc Đạt, Tôn Thất Nhật Tân và Lê Đức Chí cũng giành trọn điểm.\n\nGiải quy tụ 32 kỳ thủ từ 6 quốc gia và vùng lãnh thổ, thi đấu theo thể thức kết hợp hệ Thụy Sĩ và loại trực tiếp. Về giải thưởng, Thanh Niên và Thể thao & Văn hóa đưa tin nhà vô địch nhận 35.000 USD trong tổng quỹ gần 70.000 USD, trong khi báo Đà Nẵng ghi mức 25.000 USD cho ngôi đầu. Ngày 23/12, Lại Lý Huynh gặp Hoàng Nhật Minh Huy ở vòng 3.",
+   "src": [
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/cup-phuong-trang-viii-lai-ly-huynh-hoa-tran-ra-quan-dai-chien-manh-phon-due-o-vong-2-5335062612.html"
+    },
+    {
+     "n": "Thanh Niên",
+     "u": "https://thanhnien.vn/giai-co-tuong-quoc-te-cup-phuong-trang-o-da-nang-tang-thuong-nha-vo-dich-nhan-35000-usd-18526122210324374.htm"
+    },
+    {
+     "n": "Báo Đà Nẵng",
+     "u": "https://baodanang.vn/giai-co-tuong-cup-phuong-trang-ky-thu-quoc-te-tranh-tai-tai-da-nang-3362482.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261223-tot-den-hang-cuoi",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-23",
+   "title": "Đố vui cờ tướng: Quân Tốt đi đến hàng cuối cùng bên phía đối phương thì có được phong cấp như cờ vua không?",
+   "body": "Trong cờ vua, Tốt chạm hàng cuối sẽ “lên đời” thành Hậu, Xe, Tượng hoặc Mã. Vậy chú Tốt cờ tướng kiên trì vượt sông, tiến tới tận đáy hàng cuối của đối phương thì được thưởng gì?",
+   "ans": "Không được phong cấp. Tốt cờ tướng không bao giờ đổi thành quân khác và cũng không được lùi. Khi đến hàng cuối, Tốt chỉ còn đi ngang từng bước (dân gian gọi là “Tốt lụt”), nên kỳ thủ thường giữ Tốt ở hàng gần cung Tướng để còn phát huy tác dụng."
+  },
   {
    "id": "n-20261222-cup-phuong-trang-viii-khoi-tranh-vong-1",
    "t": "news",
@@ -1428,47 +1473,6 @@
     {
      "n": "Báo Văn hóa",
      "u": "https://baovanhoa.vn/khoi-tranh-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261122-co-vua-hoc-sinh-tieu-hoc-quy-nhon",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-22",
-   "title": "100 học sinh tiểu học tranh tài Giải cờ vua phường Quy Nhơn năm 2026",
-   "body": "Sáng 22/11, UBND phường Quy Nhơn (tỉnh Gia Lai) khai mạc Giải cờ vua học sinh tiểu học phường Quy Nhơn năm 2026, thu hút 100 vận động viên nhí đến từ 5 trường tiểu học: Đống Đa, Trần Hưng Đạo, Lê Lợi, Lê Hồng Phong và Lý Thường Kiệt.\n\nCác kỳ thủ thi đấu cờ nhanh ở 4 nội dung gồm cá nhân nam, cá nhân nữ, đồng đội nam và đồng đội nữ. Giải áp dụng thể thức hệ Thụy Sĩ 7 ván, giúp mỗi em có nhiều ván đấu để cọ xát và tích lũy kinh nghiệm.\n\nTheo ban tổ chức, giải nhằm đẩy mạnh phong trào \"Toàn dân rèn luyện thân thể theo gương Bác Hồ vĩ đại\" trong trường học, đồng thời phát hiện, tuyển chọn những vận động viên có năng khiếu để bồi dưỡng cho các giải đấu tiếp theo. Đây là tín hiệu vui cho phong trào cờ vua cơ sở tại khu vực Quy Nhơn nói riêng và tỉnh Gia Lai nói chung, nơi các môn cờ đang được quan tâm phát triển ở lứa tuổi học sinh.",
-   "src": [
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/100-vdv-tham-gia-giai-co-vua-hoc-sinh-tieu-hoc-phuong-quy-nhon-2026-post605691.html"
-    }
-   ]
-  },
-  {
-   "id": "v-20261124-do-nhap-thanh",
-   "t": "vui",
-   "cat": "do",
-   "date": "2026-11-24",
-   "title": "Đố vui cờ vua: Có nước đi nào mà một bên được di chuyển HAI quân cùng lúc không?",
-   "body": "Thông thường mỗi nước cờ chỉ được đi một quân. Nhưng luật cờ vua có một ngoại lệ rất đặc biệt. Bạn có biết đó là nước nào không?",
-   "ans": "Có, đó là nước nhập thành. Vua đi 2 ô sang phía một Xe, rồi Xe nhảy qua đứng sát cạnh Vua ở phía bên kia, tất cả tính là một nước. Điều kiện: Vua và Xe đó chưa di chuyển lần nào, giữa hai quân không còn quân nào, Vua không đang bị chiếu và không đi qua hay dừng ở ô bị đối phương khống chế."
-  },
-  {
-   "id": "n-20261122-co-tuong-dai-hoi-152-ky-thu-khoi-tranh",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-22",
-   "title": "Cờ tướng Đại hội Thể thao toàn quốc lần X khởi tranh với 152 kỳ thủ từ 12 đơn vị tại phường Vũng Tàu",
-   "body": "Môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X năm 2026 bắt đầu thi đấu từ hôm nay 22/11 và kéo dài đến 28/11 tại khách sạn Grand Palace, phường Vũng Tàu, TP.HCM. Theo báo Sài Gòn Giải Phóng, giải quy tụ 152 kỳ thủ của 12 đơn vị gồm Bắc Ninh, Đắk Lắk, Đồng Nai, Đà Nẵng, Gia Lai, Hà Nội, Huế, Lâm Đồng, Quảng Ninh, Thanh Hóa, Thái Nguyên và chủ nhà TP.HCM.\n\nCác kỳ thủ tranh 10 bộ huy chương: cá nhân nam, nữ cờ tiêu chuẩn; đôi nam nữ cờ nhanh; đôi nam, đôi nữ ở cờ tiêu chuẩn và cờ nhanh; đồng đội nam cờ nhanh và cờ truyền thống; đồng đội nữ cờ truyền thống. Nội dung cá nhân và đồng đội đấu theo hệ Thụy Sĩ (báo SGGP nêu 9 ván, báo Văn Hóa cho biết 7 hoặc 9 ván tùy số đăng ký); các nội dung đôi đấu đối kháng, chọn 4 đôi vào bán kết.\n\nLại Lý Huynh (TP.HCM), á quân cờ nhanh thế giới 2026, được kỳ vọng giành HCV, nhất là ở hai nội dung đôi nam. Đối thủ đáng gờm được nhắc tới là Nguyễn Thành Bảo (Đồng Nai). Đoàn TP.HCM còn có Nguyễn Minh Nhật Quang, Nguyễn Hoàng Yến, Đàm Thị Thùy Dung, Vũ Quốc Đạt. Đội cờ Gia Lai cũng góp mặt, người hâm mộ trong tỉnh có thể theo dõi kết quả từng ngày trên app.",
-   "src": [
-    {
-     "n": "Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/lai-ly-huynh-nguyen-thanh-bao-so-tai-co-tuong-tai-dai-hoi-post882929.html"
-    },
-    {
-     "n": "Báo Văn Hóa",
-     "u": "https://baovanhoa.vn/co-tuong-hoi-tu-nhung-ky-thu-hang-dau-tai-dai-hoi-the-thao-toan-quoc-2026.html"
     }
    ]
   }
