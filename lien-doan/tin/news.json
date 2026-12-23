@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-23T06:55:00+07:00",
+ "updated": "2026-12-24T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261223-phan-huy-hoang-thang-phung-gia-tuan-cup-phuong-trang",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-23",
+   "title": "Phan Huy Hoàng hạ nhà vô địch châu Á Phùng Gia Tuấn ở vòng 3 Cúp Phương Trang VIII, Lại Lý Huynh có trận thắng đầu",
+   "body": "Sáng 23/12 tại Đà Nẵng, vòng 3 Giải các danh thủ cờ tướng quốc tế – Cúp Phương Trang lần VIII chứng kiến bất ngờ lớn khi Phan Huy Hoàng đánh bại đương kim vô địch châu Á Phùng Gia Tuấn. Cùng vòng, Lại Lý Huynh có ván thắng đầu tiên sau hai trận hòa, trước Hoàng Nhật Minh Huy.\n\nCác kỳ thủ Việt Nam khác cũng có kết quả tốt: Nguyễn Thành Bảo thắng Vũ Quốc Đạt, Đặng Hữu Trang thắng Trần Huỳnh Si La. Ngược lại, Tôn Thất Nhật Tân, người gây sốc ở vòng 2, để thua cao thủ Trung Quốc Mạnh Phồn Duệ. Cặp đấu giữa hai kỳ thủ Trung Quốc Trình Vũ Đông và Doãn Thăng kết thúc hòa; Nguyễn Minh Nhật Quang hòa Đào Văn Trọng, Hoàng Học Khiêm hòa Phan Trọng Tín.\n\nVòng 4 diễn ra lúc 9 giờ sáng 24/12 với các cặp đáng chú ý: Phan Huy Hoàng – Doãn Thăng, Mạnh Phồn Duệ – Trình Vũ Đông, Tôn Thất Nhật Tân – Nguyễn Thành Bảo và Đào Văn Trọng – Lại Lý Huynh. Giải có 32 kỳ thủ, thi đấu vòng đầu 7 ván trước khi các kỳ thủ dẫn đầu vào bán kết, chung kết; lễ bế mạc dự kiến tối 28/12.",
+   "src": [
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/cup-phuong-trang-2026-phan-huy-hoang-gay-soc-danh-bai-duong-kim-vo-dich-chau-a-5335762612.html"
+    },
+    {
+     "n": "Thanh Niên",
+     "u": "https://thanhnien.vn/lai-ly-huynh-bat-ngo-truoc-dan-cao-thu-co-tuong-trung-quoc-tai-cup-phuong-trang-185261222112840348.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261223-khuong-duy-hong-nhung-kim-phung-co-nhanh-chop-the-gioi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-23",
+   "title": "Đầu Khương Duy, Nguyễn Hồng Nhung, Võ Thị Kim Phụng dự giải cờ nhanh, cờ chớp thế giới 2026 tại Thổ Nhĩ Kỳ",
+   "body": "Cờ vua Việt Nam cử ba kỳ thủ dự Giải vô địch cờ nhanh và cờ chớp thế giới 2026 do FIDE tổ chức tại Thổ Nhĩ Kỳ, kết thúc ngày 30/12. Đầu Khương Duy (15 tuổi) đăng ký cả hai nội dung cờ nhanh và cờ chớp; ở khối nữ có Nguyễn Hồng Nhung và Võ Thị Kim Phụng.\n\nTheo báo Sài Gòn Giải Phóng, đây là giải quốc tế cuối cùng của làng cờ vua năm 2026, quy tụ kỳ thủ từ gần 70 quốc gia và vùng lãnh thổ. Nội dung nam có 230 kỳ thủ, dẫn đầu về Elo là Magnus Carlsen, Arjun Erigaisi, Ian Nepomniachtchi, R. Praggnanandhaa và Levon Aronian; nội dung nữ có 154 kỳ thủ, hạt giống số một là Tan Zhongyi (Trung Quốc).\n\nKhương Duy vừa xếp hạng 4 giải GM Indonesia lần 3 với 4 thắng, 4 hòa, 3 thua, chưa đạt chuẩn Đại kiện tướng thứ ba. Ban huấn luyện đặt mục tiêu các kỳ thủ thi đấu với thành tích tốt nhất có thể.",
+   "src": [
+    {
+     "n": "Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/khuong-duy-cung-co-vua-viet-nam-quyet-tam-chinh-phuc-giai-the-gioi-post888179.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-giai-co-vua-mo-rong-ia-grai-lan-1",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-20",
+   "title": "Hơn 120 kỳ thủ nhí tranh tài Giải cờ vua mở rộng lần thứ I xã Ia Grai, Gia Lai",
+   "body": "Ngày 20/12, Đoàn xã Ia Grai (tỉnh Gia Lai) phối hợp với CLB Cờ vua Ia Krái tổ chức Giải cờ vua mở rộng lần thứ I năm 2026 tại hội trường UBND xã Ia Grai. Giải thu hút hơn 120 vận động viên từ 6 đến 14 tuổi của 4 câu lạc bộ: Ia Krái, Win Ia Grai, Pleiku Chess và TBchess.\n\nCác kỳ thủ thi đấu theo nhóm tuổi từ U6 đến U13+U14, chia nam, nữ. Giải áp dụng luật của Liên đoàn Cờ Việt Nam, thể thức cờ nhanh 10 phút mỗi ván, 7 ván theo hệ Thụy Sĩ.\n\nBan tổ chức trao 13 giải nhất, 13 giải nhì, 26 giải ba cá nhân cùng 16 giải nhất, 16 giải nhì, 16 giải ba đồng đội cho 16 nhóm tuổi. Giải góp phần phát triển phong trào cờ vua cơ sở và tạo sân chơi bổ ích cho thiếu nhi địa phương.",
+   "src": [
+    {
+     "n": "Báo Gia Lai",
+     "u": "https://baogialai.com.vn/doan-xa-ia-grai-to-chuc-giai-co-vua-mo-rong-lan-thu-i-nam-2026-post609360.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261224-sai-mot-ly-di-mot-dam",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-24",
+   "title": "Câu nói về cờ: “Sai một ly, đi một dặm”",
+   "body": "Câu tục ngữ quen thuộc nhắc rằng một sai sót nhỏ có thể dẫn đến hậu quả lớn – trên bàn cờ, chỉ một nước hớ là cả ván cờ đổi chiều, nên trước khi buông quân hãy nghĩ thêm một nhịp nhé!"
+  },
   {
    "id": "n-20261222-ton-that-nhat-tan-thang-phung-gia-tuan",
    "t": "news",
@@ -1409,70 +1463,6 @@
     {
      "n": "Thể thao & Văn hóa",
      "u": "https://thethaovanhoa.vn/kich-tinh-co-tuong-dai-hoi-the-thao-toan-quoc-2026-duong-kim-ky-vuong-bai-tran-20261124064149722.htm"
-    }
-   ]
-  },
-  {
-   "id": "v-20261125-chuyen-hoan-nuoc",
-   "t": "vui",
-   "cat": "chuyen",
-   "date": "2026-11-25",
-   "title": "Chuyện vui: Xin “hoàn” một nước thôi!",
-   "body": "Ông Ba vừa đi Xe xong thì thấy mất Pháo, vội níu tay: “Cho tôi đi lại một nước thôi!”\n\nÔng Tư cười: “Hồi nãy ông cũng nói ‘một nước thôi’ rồi mà.”\n\nÔng Ba gãi đầu: “Thì lần này là một nước khác!”\n\nCháu nội đứng xem chen vào: “Ông ơi, chạm quân là phải đi quân đó, ông dạy con vậy mà.”\n\nCả hai ông cùng bật cười, và ván cờ lại tiếp tục… đúng luật."
-  },
-  {
-   "id": "n-20261124-phan-huy-hoang-trung-quoc-de-mat",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-24",
-   "title": "Làng cờ tướng Trung Quốc “để mắt” đến kỳ thủ 18 tuổi Phan Huy Hoàng",
-   "img": "tin/img/phan-huy-hoang-trung-quoc-de-mat.jpg",
-   "body": "Sau Giải cờ tướng thế giới mở rộng 2026 (World Xiangqi Open) tại Singapore, kỳ thủ 18 tuổi Phan Huy Hoàng đang được báo chí và giới cờ tướng Trung Quốc đặc biệt chú ý.\n\nỞ nội dung đồng đội nam, Phan Huy Hoàng thắng 6, hòa 1 trong 7 ván, đạt 13 điểm và giành HCV dành cho kỳ thủ có thành tích cá nhân tốt nhất. Ván duy nhất anh không thắng là trận hòa cựu vô địch châu Á Lưu Bách Hoành ở vòng 3, khi cầm quân đen.\n\nVới thành tích bất bại, Huy Hoàng đứng trên nhiều tên tuổi hàng đầu Trung Quốc: Như Nhất Thuần (kém 1 điểm), Lưu Bách Hoành và Mạnh Phồn Duệ – kỳ thủ đang dẫn đầu bảng xếp hạng Trung Quốc.\n\nTRUNG QUỐC NÓI GÌ?\n• Dương Thành Vãn Báo đăng bài tổng kết, nhấn mạnh việc kỳ thủ Việt Nam vượt qua 3 cao thủ hàng đầu Trung Quốc ở thành tích cá nhân.\n• Trung Quốc Thể Thao Báo dành lời khen cho Huy Hoàng và lứa kỳ thủ trẻ Việt Nam, dù tuyển Việt Nam không giành HCV đồng đội.\n• Chuyên trang cờ tướng Quảng Tượng Võng cập nhật tên, kết quả và kỳ phổ ván hòa giữa Huy Hoàng với Lưu Bách Hoành.\n\nTheo Tuổi Trẻ, đây là bước tiếp nối sau khi Lại Lý Huynh trở thành kỳ thủ đầu tiên ngoài Trung Quốc vô địch cờ tướng cá nhân thế giới năm 2025.\n\nĐáng chú ý: cả 3 kỳ thủ Trung Quốc nói trên đều đang dự Giải Vô địch cá nhân toàn quốc Trung Quốc lần thứ 58 – Mạnh Phồn Duệ và Như Nhất Thuần đã vào vòng 1/16, còn Lưu Bách Hoành bị loại ngay từ vòng bảng (xem tin liên quan trong mục Cờ Việt Nam & thế giới).",
-   "src": [
-    {
-     "n": "Tuổi Trẻ – Làng cờ tướng Trung Quốc 'để mắt' đến kỳ thủ 18 tuổi của Việt Nam",
-     "u": "https://tuoitre.vn/lang-co-tuong-trung-quoc-de-mat-den-ky-thu-18-tuoi-cua-viet-nam-100261120220206629.htm"
-    },
-    {
-     "n": "Tuổi Trẻ – Kỳ thủ Việt Nam 18 tuổi giành HCV cá nhân ở giải thế giới",
-     "u": "https://tuoitre.vn/dia-chan-mon-co-tuong-ky-thu-viet-nam-18-tuoi-gianh-hcv-ca-nhan-o-giai-the-gioi-100261113172143369.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261124-vd-co-tuong-ca-nhan-trung-quoc-2026",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-24",
-   "title": "Giải VĐ cờ tướng cá nhân toàn quốc Trung Quốc 2026: 32 nam, 16 nữ vào đấu loại trực tiếp – đương kim vô địch Vương Vũ Bác thoát hiểm",
-   "img": "tin/img/vd-co-tuong-ca-nhan-trung-quoc-2026.jpg",
-   "body": "Giải Vô địch Cờ tướng cá nhân toàn quốc Trung Quốc lần thứ 58 năm 2026 (2026年第58届全国象棋锦标赛·个人) đã khép lại vòng bảng sau 3 ngày, 3 lượt đấu với 6 ván. 32 kỳ thủ nam và 16 kỳ thủ nữ giành vé vào giai đoạn đấu loại trực tiếp, diễn ra từ 24 đến 28/11/2026 tại Trường Xuân (tỉnh Cát Lâm). Trọng tài trưởng: Đổng Húc Bân (董旭彬).\n\nĐIỂM NÓNG VÒNG BẢNG\n• Đương kim vô địch nam Vương Vũ Bác (王禹博) bằng điểm Mã Huệ Thành (马惠城) ở bảng 7, phải đánh ván phụ mới đi tiếp.\n• Bảng 9: Tào Nham Lỗi (曹岩磊) hòa cả hai ván lượt cuối với Lưu Tử Dương (刘子炀), rồi thắng ván phụ.\n• Hoàng Quang Dĩnh (黄光颖, bảng 12) và Dương Huy (杨辉, bảng 32) cũng phải qua ván phụ, lần lượt trước Trương Bân (张彬) và Vạn Chu (万舟).\n• Bảng 23: Đại sư Tài Dật (才溢) 5 điểm, hơn Lý Học Hạo (李学淏) và Nhậm Lộ (任璐) cùng 4 điểm.\n• Bảng 30: lão tướng Kim Ba (金波) bằng điểm Đại sư Lý Thành Hề (李成蹊) nhưng đi tiếp nhờ thắng đối đầu.\n• Bảng 8: Lưu Bách Hoành (刘柏宏) hòa cả hai ván với Đới Kim (戴金); Lưu Gia Minh (刘家铭) thắng Trương Bác Gia (张博嘉) và vượt lên – Lưu Bách Hoành bị loại.\n• Bảng 22: Cự Long Phi (巨龙飞) thua Như Nhất Thuần (茹一淳) và dừng bước.\n\nLỊCH THI ĐẤU LOẠI TRỰC TIẾP\nMỗi vòng đấu 2 ván: ván 1 lúc 13:00, ván 2 lúc 18:00 giờ Bắc Kinh (tức 12:00 và 17:00 giờ Việt Nam).\n\nNAM – CẶP ĐẤU VÒNG 1/16 (số hạt giống trong ngoặc)\n1. Mạnh Phồn Duệ 孟繁睿 (1) – Dương Huy 杨辉 (32)\n2. Lục Vĩ Thao 陆伟韬 (17) – Quách Đinh Nam 郭丁楠 (16)\n3. Tào Nham Lỗi 曹岩磊 (9) – Lý Hàn Lâm 李翰林 (24)\n4. Ngụy Y Lâm 魏依林 (25) – Lưu Gia Minh 刘家铭 (8)\n5. Trần Hoằng Thịnh 陈泓盛 (5) – Cố Bác Văn 顾博文 (28)\n6. Tài Dật 才溢 (21) – Hoàng Quang Dĩnh 黄光颖 (12)\n7. Dương Thế Triết 杨世哲 (13) – Ngô Ngụy 吴魏 (20)\n8. Vương Vũ Hàng 王宇航 (29) – Trình Vũ Đông 程宇东 (4)\n9. Trần Phú Kiệt 陈富杰 (3) – Kim Ba 金波 (30)\n10. Tô Dịch Lâm 苏奕霖 (19) – Trịnh Dịch Thần 郑奕宸 (14)\n11. Mạnh Thần 孟辰 (11) – Như Nhất Thuần 茹一淳 (22)\n12. Thân Gia Vĩ 申嘉伟 (27) – Triệu Phàn Vĩ 赵攀伟 (6)\n13. Vương Vũ Bác 王禹博 (7) – Trần Vũ Kỳ 陈羽琦 (26)\n14. Hoa Thần Hạo 华辰昊 (23) – Vương Thanh 王清 (10)\n15. Thân Ân Huyễn 申恩炫 (15) – Trương Học Triều 张学潮 (18)\n16. Vạn Khoa 万科 (31) – Doãn Thăng 尹昇 (2)\n\nNỮ – CẶP ĐẤU VÒNG 1/8\n1. Đường Đan 唐丹 (1) – Trần Hạnh Lâm 陈幸琳 (16)\n2. Hồ Văn Hâm 胡雯鈊 (9) – Đổng Dục Nam 董毓男 (8)\n3. Ngô Khả Hân 吴可欣 (5) – Đổng Gia Kỳ 董嘉琦 (12)\n4. Trương Đình Đình 张婷婷 (13) – Tả Văn Tĩnh 左文静 (4)\n5. Lý Thấm 李沁 (3) – Lang Kỳ Kỳ 郎祺琪 (14)\n6. Đường Tư Nam 唐思楠 (11) – Vương Văn Quân 王文君 (6)\n7. Thẩm Tư Phàm 沈思凡 (7) – Vương Lâm Na 王琳娜 (10)\n8. Thời Phượng Lan 时凤兰 (15) – Vương Tử Hàm 王子涵 (2)\n\nĐương kim vô địch nữ Đường Đan (唐丹) là hạt giống số 1 nội dung nữ. Các cặp thắng đi tiếp theo nhánh: 1/8 → tứ kết → bán kết → chung kết.\n\nTên kỳ thủ phiên âm Hán Việt, kèm tên gốc tiếng Trung để tiện tra cứu. Theo trang 象棋春秋 (Facebook) và sơ đồ thi đấu của Hiệp hội Cờ tướng Trung Quốc.",
-   "src": [
-    {
-     "n": "Toutiao – Giải cá nhân cờ tướng 2026 đăng cai tại Trường Xuân",
-     "u": "https://www.toutiao.com/article/7595901128265663010/"
-    },
-    {
-     "n": "Xiangqiqipu – Kết quả giải cá nhân 2025 (Vương Vũ Bác, Đường Đan vô địch)",
-     "u": "https://www.xiangqiqipu.com/Category/View-44976.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261123-lai-ly-huynh-nhat-quang-thang-dong-nai",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-23",
-   "title": "Lại Lý Huynh – Nguyễn Minh Nhật Quang thắng Đồng Nai, TP.HCM dẫn đầu đôi nam cờ tướng Đại hội",
-   "body": "Ngày 23/11, tại phường Vũng Tàu (TP.HCM), nội dung đôi nam cờ tiêu chuẩn môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 diễn ra vòng 3 và vòng 4. Đôi Lại Lý Huynh – Nguyễn Minh Nhật Quang của TP.HCM thắng cả hai trận trong ngày, lần lượt trước Quảng Ninh và Đồng Nai, qua đó vươn lên dẫn đầu bảng xếp hạng với 6 điểm.\n\nTrận đáng chú ý nhất là cuộc đối đầu với Đồng Nai ở vòng 4. Cầm quân đi sau, Lại Lý Huynh hòa kỳ thủ kỳ cựu Nguyễn Thành Bảo. Ở cặp còn lại, Nguyễn Minh Nhật Quang cầm quân tiên đánh bại đương kim vô địch quốc gia Hà Văn Tiến, giúp TP.HCM thắng chung cuộc 1,5 – 0,5.\n\nTrước đó, ở ngày thi đấu đầu tiên, đôi TP.HCM có một trận thắng và một trận thua. Theo điều lệ, 4 đôi có thành tích tốt nhất sẽ vào bán kết. Môn cờ tướng Đại hội có 12 đơn vị tham dự, trong đó có Gia Lai, tranh 10 bộ huy chương từ ngày 22 đến 28/11.",
-   "src": [
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/nghet-tho-sieu-kinh-dien-co-tuong-viet-nam-duong-kim-ky-vuong-bai-tran-100261123213727582.htm"
-    },
-    {
-     "n": "Báo Văn hóa",
-     "u": "https://baovanhoa.vn/khoi-tranh-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026.html"
     }
    ]
   }
