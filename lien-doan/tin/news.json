@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-24T06:55:00+07:00",
+ "updated": "2026-12-25T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261224-cup-phuong-trang-viii-vong-4",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-24",
+   "title": "Cúp Phương Trang VIII vòng 4: Lại Lý Huynh thắng Đào Văn Trọng, Phan Huy Hoàng thua Doãn Thăng",
+   "body": "Ngày 24/12, vòng 4 Giải các danh thủ cờ tướng quốc tế – Cúp Phương Trang lần VIII tại Đà Nẵng ghi nhận chiến thắng thứ hai liên tiếp của Lại Lý Huynh. Cầm quân đen, kỳ thủ số một Việt Nam đánh bại Đào Văn Trọng sau 49 nước. Ngược lại, kỳ thủ 18 tuổi Phan Huy Hoàng, người vừa hạ nhà vô địch châu Á ở vòng trước, để thua Doãn Thăng (Trung Quốc) sau 31 nước.\n\nỞ bàn 1, Mạnh Phồn Duệ hòa Trình Vũ Đông, nhờ đó vẫn bất bại sau 4 ván. Tôn Thất Nhật Tân và Nguyễn Thành Bảo cũng chia điểm. Các kết quả đáng chú ý khác: Vũ Quốc Đạt thắng Nguyễn Minh Nhật Quang, Trần Huỳnh Si La thắng Huỳnh Hào Phát.\n\nGiải quy tụ 32 kỳ thủ từ 6 quốc gia và vùng lãnh thổ, thi đấu 7 ván theo hệ Thụy Sĩ. Bốn kỳ thủ có thành tích tốt nhất sẽ vào bán kết, giải kéo dài đến 29/12. Hai chiến thắng liên tiếp giúp Lại Lý Huynh áp sát nhóm tranh suất bán kết.",
+   "src": [
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/406-lai-ly-huynh-thang-tran-thu-hai-lien-tiep-than-dong-18-tuoi-that-bai-o-cup-cac-danh-thu-co-tuong-2026-c5-d452794.html"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/395-vua-giai-con-khat-thang-lai-ly-huynh-dung-ngay-ky-thu-bang-diem-c5-d453062.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261222-le-quang-liem-thang-carlsen-titled-tuesday",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-22",
+   "title": "Lê Quang Liêm cầm quân đen thắng Carlsen sau 31 nước tại giải cờ chớp trực tuyến Titled Tuesday",
+   "body": "Ngày 22/12, Đại kiện tướng Lê Quang Liêm đánh bại Vua cờ Magnus Carlsen ở vòng 5 Titled Tuesday, giải cờ chớp trực tuyến hằng tuần trên Chess.com dành cho kỳ thủ có danh hiệu, thi đấu 11 vòng hệ Thụy Sĩ với thời gian 5 phút mỗi bên.\n\nCầm quân đen trước khai cuộc Alapin, Liêm tận dụng nước đi thiếu chính xác 16.Rd1 của Carlsen để giành ưu thế hơn hai Tốt. Ở nước 27, anh tung đòn thí Xe; nếu Trắng ăn Xe sẽ bị chiếu hết. Carlsen xin thua sau nước 31 của Liêm.\n\nTuy vậy, Liêm thua 3 trong 4 ván sau đó và dừng thi đấu khi còn hai vòng, kết thúc với 6 điểm. Carlsen đạt 7,5 điểm. Ngôi vô địch thuộc về Maxime Vachier-Lagrave với 10/11 điểm, trong số 587 kỳ thủ tham dự. Liêm từng 7 lần vô địch Titled Tuesday.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/le-quang-liem-danh-bai-vua-co-magnus-carlsen-bang-don-chien-thuat-xuat-sac-20261223100104893.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261225-ga-sang-cau-co",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-25",
+   "title": "Chuyện vui: Nước cờ “để mai tính”",
+   "body": "Ông Ba ngồi nhìn bàn cờ đã nửa tiếng mà chưa đi.\n\nÔng Tư sốt ruột: “Ông tính gì lâu thế?”\n\nÔng Ba: “Tôi đang tính nước này đi rồi thì mai lấy gì mà tính tiếp!”\n\nÔng Tư: “Cứ thế này thì mai mình vẫn ngồi ván hôm nay đấy!”\n\nCả hai cười xòa, rót thêm chén trà rồi… tiếp tục nghĩ."
+  },
   {
    "id": "n-20261223-phan-huy-hoang-thang-phung-gia-tuan-cup-phuong-trang",
    "t": "news",
@@ -1401,70 +1441,12 @@
    ]
   },
   {
-   "id": "n-20261125-gukesh-sindarov-van-1-hoa",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-25",
-   "title": "Trận tranh ngôi vua cờ vua thế giới 2026: Gukesh và Sindarov hòa ván 1 sau 38 nước",
-   "body": "Trận tranh ngôi vô địch cờ vua thế giới 2026 giữa đương kim vua cờ Gukesh Dommaraju (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan), cùng 20 tuổi, đã khởi tranh ngày 24/11 tại Cologny, ngoại ô Geneva (Thụy Sĩ). Ván mở màn kết thúc với kết quả hòa sau 38 nước, tỉ số tạm thời 0,5-0,5.\n\nCầm quân trắng, Sindarov mở đầu bằng 1.e4, Gukesh đáp lại bằng phòng thủ Berlin trong khai cuộc Tây Ban Nha. Hai bên đổi Hậu sớm và bước vào thế tàn cuộc quen thuộc. Gukesh có lúc rơi vào thế thiếu thời gian khá nặng nhưng vẫn phòng thủ chính xác để giữ cân bằng. Cuối ván, Sindarov bị phạt 2 phút vì đi nước trước rồi mới gọi trọng tài xác nhận lặp thế cờ ba lần.\n\nNgày đầu cũng gây tranh cãi khi khán giả trên ban công dùng điện thoại quay chụp. FIDE giải thích đây là máy do liên đoàn cấp, không có SIM, không kết nối mạng và phải trả lại sau buổi xem.\n\nTrận đấu kéo dài đến 12/12 với tối đa 14 ván cờ tiêu chuẩn, tổng quỹ thưởng 2,5 triệu USD.",
-   "src": [
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/chung-ket-co-vua-the-gioi-gay-tranh-cai-vi-dien-thoai-5148564.html"
-    },
-    {
-     "n": "Tiền Phong",
-     "u": "https://tienphong.vn/tran-tranh-ngoi-vua-co-the-gioi-2026-cuoc-chien-trong-co-tan-berlin-post1897480.tpo"
-    }
-   ]
-  },
-  {
    "id": "v-20261126-thang-khong-kieu-bai-khong-nan",
    "t": "vui",
    "cat": "tuc",
    "date": "2026-11-26",
    "title": "Câu nói về tinh thần thể thao: “Thắng không kiêu, bại không nản”",
    "body": "Lời nhắc quen thuộc trong thể thao Việt Nam: thắng ván cờ thì giữ khiêm tốn, thua ván cờ thì bình tĩnh rút kinh nghiệm để ván sau chơi hay hơn. Đang mùa Đại hội, chúc các kỳ thủ Gia Lai và cả nước luôn giữ tinh thần ấy trên mọi bàn cờ!"
-  },
-  {
-   "id": "n-20261125-le-quang-liem-jerusalem-masters-2026",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-25",
-   "title": "Lê Quang Liêm có 2,5 điểm sau 7 ván tại Jerusalem Masters 2026, giải cờ nhanh 250.000 USD",
-   "body": "Đại kiện tướng Lê Quang Liêm đang thi đấu tại Jerusalem Masters 2026 ở Jerusalem (Israel), giải cờ nhanh vòng tròn một lượt quy tụ 12 kỳ thủ, diễn ra từ 23 đến 26/11. Sau hai ngày đầu, anh có 2,5 điểm với 1 thắng, 3 hòa và 3 thua.\n\nNgày 23/11, Quang Liêm hòa Ilia Smirin rồi để thua Avital Boruchovsky và Arjun Erigaisi. Sang ngày 24/11, anh có chiến thắng đầu tiên trước Evgeny Postny, sau đó thua Hans Niemann và hòa liên tiếp Daniil Dubov, Alexey Sarana. Erigaisi là người dẫn đầu sau ngày thi đấu đầu tiên với 2,5 điểm.\n\nGiải áp dụng thời gian 15 phút, cộng 10 giây mỗi nước. Bốn kỳ thủ dẫn đầu vòng tròn vào bán kết đấu loại trực tiếp ngày 26/11. Tổng quỹ thưởng 250.000 USD, nhà vô địch nhận 101.000 USD. Tối 25/11 (giờ Việt Nam), Quang Liêm còn gặp Wesley So, Ian Nepomniachtchi, Maxim Rodshtein và Yahli Sokolovsky ở các ván cuối vòng tròn.",
-   "src": [
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/le-quang-liem-co-chien-thang-dau-tay-tai-jerusalem-masters-2026-20261125052022186.htm"
-    },
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/le-quang-liem-nhan-hai-that-bai-lien-tiep-tai-giai-co-vua-250000-usd-20261124054745179.htm"
-    },
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/quang-liem-ra-quan-giai-jerusalem-masters-5147918.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261125-co-tuong-dai-hoi-doi-nam-ban-ket",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-25",
-   "title": "Cờ tướng Đại hội Thể thao toàn quốc: đôi nam cờ tiêu chuẩn dự kiến đấu bán kết 25/11, chung kết 26/11",
-   "body": "Nội dung đôi nam cờ tiêu chuẩn môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 tại phường Vũng Tàu (TP.HCM) bước vào giai đoạn quyết định. Theo lịch được báo chí đưa tin, bán kết dự kiến diễn ra ngày 25/11 và chung kết ngày 26/11.\n\nTheo điều lệ, các đôi đấu đối kháng từng bàn, bốn đôi có thành tích tốt nhất sau vòng đấu vào bán kết; nếu hòa sẽ xét theo thứ hạng ở vòng trước. Khởi đầu chậm với 2 điểm sau hai vòng, cặp Lại Lý Huynh – Nguyễn Minh Nhật Quang của TP.HCM đã vươn lên dẫn đầu sau khi thắng Đồng Nai 1,5–0,5 ở vòng 4 ngày 23/11. Đồng Nai với Nguyễn Thành Bảo, Hà Văn Tiến, Nguyễn Anh Mẫn và Đà Nẵng là những đối thủ được chú ý.\n\nMôn cờ tướng thi đấu từ 22 đến 28/11 với 152 kỳ thủ của 12 đoàn, trong đó có Gia Lai, tranh 10 bộ huy chương ở các nội dung cá nhân, đôi và đồng đội. App sẽ cập nhật kết quả khi có thông tin chính thức.",
-   "src": [
-    {
-     "n": "Bongdaplus",
-     "u": "https://bongdaplus.vn/the-thao/lai-ly-huynh-chua-thang-tran-nao-tai-dai-hoi-the-thao-toan-quoc-2026-5298312611.html"
-    },
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/kich-tinh-co-tuong-dai-hoi-the-thao-toan-quoc-2026-duong-kim-ky-vuong-bai-tran-20261124064149722.htm"
-    }
-   ]
   }
  ]
 }
