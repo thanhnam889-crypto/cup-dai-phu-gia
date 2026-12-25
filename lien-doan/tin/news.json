@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-25T06:55:00+07:00",
+ "updated": "2026-12-26T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261226-co-nhanh-co-chop-the-gioi-khoi-tranh-khuong-duy",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-26",
+   "title": "Giải cờ nhanh, cờ chớp thế giới 2026 khởi tranh tại Istanbul: Đầu Khương Duy là hạt giống 195 nội dung cờ nhanh",
+   "body": "Giải vô địch cờ nhanh và cờ chớp thế giới 2026 của FIDE khởi tranh ngày 26/12 tại Istanbul (Thổ Nhĩ Kỳ) và kéo dài đến 30/12, với tổng giải thưởng hơn 1 triệu euro. Cờ vua Việt Nam có ba đại diện: Đầu Khương Duy (15 tuổi, Hà Nội) là kỳ thủ duy nhất ở bảng mở, còn Nguyễn Hồng Nhung và Võ Thị Kim Phụng thi đấu bảng nữ.\n\nTheo Báo Thể thao và Văn hóa, Khương Duy là hạt giống số 195 ở nội dung cờ nhanh (Elo 2.378) và số 168 ở nội dung cờ chớp (Elo 2.448). Hồng Nhung xếp hạt giống 93 cờ nhanh, 94 cờ chớp; Kim Phụng là hạt giống 115 cờ nhanh, 98 cờ chớp. Lê Quang Liêm và Lê Tuấn Minh không có tên ở giải năm nay.\n\nNội dung cờ nhanh diễn ra trong ba ngày đầu theo hệ Thụy Sĩ, 13 ván ở bảng mở và 11 ván ở bảng nữ. Nội dung cờ chớp thi đấu ngày 29–30/12, đánh hệ Thụy Sĩ trước khi các kỳ thủ dẫn đầu bước vào vòng loại trực tiếp để tìm nhà vô địch. Magnus Carlsen là ứng viên hàng đầu ở cả hai nội dung. Ứng dụng sẽ tiếp tục cập nhật kết quả của các kỳ thủ Việt Nam.",
+   "src": [
+    {
+     "n": "Thể thao và Văn hóa",
+     "u": "https://thethaovanhoa.vn/ky-thu-15-tuoi-dai-dien-co-vua-viet-nam-so-tai-voi-dan-cao-thu-the-gioi-20261226053252189.htm"
+    },
+    {
+     "n": "Sài Gòn Giải Phóng",
+     "u": "https://thethao.sggp.org.vn/khuong-duy-cung-co-vua-viet-nam-quyet-tam-chinh-phuc-giai-the-gioi-post888179.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-fide-world-cup-2027-viet-nam-co-suat",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-21",
+   "title": "Lịch sắp tới: FIDE World Cup 2027 diễn ra quý IV/2027, cờ vua Việt Nam có sẵn một suất nam và một suất nữ",
+   "body": "Theo Thể thao 247, Cúp Cờ vua thế giới (FIDE World Cup) 2027 dự kiến diễn ra trong quý IV/2027, tức khoảng tháng 10 đến tháng 12. Nước chủ nhà và ngày khai mạc cụ thể chưa được công bố.\n\nGiải có 224 kỳ thủ ở bảng mở và 128 kỳ thủ ở bảng nữ. Thể thức được mô tả là đấu vòng Thụy Sĩ 9 ván chia bảng trước, sau đó các kỳ thủ dẫn đầu mỗi bảng vào vòng 16 đấu loại trực tiếp; mỗi cặp đấu hai ván cờ tiêu chuẩn, hòa thì đấu phụ. Tổng giải thưởng khoảng 3,3 triệu USD, nhà vô địch bảng mở nhận 120.000 USD. Hai kỳ thủ vào chung kết mỗi bảng giành vé dự Giải Ứng viên (Candidates) 2028.\n\nNhờ thành tích tại Olympiad 2026, Việt Nam đã có một suất nam và một suất nữ. Liên đoàn Cờ Việt Nam sẽ chọn đại diện, thường từ đội hình dự Olympiad, và đăng ký trong khoảng tháng 7/2027. Đây là thông tin dự kiến, có thể thay đổi khi FIDE công bố điều lệ chính thức.",
+   "src": [
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/63-lich-thi-dau-fide-world-cup-2027-c115-d452571.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261226-do-bat-tot-qua-duong",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-26",
+   "title": "Đố vui cờ vua: Tốt đen vừa đi 2 ô, dừng ngay cạnh Tốt trắng đã lên hàng 5. Tốt trắng có ăn được Tốt đen không?",
+   "body": "Tốt trắng đứng ở hàng thứ 5. Đen đẩy một Tốt từ vị trí xuất phát lên 2 ô, dừng ngay bên cạnh Tốt trắng, như thể muốn “lách” qua cho nhanh. Hỏi: Tốt trắng có bắt được Tốt đen này không, và nếu được thì bắt thế nào?",
+   "ans": "Được! Đây là luật “bắt Tốt qua đường” (en passant): Tốt trắng đi chéo vào ô mà Tốt đen vừa nhảy qua và ăn Tốt đen, coi như Tốt đen chỉ đi 1 ô. Lưu ý: chỉ được bắt ngay ở nước kế tiếp. Bỏ lỡ nước đó thì mất quyền bắt."
+  },
   {
    "id": "n-20261224-cup-phuong-trang-viii-vong-4",
    "t": "news",
@@ -1412,41 +1453,6 @@
      "u": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3"
     }
    ]
-  },
-  {
-   "id": "v-20261127-si-dung-may-diem",
-   "t": "vui",
-   "cat": "do",
-   "date": "2026-11-27",
-   "title": "Đố vui cờ tướng: Quân Sĩ có thể đứng ở tất cả bao nhiêu điểm trên bàn cờ (tính cho một bên)?",
-   "body": "Sĩ là “vệ sĩ” trung thành nhất của Tướng, suốt ván không rời cung nửa bước. Thử đếm xem chỗ đứng của anh vệ sĩ này có rộng không nhé!",
-   "ans": "Chỉ 5 điểm. Sĩ đi chéo một ô và không được ra khỏi cung, nên chỉ đứng được ở 4 góc cung và điểm chính giữa cung. Trong khi đó Tướng đứng được cả 9 điểm của cung."
-  },
-  {
-   "id": "n-20261126-le-quang-liem-dung-buoc-jerusalem-masters",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-26",
-   "title": "Lê Quang Liêm xếp thứ 9 với 4/11 điểm, dừng bước ở vòng bảng Jerusalem Masters 2026",
-   "body": "Đại kiện tướng Lê Quang Liêm đã khép lại hành trình tại Jerusalem Masters 2026, giải cờ nhanh có quỹ thưởng 250.000 USD, khi chỉ giành 4 điểm sau 11 ván vòng bảng (2 thắng, 4 hòa, 5 thua) và xếp thứ 9/12, không lọt vào bán kết.\n\nTrong ngày thi đấu cuối 25/11, kỳ thủ số một Việt Nam có 1,5 điểm: hòa Wesley So, thua Ian Nepomniachtchi, thắng Maxim Rodshtein rồi thua Yahli Sokolovsky. Trước đó anh từng thắng Evgeny Postny và hòa các tên tuổi như Daniil Dubov, Alexey Sarana.\n\nBốn suất bán kết thuộc về Arjun Erigaisi (9 điểm, nhất bảng), Hans Moke Niemann (8 điểm), Alexey Sarana và Wesley So (cùng 7 điểm). Các trận bán kết, tranh hạng ba và chung kết diễn ra trong ngày 26/11, theo thể thức mỗi cặp đấu 2 ván nhanh, hòa thì đánh tiếp cờ chớp và Armageddon.\n\nGiải đấu theo thể thức 15 phút cộng 10 giây mỗi nước. Theo quy chế, các vị trí từ 7 đến 12 nhận cùng mức thưởng 3.000 USD.",
-   "src": [
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/le-quang-liem-dung-buoc-tai-jerusalem-masters-2026-20261126052255047.htm"
-    },
-    {
-     "n": "FERZ",
-     "u": "https://www.ferz.co/blog/jerusalem-masters-2026"
-    }
-   ]
-  },
-  {
-   "id": "v-20261126-thang-khong-kieu-bai-khong-nan",
-   "t": "vui",
-   "cat": "tuc",
-   "date": "2026-11-26",
-   "title": "Câu nói về tinh thần thể thao: “Thắng không kiêu, bại không nản”",
-   "body": "Lời nhắc quen thuộc trong thể thao Việt Nam: thắng ván cờ thì giữ khiêm tốn, thua ván cờ thì bình tĩnh rút kinh nghiệm để ván sau chơi hay hơn. Đang mùa Đại hội, chúc các kỳ thủ Gia Lai và cả nước luôn giữ tinh thần ấy trên mọi bàn cờ!"
   }
  ]
 }
