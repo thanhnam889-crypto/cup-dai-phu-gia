@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-26T06:55:00+07:00",
+ "updated": "2026-12-27T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261226-vu-quoc-dat-ban-ket-cup-phuong-trang-viii",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-26",
+   "title": "Vũ Quốc Đạt (quê Bình Định cũ) là kỳ thủ Việt Nam duy nhất vào bán kết Cúp Phương Trang VIII, Lại Lý Huynh hụt vé",
+   "body": "Chiều 26/12 tại Đà Nẵng, vòng loại Giải các danh thủ cờ tướng quốc tế – Cúp Phương Trang lần VIII khép lại sau 7 ván theo hệ Thụy Sĩ. Ở ván cuối, Vũ Quốc Đạt dù cầm quân hậu vẫn đánh bại đương kim vô địch châu Á Phùng Gia Tuấn để trở thành đại diện duy nhất của Việt Nam lọt vào nhóm 4 kỳ thủ dự bán kết.\n\nDoãn Thăng (Trung Quốc) đứng đầu vòng loại với 5,5 điểm. Mạnh Phồn Duệ, Trình Vũ Đông và Vũ Quốc Đạt cùng có 5 điểm, Quốc Đạt xếp thứ tư nhờ hệ số phụ. Lại Lý Huynh hòa Doãn Thăng ở ván 7, kết thúc với 2 thắng, 5 hòa, được 4,5 điểm và xếp thứ 5, chỉ kém nửa điểm. Trình Vũ Đông thắng Phan Huy Hoàng ở ván cuối.\n\nVũ Quốc Đạt năm nay 30 tuổi, quê Bình Định (nay thuộc tỉnh Gia Lai), thi đấu cho TP.HCM. Hai cặp bán kết diễn ra từ 9h00 ngày 27/12: Vũ Quốc Đạt gặp Doãn Thăng, Mạnh Phồn Duệ gặp Trình Vũ Đông. Nếu ván tiêu chuẩn hòa, hai bên đấu tiếp cờ nhanh, cờ chớp rồi ván sinh tử. Giải kéo dài đến 28/12, nhà vô địch nhận 35.000 USD.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/lai-ly-huynh-gay-that-vong-viet-nam-van-co-1-ky-thu-toa-sang-o-cup-phuong-trang-100261226193511398.htm"
+    },
+    {
+     "n": "Bongdaplus",
+     "u": "https://bongdaplus.vn/the-thao/ban-ket-cup-phuong-trang-2026-vu-quoc-dat-mot-minh-doi-dau-3-cao-thu-trung-quoc-5358112612.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261226-sarana-dan-dau-co-nhanh-the-gioi-ngay-1",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-26",
+   "title": "Cờ nhanh thế giới 2026 ngày 1: Sarana toàn thắng 5 ván, Carlsen kém nửa điểm; bảng nữ có 4 người cùng dẫn đầu",
+   "body": "Ngày 26/12 tại Istanbul (Thổ Nhĩ Kỳ), Giải vô địch cờ nhanh thế giới 2026 của FIDE đã đấu 5/13 vòng ở bảng mở và 4/11 vòng ở bảng nữ. Đại kiện tướng Alexey Sarana (Serbia) một mình dẫn đầu với thành tích toàn thắng 5/5, trong đó có các chiến thắng trước Arjun Erigaisi và Fabiano Caruana.\n\nXếp sau là Aldiyar Ansat (Kazakhstan) và Leon Livaic (Croatia) cùng 4,5 điểm. Đương kim vô địch Magnus Carlsen thắng 3 ván đầu rồi hòa 2 ván, có 4 điểm, chung nhóm với nhiều kỳ thủ khác. Một số tên tuổi lớn như Aronian, Nepomniachtchi, Nihal Sarin, Abdusattorov đã kém đầu bảng 1,5–2 điểm. Nepomniachtchi vẫn có ván thắng đẹp trước Volokitin bằng đòn thí Hậu dẫn tới chiếu hết.\n\nỞ bảng nữ, Tan Zhongyi, Nana Dzagnidze, Song Yuxin và Mariam Mkrtchyan cùng toàn thắng 4/4; Mkrtchyan gây chú ý khi hạ cựu vô địch Humpy Koneru. Các bài tổng hợp ngày đầu chưa nêu kết quả của ba kỳ thủ Việt Nam Đầu Khương Duy, Nguyễn Hồng Nhung và Võ Thị Kim Phụng.\n\nGiải tiếp tục từ 14h00 ngày 27/12 (giờ địa phương), với hai cặp đáng chú ý Ansat – Carlsen và Livaic – Sarana.",
+   "src": [
+    {
+     "n": "FIDE",
+     "u": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
+    },
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1"
+    },
+    {
+     "n": "Europe Échecs",
+     "u": "https://www.europe-echecs.com/art/championnat-du-monde-de-parties-rapide-2026-ronde-1-a-5-10195.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261227-thang-khong-kieu-bai-khong-nan",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-27",
+   "title": "Câu nói về tinh thần thể thao: “Thắng không kiêu, bại không nản”",
+   "body": "Câu nói quen thuộc trong thể thao Việt Nam, nhắc người chơi cờ khi thắng thì giữ khiêm tốn để tiến bộ tiếp, khi thua thì bình tĩnh rút kinh nghiệm cho ván sau."
+  },
   {
    "id": "n-20261226-co-nhanh-co-chop-the-gioi-khoi-tranh-khuong-duy",
    "t": "news",
@@ -1399,60 +1447,6 @@
    "date": "2026-11-28",
    "title": "Chuyện vui: Cờ nhanh mà nghĩ chậm",
    "body": "Ông Tư rủ cháu chơi cờ nhanh, mỗi bên 10 phút.\n\nCháu: – Ông ơi, ông nghĩ nước này 6 phút rồi đó!\nÔng Tư: – Ừ, ông đang tính kỹ cho nhanh.\nCháu: – Tính kỹ cho nhanh là sao ông?\nÔng Tư: – Thì tính một lần cho xong, khỏi phải tính lại!\n\nĐồng hồ kêu “tít”, ông Tư hết giờ, cười xòa: – Thôi, ván sau ông chơi cờ… chậm cho nhanh."
-  },
-  {
-   "id": "n-20261126-tphcm-cu-dup-hcv-doi-co-tuong-dai-hoi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-26",
-   "title": "TP.HCM giành cú đúp HCV đôi nam, đôi nữ cờ tiêu chuẩn môn cờ tướng Đại hội Thể thao toàn quốc 2026",
-   "body": "Ngày 26/11, tại phường Vũng Tàu (TP.HCM), đoàn TP.HCM đoạt cả hai HCV nội dung đôi nam và đôi nữ cờ tiêu chuẩn môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026. Cả hai trận chung kết đều kết thúc với tỷ số 1,5–0,5.\n\nỞ đôi nam, cặp Lại Lý Huynh – Nguyễn Minh Nhật Quang gặp lại Đồng Nai (Nguyễn Thành Bảo – Hà Văn Tiến) trong trận được ví là “siêu kinh điển”. Nguyễn Minh Nhật Quang thắng Nguyễn Thành Bảo, còn Lại Lý Huynh cầm quân đen hòa Hà Văn Tiến. Đồng Nai nhận HCB, Quảng Ninh và Đà Nẵng đồng hạng ba.\n\nỞ đôi nữ, Nguyễn Hoàng Yến thắng Kiều Bích Thủy, Đàm Thị Thùy Dung hòa Lê Thị Kim Loan, giúp TP.HCM vượt qua Hà Nội. HCĐ thuộc về Quảng Ninh và Gia Lai.\n\nTrước đó, HCV cá nhân nam cờ tiêu chuẩn thuộc về Đào Duy Khánh (Quảng Ninh); Quảng Ninh và Bắc Ninh lần lượt giành HCV đồng đội nam, nữ cờ truyền thống. Các nội dung cờ nhanh bắt đầu từ ngày 27/11.",
-   "src": [
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/thang-tran-sieu-kinh-dien-lang-co-tuong-tphcm-doat-hcv-an-tuong-100261126153304399.htm"
-    },
-    {
-     "n": "Bongdaplus",
-     "u": "https://bongdaplus.vn/the-thao/tp-hcm-gianh-cu-dup-hcv-doi-nam-doi-nu-khang-dinh-suc-manh-o-mon-co-tuong-dai-hoi-2026-5300972611.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261126-gia-lai-hcd-doi-nu-co-tuong-dai-hoi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-26",
-   "title": "Hồ Thị Thanh Hồng – Trần Thị Bích Hằng mang HCĐ đôi nữ cờ tướng Đại hội Thể thao toàn quốc về cho Gia Lai",
-   "body": "Đội cờ tướng Gia Lai đã có huy chương đầu tiên tại Đại hội Thể thao toàn quốc lần thứ X – 2026: cặp Hồ Thị Thanh Hồng – Trần Thị Bích Hằng giành HCĐ nội dung đôi nữ cờ tiêu chuẩn, kết quả được xác định ngày 26/11 tại khách sạn Grand Palace, phường Vũng Tàu (TP.HCM).\n\nNội dung đôi thi đấu theo thể thức loại trực tiếp từng bàn, bốn cặp mạnh nhất vào bán kết. Gia Lai đồng hạng ba cùng Quảng Ninh; HCV thuộc về TP.HCM, HCB thuộc về Hà Nội. Môn cờ tướng năm nay quy tụ 152 kỳ thủ từ 12 tỉnh, thành.\n\nTừ ngày 27/11, các kỳ thủ bước vào nhóm nội dung cờ nhanh, gồm đôi nam, đôi nữ và đôi nam nữ. Đây là cơ hội để đội cờ Gia Lai hướng tới mục tiêu huy chương đã đặt ra trước Đại hội.",
-   "src": [
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/gia-lai-gianh-hcd-noi-dung-co-tieu-chuan-tai-dai-hoi-the-thao-toan-quoc-2026-post606107.html"
-    },
-    {
-     "n": "Bongdaplus",
-     "u": "https://bongdaplus.vn/the-thao/tp-hcm-gianh-cu-dup-hcv-doi-nam-doi-nu-khang-dinh-suc-manh-o-mon-co-tuong-dai-hoi-2026-5300972611.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261126-gukesh-sindarov-hoa-van-2-3",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-26",
-   "title": "Tranh ngôi vua cờ vua 2026: Gukesh và Sindarov tiếp tục hòa ván 2, ván 3, tỷ số 1,5–1,5",
-   "body": "Trận tranh chức vô địch cờ vua thế giới 2026 giữa đương kim vô địch Gukesh (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) tại Geneva (Thụy Sĩ) vẫn cân bằng sau ba ván, khi cả ba đều kết thúc hòa.\n\nỞ ván 2 ngày 25/11, Gukesh cầm trắng chọn hệ thống London. Sindarov chuẩn bị kỹ với nước 7...Hb6, hai bên lặp nước ba lần và hòa chỉ sau 20 nước, khoảng 2 giờ thi đấu.\n\nVán 3 diễn biến kịch tính hơn. Sindarov cầm trắng, Gukesh đáp lại bằng phòng thủ Berlin, có lúc dẫn trước gần 50 phút trên đồng hồ. Sindarov chỉ còn vài giây khi chạm mốc nước 40, nhưng hai bên vẫn hòa sau 60 nước.\n\nTrận đấu gồm 14 ván, ai đạt 7,5 điểm trước sẽ vô địch; nếu hòa 7–7 sẽ đấu tiếp cờ nhanh. Ván 4 diễn ra ngày 28/11, Gukesh cầm quân trắng.",
-   "src": [
-    {
-     "n": "Tiền Phong",
-     "u": "https://tienphong.vn/tran-tranh-ngoi-vua-co-the-gioi-2026-khong-mao-hiem-trong-he-thong-london-post1897831.tpo"
-    },
-    {
-     "n": "Chess.com",
-     "u": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3"
-    }
-   ]
   }
  ]
 }
