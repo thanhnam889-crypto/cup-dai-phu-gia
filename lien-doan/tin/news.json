@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-28T06:55:00+07:00",
+ "updated": "2026-12-29T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261228-manh-phon-due-vo-dich-cup-phuong-trang-viii",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-28",
+   "title": "Mạnh Phồn Duệ, 18 tuổi, vô địch Cúp Phương Trang VIII; Vũ Quốc Đạt (quê Gia Lai) xếp hạng tư",
+   "body": "Chiều 28/12 tại FUTA Residence – Đà Nẵng Times Square (TP Đà Nẵng), kỳ thủ 18 tuổi Mạnh Phồn Duệ (Trung Quốc) đánh bại người đồng hương Doãn Thăng trong trận chung kết, giành chức vô địch Giải các danh thủ Cờ tướng quốc tế – Cúp Phương Trang lần VIII. Theo Thanh Niên, hai kỳ thủ hòa ván tiêu chuẩn và ván cờ nhanh, phải phân định bằng loạt cờ chớp.\n\nTrình Vũ Đông (Trung Quốc) giành hạng ba sau khi thắng Vũ Quốc Đạt ở trận tranh hạng ba. Như vậy kỳ thủ Trung Quốc tiếp tục chiếm cả ba vị trí đầu. Nhà vô địch nhận 35.000 USD (hơn 900 triệu đồng), mức cao nhất lịch sử giải; á quân 11.000 USD, hạng ba 7.000 USD. Tổng giải thưởng gần 70.000 USD cho 32 kỳ thủ.\n\nVũ Quốc Đạt (sinh năm 1996, quê Gia Lai, từng thi đấu cho Bình Định và TP.HCM) là đại diện Việt Nam duy nhất vào bán kết và xếp hạng tư; trên đường đi anh từng thắng nhà vô địch châu Á 2026 Phùng Gia Tuấn ở vòng 7. Lại Lý Huynh bất bại 7 ván (2 thắng, 5 hòa) nhưng không vào được nhóm bốn người mạnh nhất.",
+   "src": [
+    {
+     "n": "Thanh Niên",
+     "u": "https://thanhnien.vn/ky-thu-18-tuoi-manh-phon-due-vo-dich-cup-phuong-trang-nhan-thuong-hon-900-trieu-dong-185261228214545207.htm"
+    },
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/manh-phon-due-vo-dich-giai-cac-danh-thu-co-tuong-quoc-te-2026-ky-thu-viet-nam-xep-hang-4-20261228160323908.htm"
+    },
+    {
+     "n": "Bóng đá+",
+     "u": "https://bongdaplus.vn/the-thao/manh-phon-due-dang-quang-cup-phuong-trang-2026-co-tuong-viet-nam-trang-tay-truoc-bo-ba-trung-quoc-5359842612.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-dau-khuong-duy-ket-thuc-co-nhanh-the-gioi-2026",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-29",
+   "title": "Đầu Khương Duy thắng GM Sandipan Chanda, khép lại cờ nhanh thế giới 2026 với 6/13 điểm, tăng 43 bậc",
+   "body": "Nội dung cờ nhanh Giải vô địch cờ nhanh, cờ chớp thế giới 2026 tại Istanbul (Thổ Nhĩ Kỳ) đã kết thúc. Kỳ thủ 15 tuổi Đầu Khương Duy đạt 6 điểm sau 13 ván (4 thắng, 4 hòa, 5 thua), xếp thứ 150/228, cao hơn 43 bậc so với thứ hạng hạt giống, theo Thể thao & Văn hóa.\n\nSau khởi đầu chỉ 1 điểm ở 5 ván đầu, Duy vươn lên mạnh ở ngày cuối: thắng Đại kiện tướng Sandipan Chanda (Ấn Độ, Elo cờ nhanh 2565, hơn em 187 điểm) ở ván 10, hòa Vitaliy Bernadskiy (Ukraine) và B. Adhiban (Ấn Độ), rồi thua GM Bobby Cheng (Australia) ở ván cuối.\n\nỞ bảng nam, Pranav Venkatesh (Ấn Độ, 20 tuổi) vô địch với 10 điểm; Magnus Carlsen về nhì với 9,5 điểm. Bảng nữ, Lôi Đĩnh Tiệp (Trung Quốc) đăng quang với 9/11 điểm. Hai nữ kỳ thủ Việt Nam Nguyễn Hồng Nhung (5 điểm, hạng 98) và Võ Thị Kim Phụng (4,5 điểm, hạng 108). Cả ba kỳ thủ Việt Nam tiếp tục dự nội dung cờ chớp ngày 29–30/12.",
+   "src": [
+    {
+     "n": "Thể thao & Văn hóa",
+     "u": "https://thethaovanhoa.vn/ky-thu-15-tuoi-cua-viet-nam-danh-bai-them-dai-kien-tuong-tai-giai-co-nhanh-the-gioi-20261229052830803.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20261229-quan-up-o-vi-tri-si",
+   "t": "vui",
+   "cat": "do",
+   "date": "2026-12-29",
+   "title": "Đố vui cờ tướng úp: Một quân úp đang nằm ở vị trí ban đầu của quân Sĩ. Nước đầu tiên, nó được đi kiểu gì?",
+   "body": "Trong cờ úp, mọi quân (trừ Tướng) đều bị úp và xáo trộn vị trí, nên chẳng ai biết dưới lớp úp là Xe, Pháo hay chỉ là… một chú Tốt. Vậy quân úp đứng ở ô Sĩ sẽ đi theo luật của quân nào?",
+   "ans": "Nó đi như quân Sĩ: tiến chéo 1 ô vào điểm giữa cung. Quân úp luôn đi theo quân gốc của vị trí nó đang đứng; đi xong mới lật lên, và từ nước sau sẽ đi theo đúng quân thật được lật ra."
+  },
   {
    "id": "n-20261227-vu-quoc-dat-dung-ban-ket-cup-phuong-trang",
    "t": "news",
@@ -1409,46 +1454,6 @@
     {
      "n": "Báo Gia Lai",
      "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261128-manh-phon-due-vo-dich-co-tuong-trung-quoc",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-28",
-   "title": "Mạnh Phồn Duệ, “khắc tinh” của Lại Lý Huynh, vô địch cờ tướng cá nhân Trung Quốc lần thứ 58",
-   "body": "Ngày 28/11, kỳ thủ 18 tuổi Mạnh Phồn Duệ (Hà Bắc) lên ngôi vô địch Giải vô địch cờ tướng cá nhân Trung Quốc lần thứ 58 tại Trường Xuân (Cát Lâm), sau khi vượt qua đương kim vô địch Vương Vũ Bác trong trận chung kết. Giải có 126 kỳ thủ nam tham dự.\n\nTheo Tuổi Trẻ, Vương Vũ Bác thắng ván đầu, Mạnh Phồn Duệ gỡ hòa 1–1 ở ván cờ tiêu chuẩn thứ hai rồi giành phần thắng ở loạt cờ nhanh phân định (thắng 1, hòa 1). Hạt giống số 1 toàn thắng 6 ván vòng bảng, sau đó lần lượt vượt Lục Vĩ Thao, Tào Nham Lỗi và Trình Vũ Đông.\n\nMạnh Phồn Duệ nhiều lần gây khó cho Lại Lý Huynh: thắng anh ở nội dung cờ nhanh Đại hội Thể thao trí tuệ châu Á 2025 và đánh bại anh ở ván cờ chớp chung kết Giải vô địch cờ tướng nhanh thế giới 2026 tại Singapore ngày 15/11, khiến Lại Lý Huynh giành ngôi á quân.",
-   "src": [
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/khac-tinh-cua-lai-ly-huynh-len-ngoi-ky-vuong-co-tuong-trung-quoc-100261128161427573.htm"
-    }
-   ]
-  },
-  {
-   "id": "v-20261129-ha-thu-bat-hoan",
-   "t": "vui",
-   "cat": "tuc",
-   "date": "2026-11-29",
-   "title": "Câu nói về cờ: “Hạ thủ bất hoàn”",
-   "body": "Đã đặt quân xuống thì không được đi lại – lời nhắc mỗi kỳ thủ nghĩ kỹ trước khi đi và tôn trọng nước cờ của mình, cũng là phép lịch sự cơ bản trên bàn cờ."
-  },
-  {
-   "id": "n-20261128-live-ban-ket-co-nhanh-dai-hoi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-28",
-   "live": true,
-   "title": "Trực tiếp: Bán kết cờ nhanh môn cờ tướng Đại hội Thể thao toàn quốc 2026",
-   "img": "https://i.ytimg.com/vi/ezfZLxf3x6g/hqdefault.jpg",
-   "file": "https://www.youtube.com/live/ezfZLxf3x6g",
-   "tour": "seed-dhtt-2026-co-tuong",
-   "body": "Sáng 28/11 – ngày thi đấu cuối cùng của môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X tại phường Vũng Tàu (TP. Hồ Chí Minh) – diễn ra các trận bán kết cờ nhanh, thể thức 15 phút + 10 giây/nước.\n\nKênh YouTube “CỜ TƯỚNG – KỲ ĐẠO” phát trực tiếp các ván đấu. Bấm vào video bên dưới để xem ngay trong app, hoặc mở trên YouTube.\n\nBảng xếp hạng, cặp đấu và kết quả từng nội dung được cập nhật tự động từ Chess-Results – bấm “Xem kết quả giải” cuối bài.",
-   "src": [
-    {
-     "n": "YouTube – CỜ TƯỚNG – KỲ ĐẠO (phát trực tiếp)",
-     "u": "https://www.youtube.com/live/ezfZLxf3x6g"
     }
    ]
   }
