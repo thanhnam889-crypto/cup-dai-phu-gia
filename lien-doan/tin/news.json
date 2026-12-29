@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-29T06:55:00+07:00",
+ "updated": "2026-12-30T07:10:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261229-co-chop-the-gioi-ngay-1-niemann-dan-dau",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-29",
+   "title": "Cờ chớp thế giới 2026 ngày 1: Niemann dẫn đầu với 10,5/13, Carlsen bị Praggnanandhaa đánh bại",
+   "body": "Ngày 29/12 tại Istanbul (Thổ Nhĩ Kỳ), nội dung cờ chớp Giải vô địch cờ nhanh, cờ chớp thế giới 2026 khởi tranh. Sau 13/19 vòng ở bảng mở rộng, Đại kiện tướng Hans Niemann (Mỹ) một mình dẫn đầu với 10,5 điểm, theo trang chủ FIDE. Ediz Gürel (Thổ Nhĩ Kỳ) và Jeffery Xiong (Mỹ) cùng có 10 điểm, kém nửa điểm.\n\nĐương kim vô địch Magnus Carlsen có 9,5 điểm. Anh hòa Niemann dù từng nắm thế thắng, và thua R. Praggnanandhaa (Ấn Độ) ở vòng 6 khi kỳ thủ Ấn Độ cầm quân Đen. Gürel là bất ngờ lớn: xuất phát với hạt giống số 45 nhưng thắng 8/9 ván trong ngày.\n\nỞ bảng nữ, sau 10/15 vòng, Kiện tướng quốc tế Song Yuxin (Trung Quốc) dẫn đầu với 9 điểm. Kỳ thủ 11 tuổi Bodhana Sivanandan (Anh) kém nửa điểm sau chuỗi thắng liên tiếp Bibisara Assaubayeva, Mariya Muzychuk và Koneru Humpy.\n\nBa kỳ thủ Việt Nam Đầu Khương Duy, Nguyễn Hồng Nhung và Võ Thị Kim Phụng cũng dự nội dung này; đến sáng 30/12 báo chí trong nước chưa cập nhật kết quả của các em. Các vòng còn lại thi đấu chiều tối 30/12 (giờ Việt Nam).",
+   "src": [
+    {
+     "n": "FIDE",
+     "u": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+    },
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+    },
+    {
+     "n": "IANS",
+     "u": "https://ianslive.in/praggnanandhaa-stuns-carlsen-placed-in-top-10-on-first-day-of-world-blitz-chess-championship--20261229234906"
+    }
+   ]
+  },
+  {
+   "id": "n-20261223-ninh-binh-open-2027-ky-thu-ha-noi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-23",
+   "title": "Giải cờ vua quốc tế Ninh Bình 2027 có hơn 100 kỳ thủ từ 15 quốc gia, thêm giai đoạn vòng tròn đến 16/1",
+   "body": "Theo báo Hà Nội Mới, Giải cờ vua quốc tế Ninh Bình mở rộng lần thứ II năm 2027 đã có hơn 100 kỳ thủ đến từ 15 quốc gia và vùng lãnh thổ đăng ký, gồm Trung Quốc, Mỹ, Nga, Ấn Độ, Hàn Quốc, Anh, Indonesia, Philippines... Giải do Liên đoàn Cờ Việt Nam phối hợp Sở Văn hóa, Thể thao và Du lịch Ninh Bình tổ chức tại Nhà thi đấu thể thao tỉnh.\n\nĐáng chú ý, lịch thi đấu được báo nêu gồm hai giai đoạn. Từ 3–9/1/2027 là các bảng cờ tiêu chuẩn Kiện tướng (Elo từ 2000) và Thử thách (dưới 2000), cùng giải cờ nhanh 9 ván ngày 9/1. Từ 11–16/1 là các bảng đấu vòng tròn 9 ván dành cho nhóm Đại kiện tướng, Kiện tướng quốc tế và Kiện tướng FIDE, giúp kỳ thủ săn chuẩn danh hiệu.\n\nLực lượng có 10 Đại kiện tướng nam, 2 Đại kiện tướng nữ, 16 Kiện tướng quốc tế. Hà Nội cử nhiều gương mặt mạnh như Đại kiện tướng Nguyễn Văn Huy, Bành Gia Huy, Kiện tướng quốc tế 16 tuổi Đinh Nho Kiệt (HCV cờ tiêu chuẩn Đại hội Thể thao toàn quốc 2026) và kỳ thủ 11 tuổi Nguyễn Xuân Phương. Các Đại kiện tướng Nguyễn Anh Dũng, Từ Hoàng Thông cũng góp mặt. Lịch chi tiết có thể còn điều chỉnh theo thông báo chính thức của ban tổ chức.",
+   "src": [
+    {
+     "n": "Hà Nội Mới",
+     "u": "https://hanoimoi.vn/nhieu-ky-thu-hang-dau-ha-noi-du-giai-co-vua-quoc-te-ninh-binh-2027-1772073.html"
+    },
+    {
+     "n": "Liên đoàn Cờ Việt Nam",
+     "u": "https://vietnamchess.vn/news/ninhbinh-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "v-20261230-xem-co-khong-noi",
+   "t": "vui",
+   "cat": "tuc",
+   "date": "2026-12-30",
+   "title": "Câu nói về cờ: “Xem cờ không nói mới là quân tử”",
+   "body": "Đây là câu quen thuộc của làng cờ, dịch từ câu chữ Hán “Quan kỳ bất ngữ chân quân tử”: người đứng xem nên giữ im lặng, không mách nước, để hai kỳ thủ tự quyết định ván cờ của mình. Lần tới ra quán cờ, nhớ “ngứa miệng” cũng ráng nhịn nhé!"
+  },
   {
    "id": "n-20261228-manh-phon-due-vo-dich-cup-phuong-trang-viii",
    "t": "news",
@@ -1406,51 +1454,6 @@
      "n": "Thể thao & Văn hóa",
      "u": "https://thethaovanhoa.vn/huyen-thoai-co-tuong-viet-nam-chien-thang-o-chung-ket-gianh-hcv-o-tuoi-48-20261129143250127.htm"
     },
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261129-sindarov-thang-gukesh-van-5-dan-3-2",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-29",
-   "title": "Tranh ngôi vua cờ vua 2026: Sindarov thắng Gukesh ở ván 5, vượt lên dẫn 3–2",
-   "body": "Sau bốn ván hòa liên tiếp, trận tranh ngôi vua cờ vua thế giới 2026 tại Geneva (Thụy Sĩ) đã có kết quả phân thắng bại đầu tiên. Ở ván 5 ngày 29/11 (giờ Thụy Sĩ, kết thúc rạng sáng 30/11 giờ Việt Nam), người thách đấu Javokhir Sindarov (Uzbekistan) cầm quân trắng thắng đương kim vua cờ Gukesh Dommaraju (Ấn Độ) sau 47 nước, qua đó dẫn 3–2.\n\nTheo các bài tường thuật, Sindarov nắm thế chủ động ngay từ khai cuộc, trong khi Gukesh tiêu tốn nhiều thời gian suy nghĩ từ rất sớm. Bước ngoặt đến quanh nước 31, khi Gukesh lựa chọn đổi Hậu để đơn giản hóa thế cờ nhưng lại tạo lợi thế cho đối thủ. Rơi vào cảnh thiếu thời gian, Gukesh không thể cứu vãn ở giai đoạn cuối ván.\n\nTrận đấu gồm 14 ván cờ tiêu chuẩn, ai đạt 7,5 điểm trước sẽ đăng quang. Với 9 ván còn lại, Gukesh sẽ cầm quân trắng ở ván 6 và cần sớm gỡ hòa để giữ ngôi.",
-   "src": [
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/buoc-ngoat-tai-tran-tranh-ngoi-vua-co-2026-100261130054756454.htm"
-    },
-    {
-     "n": "ESPN",
-     "u": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"
-    },
-    {
-     "n": "World Chess",
-     "u": "https://worldchess.com/news/sindarov-beats-gukesh-world-championship-game-5"
-    }
-   ]
-  },
-  {
-   "id": "v-20261130-het-nuoc-di-co-tuong",
-   "t": "vui",
-   "cat": "do",
-   "date": "2026-11-30",
-   "title": "Đố vui cờ tướng: Một bên không bị chiếu nhưng hết sạch nước đi hợp lệ thì ván cờ hòa hay thua?",
-   "body": "Cờ vua gọi tình huống này là “hết nước” và xử hòa. Còn cờ tướng thì sao nhỉ? Bạn thử đoán trước khi xem đáp án nhé!",
-   "ans": "Thua! Theo luật cờ tướng, bên đến lượt đi mà không còn nước đi hợp lệ nào (bị “vây khốn”) thì bị xử thua, dù Tướng không bị chiếu. Đây là điểm khác biệt thú vị so với cờ vua, nơi tình huống hết nước (stalemate) được tính là hòa."
-  },
-  {
-   "id": "n-20261128-gia-lai-hcb-doi-nu-co-nhanh-dai-hoi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-28",
-   "title": "Gia Lai giành HCB đôi nữ cờ nhanh môn cờ tướng Đại hội Thể thao toàn quốc 2026",
-   "body": "Ngày 28/11, ở ngày thi đấu cuối cùng môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 tại phường Vũng Tàu (TP.HCM), đội tuyển Gia Lai giành thêm tấm HCB nội dung đôi nữ cờ nhanh. Các kỳ thủ được Báo Gia Lai nêu tên gồm Hồ Thị Thanh Hồng, Trần Thị Bích Hằng và Trương Ái Tuyết Nhi.\n\nỞ trận chung kết, đối thủ của Gia Lai là cặp TP.HCM với Nguyễn Hoàng Yến và Đàm Thị Thùy Dung. Trước đó, ngày 26/11, Hồ Thị Thanh Hồng – Trần Thị Bích Hằng đã mang về HCĐ đôi nữ cờ tiêu chuẩn.\n\nNhư vậy, sau 7 ngày thi đấu, đoàn cờ tướng Gia Lai gồm 7 kỳ thủ, tham gia 6 nội dung, khép lại Đại hội với 1 HCB và 1 HCĐ. Môn cờ tướng năm nay quy tụ 152 kỳ thủ từ 12 tỉnh, thành, tranh 10 bộ huy chương.\n\nSau cờ tướng, môn cờ vua của Đại hội sẽ khởi tranh từ đầu tháng 12, cũng tại phường Vũng Tàu.",
-   "src": [
     {
      "n": "Báo Gia Lai",
      "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
