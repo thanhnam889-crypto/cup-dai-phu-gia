@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-30T07:10:00+07:00",
+ "updated": "2026-12-31T07:00:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261230-carlsen-zhu-jiner-vo-dich-co-chop-the-gioi",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-30",
+   "title": "Carlsen thắng Ediz Gürel 2,5–0,5, lần thứ 10 vô địch cờ chớp thế giới; Zhu Jiner đăng quang bảng nữ",
+   "body": "Tối 30/12 tại Istanbul (Thổ Nhĩ Kỳ), Magnus Carlsen (Na Uy) đánh bại Đại kiện tướng 18 tuổi Ediz Gürel (Thổ Nhĩ Kỳ) với tỷ số 2,5–0,5 ở trận chung kết Giải vô địch cờ chớp thế giới 2026, qua đó lần thứ 10 giành chức vô địch nội dung này và là lần thứ năm liên tiếp, theo Chess.com và Reuters.\n\nGürel thua ván đầu do hết giờ, mắc sai lầm ở ván hai, và Carlsen chỉ cần hòa ván ba để đăng quang. Trước đó, sau 19 vòng Thụy Sĩ (3 phút + 2 giây), bốn kỳ thủ vào vòng loại trực tiếp là Hans Niemann, Carlsen, Yu Yangyi và Gürel. Carlsen nhận 70.000 euro tiền thưởng. Danh hiệu giúp anh khép lại năm 2026 trọn vẹn hơn sau khi mất ngôi vô địch cờ nhanh thế giới vào tay một kỳ thủ 20 tuổi.\n\nỞ bảng nữ, Đại kiện tướng Zhu Jiner (Trung Quốc) thắng kỳ thủ 11 tuổi Bodhana Sivanandan (Anh) 3–1 trong trận chung kết, lần đầu vô địch cờ chớp thế giới sau hai lần giành HCĐ. Zhu đứng đầu vòng Thụy Sĩ với 12/15 điểm; Bodhana bất bại ở vòng này, rồi thắng Lu Miaoyi 2,5–0,5 ở bán kết để giành HCB ở tuổi 11.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+    },
+    {
+     "n": "Reuters (qua Devdiscourse)",
+     "u": "https://www.devdiscourse.com/article/international/4027223-chess-norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel"
+    },
+    {
+     "n": "IANS",
+     "u": "https://ianslive.in/zhu-jiner-wins-world-blitz-championship-11-year-old-bodhana-sivanandan-makes-history-by-claiming-silver--20261230232807"
+    }
+   ]
+  },
+  {
+   "id": "n-20261230-khuong-duy-kim-phung-hong-nhung-chung-cuoc-co-chop",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-30",
+   "title": "Cờ chớp thế giới 2026: Đầu Khương Duy đạt 9,5/19 điểm; Kim Phụng, Hồng Nhung cùng có 7,5/15 điểm",
+   "body": "Giải vô địch cờ chớp thế giới 2026 tại Istanbul (Thổ Nhĩ Kỳ) khép lại tối 30/12. Theo Tuổi Trẻ, kỳ thủ 15 tuổi Đầu Khương Duy kết thúc bảng mở rộng với 9,5 điểm sau 19 ván, xếp hạng 125 trong số 233 kỳ thủ. Em gặp tới 17 Đại kiện tướng, thắng 7 và hòa 3 ván trước các đối thủ này; ngày thi đấu cuối, Khương Duy thắng 3, hòa 1, thua 3.\n\nỞ bảng nữ (15 vòng, 3 phút + 2 giây), Nữ Đại kiện tướng Võ Thị Kim Phụng và Nguyễn Hồng Nhung cùng đạt 7,5 điểm. Kim Phụng xếp hạng 69, Hồng Nhung hạng 85 trong 152 kỳ thủ. Kim Phụng để lại dấu ấn ngay vòng 1 khi cầm quân Đen thắng Vaishali Rameshbabu (Ấn Độ), người vô địch Giải các ứng viên nữ 2026, sau 46 nước. Ở vòng 8, cô tiếp tục cầm quân Trắng thắng cựu vô địch cờ chớp nữ thế giới Nana Dzagnidze (Georgia) sau 57 nước, theo Thể thao 247.\n\nTrước đó ở nội dung cờ nhanh, Khương Duy đạt 6/13 điểm. Giải đấu là cơ hội cọ xát quý giá cho các kỳ thủ Việt Nam trước mùa giải 2027.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/dau-an-cua-3-ky-thu-viet-nam-tai-giai-co-chop-the-gioi-2026-100261230225427185.htm"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/493-ky-thu-viet-nam-danh-bai-nha-vo-dich-olympic-co-vua-o-giai-the-gioi-c388-d454127.html"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/406-nu-dai-kien-tuong-viet-nam-ha-cuu-vo-dich-co-chop-the-gioi-thang-50-bac-tren-bang-xep-hang-c115-d454070.html"
+    }
+   ]
+  },
+  {
+   "id": "v-20261231-van-co-giao-thua",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2026-12-31",
+   "title": "Chuyện vui: Ván cờ đêm giao thừa",
+   "body": "Đêm 31/12, hai ông bạn già ngồi đánh cờ ngoài hiên.\n\n— Còn năm phút nữa là sang năm mới, ông đi nhanh lên!\n— Vội gì, nước này tôi phải nghĩ cho kỹ.\n— Ông nghĩ từ năm ngoái tới giờ rồi đấy!\n— Thì đúng rồi, nên tôi mới gọi là “nước cờ chuẩn bị cả năm”.\n\nPháo hoa nổ, ông đặt quân xuống: “Chiếu! Chúc mừng năm mới!” Ông kia cười xòa: “Năm mới mà ông chiếu tôi ngay, thôi coi như lì xì sớm vậy.”"
+  },
   {
    "id": "n-20261229-co-chop-the-gioi-ngay-1-niemann-dan-dau",
    "t": "news",
@@ -1405,58 +1457,6 @@
     {
      "n": "VnExpress",
      "u": "https://vnexpress.net/sindarov-dan-truoc-gukesh-o-chung-ket-co-vua-the-gioi-5150392.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-co-vua-dai-hoi-khoi-tranh-vung-tau",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-30",
-   "title": "Môn cờ vua Đại hội Thể thao toàn quốc lần X tranh 20 bộ huy chương tại phường Vũng Tàu",
-   "body": "Sau khi môn cờ tướng khép lại, môn cờ vua Đại hội Thể thao toàn quốc lần thứ X – 2026 bước vào thi đấu tại Khách sạn Palace, phường Vũng Tàu, TP.HCM. Theo Liên đoàn Cờ Việt Nam, môn cờ vua diễn ra từ ngày 30/11 đến 11/12/2026, với 20 nội dung tranh huy chương.\n\nCác nội dung gồm cá nhân nam, nữ ở cờ tiêu chuẩn, cờ nhanh, cờ chớp; đôi nam, đôi nữ ở bốn thể loại tiêu chuẩn, nhanh, chớp, siêu chớp; đôi nam nữ phối hợp cờ nhanh, cờ chớp, cờ siêu chớp; cùng ba nội dung đồng đội theo thể thức ASEAN. Nội dung cá nhân, đồng đội đấu hệ Thụy Sĩ 7 hoặc 9 ván tùy số kỳ thủ; nội dung đôi chọn 4 cặp mạnh nhất vào bán kết và chung kết.\n\nCác đoàn mạnh như Hà Nội, TP.HCM, Quân đội đều có lực lượng hùng hậu. Hà Nội, đội vừa nhất toàn đoàn Giải vô địch cờ vua xuất sắc quốc gia 2026 tại Cần Thơ, đặt mục tiêu 5 HCV tại Đại hội. Kết quả và lịch thi đấu từng ngày được cập nhật trên trang của Liên đoàn Cờ Việt Nam.",
-   "src": [
-    {
-     "n": "Liên đoàn Cờ Việt Nam",
-     "u": "https://vietnamchess.vn/news/dhtttq10-ch"
-    },
-    {
-     "n": "Báo Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/ky-thu-co-vua-se-thi-dau-20-noi-dung-tai-dai-hoi-the-thao-toan-quoc-2026-post852361.html"
-    },
-    {
-     "n": "Hànộimới",
-     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-nam-2026-co-vua-ha-noi-tim-loi-giai-cho-bai-toan-kho-1763982.html"
-    }
-   ]
-  },
-  {
-   "id": "v-20261201-chieu-tuong-bang-loi-noi",
-   "t": "vui",
-   "cat": "chuyen",
-   "date": "2026-12-01",
-   "title": "Chuyện vui: Chiếu bằng… miệng",
-   "body": "Ông Ba ngồi đánh cờ với cậu cháu ở hiên nhà, vừa đi Pháo vừa hô to: “Chiếu Tướng!”\n\nCậu cháu nhìn bàn cờ một lúc rồi cười: “Ông ơi, Pháo của ông đâu có ngòi, sao chiếu được?”\n\nÔng Ba gãi đầu: “Ờ… thì ông chiếu trước cho cháu quen, lát nữa có ngòi ông chiếu thật!”\n\nBà Ba ngồi gần đó nói vọng vào: “Ông chiếu suốt từ sáng, còn nồi cơm thì chưa ai chiếu tới!”\n\nCả nhà cười rộ, ván cờ tạm hoãn để… đi nấu cơm."
-  },
-  {
-   "id": "n-20261129-co-tuong-dai-hoi-chung-cuoc-tphcm-nhat-toan-doan",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-29",
-   "title": "Khép lại cờ tướng Đại hội Thể thao toàn quốc 2026: TP.HCM nhất toàn đoàn với 4 HCV, Gia Lai có 1 HCB, 1 HCĐ",
-   "body": "Môn cờ tướng Đại hội Thể thao toàn quốc lần thứ X – 2026 đã khép lại tại phường Vũng Tàu (TP.HCM) sau các trận bán kết, chung kết cờ nhanh ngày 28/11. Giải quy tụ 152 kỳ thủ từ 12 tỉnh, thành, tranh 10 bộ huy chương. TP.HCM dẫn đầu toàn đoàn với 4 HCV, 3 HCB, 3 HCĐ; xếp sau là Bắc Ninh (2 HCV), Quảng Ninh (2 HCV), Đồng Nai và Hà Nội (mỗi đơn vị 1 HCV).\n\nỞ nội dung cờ nhanh đôi nam, cặp Nguyễn Thành Bảo – Hà Văn Tiến của Đồng Nai thắng TP.HCM 1,5–0,5 trong trận chung kết để giành HCV, trong đó ván thắng của kỳ thủ kỳ cựu Nguyễn Thành Bảo trước Lại Lý Huynh mang tính quyết định. Đôi nữ cờ nhanh thuộc về Đàm Thị Thùy Dung – Nguyễn Hoàng Yến (TP.HCM), còn HCV đôi nam nữ cờ nhanh thuộc về Đặng Hữu Trang – Lê Thị Kim Loan (Hà Nội).\n\nĐội cờ tướng Gia Lai (7 kỳ thủ, dự 6 nội dung) khép lại Đại hội với 1 HCB cờ nhanh đôi nữ và 1 HCĐ cờ tiêu chuẩn đôi nữ, đều do Hồ Thị Thanh Hồng và Trần Thị Bích Hằng mang về. Sau cờ tướng, môn cờ vua của Đại hội sẽ khởi tranh từ đầu tháng 12.",
-   "src": [
-    {
-     "n": "Báo Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/lai-ly-huynh-va-dong-doi-gianh-ngoi-nhat-co-tuong-cho-tphcm-post884259.html"
-    },
-    {
-     "n": "Thể thao & Văn hóa",
-     "u": "https://thethaovanhoa.vn/huyen-thoai-co-tuong-viet-nam-chien-thang-o-chung-ket-gianh-hcv-o-tuoi-48-20261129143250127.htm"
-    },
-    {
-     "n": "Báo Gia Lai",
-     "u": "https://baogialai.com.vn/gia-lai-gianh-them-huy-chuong-bac-mon-co-tuong-dai-hoi-the-thao-toan-quoc-2026-post606330.html"
     }
    ]
   }
