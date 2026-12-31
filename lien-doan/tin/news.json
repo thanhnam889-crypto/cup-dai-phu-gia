@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-31T07:00:00+07:00",
+ "updated": "2027-01-01T06:55:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20261231-fide-elo-thang-1-2027",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-31",
+   "title": "Bảng Elo FIDE tháng 1/2027: Carlsen giữ số 1 năm thứ 17, Lê Quang Liêm đứng hạng 15 thế giới với 2.731",
+   "body": "Bảng xếp hạng cờ tiêu chuẩn đầu tiên của năm 2027 do FIDE công bố cho thấy Magnus Carlsen (Na Uy) tiếp tục dẫn đầu thế giới với 2.804 điểm, bước sang năm thứ 17 liên tiếp giữ ngôi số 1. Theo Chess.com, khoảng cách của anh với người xếp sau chỉ còn 12 điểm.\n\nFabiano Caruana và Hikaru Nakamura (Mỹ) cùng có 2.792 điểm. Tân vua cờ Javokhir Sindarov (Uzbekistan) tăng 53 điểm trong cả năm, vươn lên hạng 4 với 2.779; đồng hương Nodirbek Abdusattorov xếp thứ 5 với 2.760. Ở bảng nữ, Hou Yifan (Trung Quốc) đứng đầu với 2.594, tiếp theo là Zhu Jiner (2.559), người vừa vô địch cờ chớp nữ thế giới.\n\nVới cờ vua Việt Nam, Đại kiện tướng Lê Quang Liêm đứng hạng 15 thế giới với 2.731 điểm, tiếp tục là kỳ thủ số 1 Việt Nam. Tuổi Trẻ cũng ghi nhận anh kết thúc năm 2026 ở vị trí thứ 15 trên bảng xếp hạng FIDE.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+    },
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm"
+    }
+   ]
+  },
+  {
+   "id": "n-20261231-dau-an-co-vua-viet-nam-2026",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-31",
+   "title": "Nhìn lại cờ vua Việt Nam 2026: Lê Quang Liêm vào Ủy ban Huấn luyện FIDE, hai đội tuyển ghi dấu ở Olympiad",
+   "body": "Báo Tuổi Trẻ ngày 31/12 điểm lại những dấu ấn nổi bật của cờ vua Việt Nam trong năm 2026. Đại kiện tướng Lê Quang Liêm không dự Olympiad cho Việt Nam mà làm huấn luyện viên trưởng đội nữ Mỹ, giúp đội xếp hạng 4 chung cuộc với 17 điểm sau 11 vòng. Anh cũng được FIDE bổ nhiệm vào Ủy ban Huấn luyện.\n\nTại Olympiad, tuyển nam gồm Đầu Khương Duy, Bành Gia Huy, Nguyễn Quốc Hy, Phạm Trần Gia Phúc xếp hạng 19, giành HCV Nhóm B; Bành Gia Huy và Nguyễn Quốc Hy đạt chuẩn Đại kiện tướng. Tuyển nữ xếp hạng 9, cao hơn nhiều so với vị trí hạt giống số 21, trong đó Nguyễn Thị Mai Hưng giành HCĐ cá nhân bàn 5 với hiệu suất 2.395.\n\nBài viết cũng nhắc tới sự trở lại của các cựu binh: Đại kiện tướng Nguyễn Đức Hòa (37 tuổi) giành HCV cờ nhanh Giải vô địch cờ vua xuất sắc quốc gia với 9 ván bất bại, rồi HCB cờ tiêu chuẩn giải Đông Nam Á mở rộng tại Philippines; nữ Đại kiện tướng Hoàng Thị Bảo Trâm cùng anh có huy chương tại Đại hội Thể thao toàn quốc 2026.",
+   "src": [
+    {
+     "n": "Tuổi Trẻ",
+     "u": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm"
+    }
+   ]
+  },
+  {
+   "id": "v-20270101-luat-50-nuoc",
+   "t": "vui",
+   "cat": "do",
+   "date": "2027-01-01",
+   "title": "Đố vui cờ vua đầu năm: Hai bên cứ đi qua đi lại suốt 50 nước, không ai ăn quân, không ai đi Tốt. Ván cờ có kết thúc không?",
+   "body": "Năm mới, thử thách nhỏ cho các kỳ thủ: luật cờ vua có “cắt ngang” những ván cờ kéo dài mãi không phân thắng bại không?",
+   "ans": "Có. Theo Luật cờ vua FIDE, khi mỗi bên đã đi 50 nước liên tiếp mà không có nước ăn quân và không có nước đi Tốt, một trong hai kỳ thủ có quyền đòi hòa (luật 50 nước). Nếu kéo dài tới 75 nước như vậy, trọng tài tuyên bố hòa ngay, dù không ai đòi. Lưu ý: nếu nước cuối cùng là nước chiếu hết thì chiếu hết vẫn được tính."
+  },
   {
    "id": "n-20261230-carlsen-zhu-jiner-vo-dich-co-chop-the-gioi",
    "t": "news",
@@ -1405,60 +1446,6 @@
    "date": "2026-12-02",
    "title": "Câu nói về cờ: “Nhất chiêu bất thận, mãn bàn giai thâu”",
    "body": "Câu cờ quen thuộc gốc Hán (一着不慎，满盘皆输), nghĩa là chỉ một nước đi thiếu cẩn trọng cũng đủ thua cả ván — lời nhắc kỳ thủ dù đang ưu thế vẫn phải tính kỹ từng nước, và cũng hay được dùng để nói về những quyết định quan trọng trong cuộc sống."
-  },
-  {
-   "id": "n-20261130-pham-tran-gia-phuc-olympiad-dai-hoi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-30",
-   "title": "Kỳ thủ 17 tuổi Phạm Trần Gia Phúc mang dư âm HCV Olympiad vào môn cờ vua Đại hội Thể thao toàn quốc",
-   "body": "Phạm Trần Gia Phúc (sinh năm 2009), thành viên đội tuyển Việt Nam giành HCV bảng B Olympiad cờ vua 2026, sẽ thi đấu cho đội TP.HCM tại môn cờ vua Đại hội Thể thao toàn quốc lần thứ X. Môn cờ vua diễn ra từ 30/11 đến 11/12/2026 tại phường Vũng Tàu, TP.HCM, tranh 20 bộ huy chương.\n\nChia sẻ với báo Tuổi Trẻ, Gia Phúc cho biết toàn đội từng khá căng thẳng ở Olympiad vì hầu hết lần đầu dự sự kiện lớn. Anh xem ván cầm hòa trước Iran là ván hay nhất, khi phải giữ một thế cờ khó để giúp đội hòa trận. Ván thua Israel là ván đáng tiếc nhất, nhưng Bành Gia Huy đã thắng để gỡ lại cho đội.\n\nỞ vòng cuối, dù đang ưu thế về thế cờ và thời gian, Gia Phúc tự quyết định hòa vì đánh giá thế trận còn nhiều rủi ro. Kết quả hòa đó giúp Việt Nam chắc chắn giành HCV bảng B.\n\nTại Đại hội, 20 nội dung cờ vua gồm cờ tiêu chuẩn, cờ nhanh, cờ chớp, cờ siêu chớp và cờ ASEAN; các nội dung cờ tiêu chuẩn thi đấu trước, từ 1/12.",
-   "src": [
-    {
-     "n": "Tuổi Trẻ",
-     "u": "https://tuoitre.vn/ngoi-sao-co-vua-olympiad-huong-den-dai-hoi-the-thao-toan-quoc-100261125102605186.htm"
-    }
-   ]
-  },
-  {
-   "id": "n-20261125-co-vua-can-tho-dai-hoi-3-hcv",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-25",
-   "title": "Cờ vua Cần Thơ cử 12 kỳ thủ dự Đại hội Thể thao toàn quốc, đặt mục tiêu 3 HCV",
-   "body": "Đội tuyển cờ vua TP Cần Thơ tham dự Đại hội Thể thao toàn quốc lần thứ X – 2026 với 12 kỳ thủ, do HLV Võ Minh Hoàng dẫn dắt, và đặt mục tiêu giành 3 HCV. Môn cờ vua diễn ra từ 30/11 đến 11/12/2026 tại khách sạn Palace, phường Vũng Tàu (TP.HCM), với 20 bộ huy chương.\n\nTheo Báo Cần Thơ, đội đặt nhiều kỳ vọng vào các gương mặt giàu kinh nghiệm như Phạm Lê Thảo Nguyên, Lương Phương Hạnh, Nguyễn Ngọc Trường Sơn và Nguyễn Huỳnh Minh Huy. Thế mạnh của đội nằm ở các nội dung cá nhân và đôi nam nữ, trong đó cặp Thảo Nguyên – Trường Sơn được kỳ vọng tranh HCV đôi nam nữ.\n\nThảo Nguyên dự kiến thi 4 nội dung, chú trọng cờ nhanh và cờ tiêu chuẩn; Minh Huy tập trung cờ nhanh, cờ chớp và cờ siêu chớp. Giải vô địch cờ vua các kỳ thủ xuất sắc quốc gia 2026 tổ chức tại Cần Thơ được ban huấn luyện dùng để rà soát phong độ, kết hợp tập huấn ngắn ngày, tập nội bộ và tập trực tuyến.\n\nCác đối thủ lớn ở môn cờ vua Đại hội năm nay gồm TP.HCM, Hà Nội, Quân đội và Ninh Bình.",
-   "src": [
-    {
-     "n": "Báo Cần Thơ",
-     "u": "https://baocantho.com.vn/co-vua-can-tho-ky-vong-nhung-noi-dung-the-manh-a222276.html"
-    },
-    {
-     "n": "Hànộimới",
-     "u": "https://hanoimoi.vn/dai-hoi-the-thao-toan-quoc-nam-2026-co-vua-ha-noi-tim-loi-giai-cho-bai-toan-kho-1763982.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-sindarov-thang-van-6-dan-4-2",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-11-30",
-   "title": "Tranh ngôi vua cờ vua 2026: Sindarov thắng tiếp ván 6 chỉ sau 25 nước, dẫn Gukesh 4–2",
-   "body": "Kỳ thủ thách đấu Javokhir Sindarov (Uzbekistan) tiếp tục gây sức ép lên đương kim vua cờ Gukesh Dommaraju (Ấn Độ) khi thắng ván 6 trận tranh ngôi vua cờ vua thế giới 2026 tại Geneva (Thụy Sĩ) tối 30/11 (giờ Việt Nam). Sau hai ván thắng liên tiếp, Sindarov dẫn 4–2 khi trận đấu 14 ván còn 8 ván.\n\nỞ ván 6, Gukesh cầm quân Trắng, Sindarov chọn phòng thủ Sicilian biến Rồng siêu tốc (Hyperaccelerated Dragon). Kỳ thủ Uzbekistan chủ động thí đổi chất, bỏ Xe lấy Mã ở nước 13, rồi từ chối khả năng hòa do lặp nước để tiếp tục tấn công. Bị ép thời gian, Gukesh mắc thêm sai lầm và xin thua ở nước 25. Đây là lần thứ hai Gukesh thua với hệ khai cuộc này, sau thất bại trước Nakamura năm ngoái.\n\nTheo thể thức, kỳ thủ nào đạt 7,5 điểm trước sẽ giành ngôi vua cờ; nếu hòa 7–7 sẽ đấu cờ nhanh phân định. Tổng giải thưởng 2,5 triệu USD. Ở ván 7, Gukesh sẽ cầm quân Đen và phải tìm cách rút ngắn khoảng cách.",
-   "src": [
-    {
-     "n": "The News Mill (ANI)",
-     "u": "https://thenewsmill.com/2026/12/sindarov-takes-4-2-lead-over-gukesh-after-game-6-victory/"
-    },
-    {
-     "n": "Chess.com",
-     "u": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
-    },
-    {
-     "n": "VnExpress",
-     "u": "https://vnexpress.net/sindarov-dan-truoc-gukesh-o-chung-ket-co-vua-the-gioi-5150392.html"
-    }
-   ]
   }
  ]
 }
