@@ -1,7 +1,65 @@
 {
- "updated": "2027-01-01T06:55:00+07:00",
+ "updated": "2027-01-02T07:10:00+07:00",
  "note": "Tin cờ tự động cho app Liên đoàn Cờ tỉnh Gia Lai. Mỗi tin: id, t='news', cat='bao', date, title, body (lời văn riêng), src=[{n:tên báo,u:link}]. Mới nhất ở đầu, tối đa 80 tin.",
  "items": [
+  {
+   "id": "n-20270102-carlsen-don-con-thu-hai",
+   "t": "news",
+   "cat": "bao",
+   "date": "2027-01-01",
+   "title": "Magnus Carlsen báo tin vợ mang thai con thứ hai trong lời chúc mừng năm mới 2027",
+   "body": "Ngày 1/1/2027, kỳ thủ số 1 thế giới Magnus Carlsen (Na Uy) chia sẻ trên Instagram tin vui gia đình sắp đón thêm thành viên. Kèm lời chúc năm mới là những bức ảnh vợ anh, Ella Victoria Carlsen, đang mang thai, theo Chess.com.\n\nĐây sẽ là con thứ hai của cặp đôi. Con đầu lòng của họ, một bé trai, chào đời vào tháng 9/2025. Bài viết không cho biết thời điểm dự sinh.\n\nTin vui đến ngay sau một mùa giải thành công của Carlsen: tối 30/12/2026 tại Istanbul, anh thắng Ediz Gürel 2,5–0,5 ở chung kết, lần thứ 10 vô địch cờ chớp thế giới. Trên bảng Elo FIDE tháng 1/2027, Carlsen tiếp tục đứng số 1 thế giới, bước sang năm thứ 17 liên tiếp giữ vị trí này.",
+   "src": [
+    {
+     "n": "Chess.com",
+     "u": "https://chess.com/news/view/magnus-carlsen-wife-ella-victoria-expecting-second-child"
+    }
+   ]
+  },
+  {
+   "id": "n-20261228-phuong-trang-viii-chung-cuoc-lai-ly-huynh",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-28",
+   "title": "Chung cuộc Cúp Phương Trang VIII: Lại Lý Huynh bất bại 9 ván, hạng 5; Việt Nam có 7 kỳ thủ trong top 10",
+   "body": "Giải các danh thủ Cờ tướng quốc tế – Cúp Phương Trang lần VIII tại Đà Nẵng khép lại ngày 28/12/2026. Bên cạnh chức vô địch của Mạnh Phồn Duệ (Trung Quốc), bảng xếp hạng chung cuộc cho thấy Lại Lý Huynh đứng thứ 5 với 6,5 điểm sau 9 ván, theo Công Luận và Thể thao 247.\n\nĐương kim vô địch thế giới thi đấu bất bại suốt giải với 4 thắng, 5 hòa. Ở hai ván cuối, anh cầm quân Đen thắng Hà Văn Tiến rồi cầm quân Trắng thắng Chu Đức Huy, nhưng trước đó đã lỡ cơ hội vào nhóm bốn người tranh huy chương.\n\nĐại diện Việt Nam xếp cao nhất là Vũ Quốc Đạt (quê Gia Lai) với hạng 4, sau khi thua Trình Vũ Đông 1–2 ở trận tranh hạng ba. Ngoài Vũ Quốc Đạt và Lại Lý Huynh, top 10 còn có Nguyễn Minh Nhật Quang, Hà Văn Tiến, Đặng Hữu Trang, Lương Đức Hoàng và Hoàng Nhật Minh Huy, nghĩa là Việt Nam chiếm 7 trong 10 vị trí dẫn đầu. Nguyễn Thành Bảo đạt 3,5 điểm, xếp thứ 24.",
+   "src": [
+    {
+     "n": "Công Luận",
+     "u": "https://congluan.vn/lai-ly-huynh-xep-hang-5-tai-giai-danh-thu-co-tuong-quoc-te-2026-post372758.html"
+    },
+    {
+     "n": "Thể thao 247",
+     "u": "https://thethao247.vn/406-thang-hai-van-cuoi-lai-ly-huynh-khep-lai-cup-cac-danh-thu-co-tuong-voi-9-van-bat-bai-c5-d453730.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-tata-steel-2027-chot-danh-sach",
+   "t": "news",
+   "cat": "bao",
+   "date": "2026-12-19",
+   "title": "Lịch sắp tới: Tata Steel 2027 chốt 14 kỳ thủ Masters, tân vua cờ Sindarov và Firouzja rút lui",
+   "body": "Giải cờ vua Tata Steel lần thứ 89 sẽ diễn ra từ 15 đến 31/1/2027 tại Wijk aan Zee (Hà Lan), nhóm Masters đấu vòng 1 ngày 16/1. Theo ChessBase, tân vô địch thế giới Javokhir Sindarov và Alireza Firouzja đã rút tên; Wesley So và Arjun Erigaisi được mời thay, còn Parham Maghsoodloo là kỳ thủ thứ 14.\n\nDanh sách Masters gồm: Wesley So, Anish Giri, Nodirbek Abdusattorov (đương kim vô địch), Vincent Keymer, Arjun Erigaisi, Jorden van Foreest, Levon Aronian, Amin Tabatabaei, Yagiz Kaan Erdogmus, Hans Niemann, Nihal Sarin, Parham Maghsoodloo, Frederik Svane và Andy Woodward. Hai bảng Masters và Challengers đều đấu vòng tròn 13 ván cờ tiêu chuẩn.\n\nỞ nhóm Challengers, ChessBase liệt kê kỳ thủ 15 tuổi Đầu Khương Duy (Elo 2.511) của Việt Nam, cùng những tên tuổi như Aravindh Chithambaram, Zhu Jiner, Bibisara Assaubayeva. Đây là cơ hội lớn để Khương Duy cọ xát với các Đại kiện tướng hàng đầu ngay đầu năm mới.",
+   "src": [
+    {
+     "n": "ChessBase",
+     "u": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
+    },
+    {
+     "n": "Tata Steel Chess",
+     "u": "https://tatasteelchess.com/en/news-media/worlds-top-players-and-rising-stars-head-tata-steel-chess-tournament-2027"
+    }
+   ]
+  },
+  {
+   "id": "v-20270102-chuyen-nuoc-co-dau-nam",
+   "t": "vui",
+   "cat": "chuyen",
+   "date": "2027-01-02",
+   "title": "Chuyện vui: Nước cờ đầu năm phải… thật đẹp",
+   "body": "Sáng mùng 2 Tết Dương lịch, hai ông bạn ngồi vào bàn cờ.\n\n— Năm mới, nước đầu tiên phải thật đẹp cho cả năm hanh thông! — ông Ba nói rồi ngồi ngắm bàn cờ mãi.\n\n— Ông nghĩ gì mà lâu thế? — ông Tư sốt ruột.\n\n— Đang chọn giữa Pháo đầu và Mã nhảy… xem cái nào hợp tuổi tôi!\n\n— Thôi ông đi nhanh giùm, không khéo tới Tết Âm lịch mới xong nước thứ hai!"
+  },
   {
    "id": "n-20261231-fide-elo-thang-1-2027",
    "t": "news",
@@ -1393,59 +1451,6 @@
    "date": "2026-12-04",
    "title": "Chuyện vui: Con Xe đi… nghỉ phép",
    "body": "Hai ông bạn ngồi đánh cờ tướng dưới gốc cây đầu xóm.\n\n– Ông Hai: Ủa, Xe bên trái của tôi đâu rồi?\n– Ông Ba: Ông thí cho tôi từ nước thứ năm rồi còn gì!\n– Ông Hai: Thí hồi nào? Tôi chỉ cho nó đi nghỉ phép vài nước thôi mà.\n– Ông Ba: Vậy để tôi cất vào hộp, khi nào nó hết phép thì ông xin… ván sau!\n\nCả bàn cờ cười vang, ông Hai đành bày quân đánh ván mới cho công bằng."
-  },
-  {
-   "id": "n-20261202-sindarov-gukesh-hoa-van-7",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-12-02",
-   "title": "Tranh ngôi vua cờ vua 2026: Gukesh cầm Đen ép mạnh nhưng chỉ hòa ván 7, Sindarov vẫn dẫn 4,5–2,5",
-   "body": "Ván 7 trận tranh ngôi vô địch cờ vua thế giới 2026 giữa nhà vô địch Gukesh Dommaraju (Ấn Độ) và người thách đấu Javokhir Sindarov (Uzbekistan) diễn ra ngày 2/12 tại Fondation Martin Bodmer, Cologny, gần Geneva (Thụy Sĩ), kết thúc với kết quả hòa sau 48 nước. Sindarov tiếp tục dẫn 4,5–2,5.\n\nCầm quân Đen, Gukesh chọn phòng thủ Pháp, biến Đổi quân, rồi chủ động phá thế đối xứng và gây nhiều sức ép ở trung cuộc. Sau ván đấu, Sindarov thừa nhận nước 18.f4 là một đánh giá sai và anh đã tiêu tốn 19 trong 33 phút còn lại để tìm cách giữ thế. Kỳ thủ Uzbekistan tìm được các nước phòng thủ chính xác, rồi sau mốc thời gian 40 nước chấp nhận thí Tượng để triệt các Tốt của Đen, đưa ván cờ về thế hòa.\n\nTrận đấu tối đa 14 ván, ai đạt 7,5 điểm trước sẽ đăng quang. Ván 8 diễn ra ngày 3/12, Gukesh cầm quân Trắng và cần thắng để rút ngắn khoảng cách.",
-   "src": [
-    {
-     "n": "FIDE",
-     "u": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
-    },
-    {
-     "n": "ESPN",
-     "u": "https://www.espn.com/chess/story/_/id/50663091/gukesh-sindarov-live-fide-world-chess-championship-2026-game-7-latest-updates"
-    }
-   ]
-  },
-  {
-   "id": "n-20261202-le-quang-liem-top-15-the-gioi",
-   "t": "news",
-   "cat": "bao",
-   "date": "2026-12-02",
-   "title": "Lê Quang Liêm trở lại top 15 thế giới với Elo 2.731 trước khi dự cờ vua Đại hội Thể thao toàn quốc",
-   "body": "Trên bảng xếp hạng FIDE có hiệu lực từ ngày 1/12/2026, Đại kiện tướng Lê Quang Liêm đứng thứ 15 thế giới với hệ số Elo 2.731, theo báo Sài Gòn Giải Phóng. Đây cũng là thứ hạng anh từng đạt được vào tháng 12/2024.\n\nLê Quang Liêm được đội cờ vua TP.HCM đăng ký tham dự môn cờ vua Đại hội Thể thao toàn quốc lần thứ X, đang diễn ra tại khách sạn Grand Palace, phường Vũng Tàu, TP.HCM. Theo đăng ký sơ bộ, anh dự kiến thi đấu các nội dung cờ nhanh và cờ chớp cho đội chủ nhà.\n\nMôn cờ vua Đại hội năm nay tranh 20 bộ huy chương ở các nội dung cá nhân, đôi và đồng đội thuộc cờ tiêu chuẩn, cờ nhanh, cờ chớp và siêu chớp, với kỳ thủ của 18 đơn vị. Nội dung cá nhân cờ tiêu chuẩn đã khởi tranh, thi đấu 9 ván hệ Thụy Sĩ, gồm 49 kỳ thủ nam và 44 kỳ thủ nữ, trong đó có Trần Tuấn Minh, Đặng Hoàng Sơn, Võ Thị Kim Phụng, Hoàng Thị Bảo Trâm, Bạch Ngọc Thùy Dương...",
-   "src": [
-    {
-     "n": "Sài Gòn Giải Phóng",
-     "u": "https://thethao.sggp.org.vn/le-quang-liem-tro-lai-top-15-the-gioi-post884779.html"
-    },
-    {
-     "n": "HTV",
-     "u": "https://htv.vn/giai-ma-suc-hap-dan-tu-noi-dung-co-vua-dong-doi-222261202133003886.htm"
-    }
-   ]
-  },
-  {
-   "id": "v-20261203-tot-phong-cap-thanh-vua",
-   "t": "vui",
-   "cat": "do",
-   "date": "2026-12-03",
-   "title": "Đố vui cờ vua: Tốt đi đến hàng cuối cùng có được phong cấp thành… Vua thứ hai không?",
-   "body": "Chú Tốt nhỏ bé lặn lội từng ô một, cuối cùng chạm tới hàng cuối bàn cờ. Lúc này chú được “thăng chức”. Vậy chú có thể chọn làm Vua để bên mình có hai Vua cho chắc ăn không?",
-   "ans": "Không được. Khi phong cấp, Tốt chỉ được đổi thành Hậu, Xe, Tượng hoặc Mã cùng màu, không được thành Vua và cũng không được giữ nguyên là Tốt. Người chơi được chọn quân kể cả khi quân đó vẫn còn đủ trên bàn, nên một bên hoàn toàn có thể có hai, ba Hậu cùng lúc."
-  },
-  {
-   "id": "v-20261202-nhat-chieu-bat-than",
-   "t": "vui",
-   "cat": "tuc",
-   "date": "2026-12-02",
-   "title": "Câu nói về cờ: “Nhất chiêu bất thận, mãn bàn giai thâu”",
-   "body": "Câu cờ quen thuộc gốc Hán (一着不慎，满盘皆输), nghĩa là chỉ một nước đi thiếu cẩn trọng cũng đủ thua cả ván — lời nhắc kỳ thủ dù đang ưu thế vẫn phải tính kỹ từng nước, và cũng hay được dùng để nói về những quyết định quan trọng trong cuộc sống."
   }
  ]
 }
